@@ -1,0 +1,7063 @@
+row_id,note,rating,is_high_rated
+1,rich cocoa,3.25,False
+1,fatty,3.25,False
+1,bready,3.25,False
+2,cocoa,3.5,True
+2,vegetal,3.5,True
+2,savory,3.5,True
+3,cocoa,3.75,True
+3,blackberry,3.75,True
+3,full body,3.75,True
+4,chewy,3.0,False
+4,off,3.0,False
+4,rubbery,3.0,False
+5,fatty,3.0,False
+5,earthy,3.0,False
+5,moss,3.0,False
+5,nutty,3.0,False
+5,chalky,3.0,False
+6,mildly bitter,3.25,False
+6,basic cocoa,3.25,False
+6,fatty,3.25,False
+7,milk brownie,3.5,True
+7,macadamia,3.5,True
+7,chewy,3.5,True
+8,vegetal,3.5,True
+8,nutty,3.5,True
+9,fruity,3.75,True
+9,melon,3.75,True
+9,roasty,3.75,True
+10,brief fruit note,2.75,False
+10,earthy,2.75,False
+10,nutty,2.75,False
+11,burnt rubber,2.75,False
+11,alkalyzed notes,2.75,False
+12,sticky,3.0,False
+12,red fruit,3.0,False
+12,sour,3.0,False
+13,sticky,3.0,False
+13,smokey,3.0,False
+13,grass,3.0,False
+14,mild tobacco,3.25,False
+15,mild fruit,3.25,False
+15,strong smoke,3.25,False
+16,green,3.25,False
+16,nutty,3.25,False
+16,cocoa,3.25,False
+17,cocoa,3.5,True
+17,sour,3.5,True
+17,intense tangerine,3.5,True
+18,sandy,3.75,True
+18,nutty,3.75,True
+18,cocoa,3.75,True
+18,fig,3.75,True
+19,oily,4.0,True
+19,nut,4.0,True
+19,caramel,4.0,True
+19,raspberry,4.0,True
+20,sweet,4.0,True
+20,cocoa,4.0,True
+20,tangerine,4.0,True
+21,harsh,2.75,False
+21,leather,2.75,False
+21,earthy,2.75,False
+22,sliglty dry,3.5,True
+22,papaya,3.5,True
+23,nutty,3.5,True
+23,mild choco,3.5,True
+23,roasty,3.5,True
+24,astringent,3.75,True
+24,nutty,3.75,True
+24,chocolatey,3.75,True
+25,delicate,4.0,True
+25,hazelnut,4.0,True
+25,brownie,4.0,True
+26,burnt wood,2.75,False
+26,earthy,2.75,False
+26,choco,2.75,False
+27,roasty,3.0,False
+27,acidic,3.0,False
+27,nutty,3.0,False
+28,mild profile,3.5,True
+28,chocolaty,3.5,True
+28,spice,3.5,True
+29,grainy texture,3.5,True
+29,cocoa,3.5,True
+29,sweet,3.5,True
+30,sweet,3.75,True
+30,chocolatey,3.75,True
+30,vegetal,3.75,True
+31,alluring aroma,3.5,True
+31,powdery,3.5,True
+31,nutty,3.5,True
+32,sweet,3.75,True
+32,dairy,3.75,True
+32,spice,3.75,True
+32,cocoa,3.75,True
+33,light color,4.0,True
+33,fruit,4.0,True
+33,yogurt,4.0,True
+34,yellow fruit,3.75,True
+35,intense,3.75,True
+35,nutty,3.75,True
+35,cherry,3.75,True
+35,cocoa,3.75,True
+36,herbal,3.25,False
+36,molasses,3.25,False
+36,hammy,3.25,False
+37,hot cocoa,3.5,True
+37,rich,3.5,True
+37,molasses,3.5,True
+38,sweet,2.75,False
+38,sublte strawberry,2.75,False
+39,spicy and candy-like,3.25,False
+40,orange,3.5,True
+40,floral,3.5,True
+40,lemon,3.5,True
+41,cocoa and powerful tang,3.5,True
+42,unrefined,2.5,False
+42,sweet,2.5,False
+42,metallic,2.5,False
+43,basic,2.75,False
+43,sweet,2.75,False
+43,cocoa,2.75,False
+43,woody,2.75,False
+44,sweet,2.75,False
+44,cocoa,2.75,False
+44,rubbery,2.75,False
+45,sandy,3.0,False
+45,woody,3.0,False
+45,spicy,3.0,False
+45,sweet,3.0,False
+46,sandy,2.75,False
+46,sweet,2.75,False
+46,banana cream,2.75,False
+47,roasty,3.0,False
+47,nutty,3.0,False
+47,coffee,3.0,False
+48,gritty,3.0,False
+48,spice,3.0,False
+48,cocoa,3.0,False
+49,strong pepper,2.75,False
+49,musty,2.75,False
+50,fatty,2.75,False
+50,intense,2.75,False
+50,woody,2.75,False
+51,hay,3.75,True
+51,nut,3.75,True
+51,berry,3.75,True
+52,sandy,2.5,False
+52,dirt,2.5,False
+52,ashey,2.5,False
+53,cardboard,2.5,False
+53,dirt,2.5,False
+53,roasty,2.5,False
+54,roasty,2.75,False
+54,sweet,2.75,False
+54,savory,2.75,False
+55,nutty,2.75,False
+55,roasty,2.75,False
+55,odd dairy,2.75,False
+56,citrus,3.0,False
+56,fatty,3.0,False
+56,dairy,3.0,False
+57,strawberry,3.5,True
+57,cream,3.5,True
+57,gateway,3.5,True
+58,sandy,3.5,True
+58,green,3.5,True
+58,floral,3.5,True
+59,sandy,3.5,True
+59,sweet,3.5,True
+59,nibby,3.5,True
+60,sandy,3.5,True
+60,melon,3.5,True
+60,banana,3.5,True
+61,sandy,3.5,True
+61,sweet,3.5,True
+61,roasty,3.5,True
+62,sweet,2.5,False
+62,moldy,2.5,False
+62,off,2.5,False
+63,sandy,3.0,False
+63,sweet,3.0,False
+63,dairy,3.0,False
+63,spice,3.0,False
+64,grit,3.0,False
+64,sweet,3.0,False
+64,caramel,3.0,False
+64,fruit,3.0,False
+65,gritty,3.25,False
+65,berry,3.25,False
+65,mild bitter,3.25,False
+66,gritty,3.25,False
+66,too sweet,3.25,False
+66,fruit,3.25,False
+67,sandy,2.5,False
+67,sweet,2.5,False
+67,pungent,2.5,False
+68,sandy,2.5,False
+68,sweet,2.5,False
+68,sour,2.5,False
+68,off,2.5,False
+69,powdery,2.75,False
+69,sweet,2.75,False
+69,molasses,2.75,False
+70,sandy,2.75,False
+70,nutty,2.75,False
+70,earthy,2.75,False
+70,roasty,2.75,False
+71,dry,3.0,False
+71,sweet,3.0,False
+71,caramel,3.0,False
+72,sweet,3.0,False
+72,coarse,3.0,False
+72,nutty,3.0,False
+73,waxy,3.0,False
+73,nutty,3.0,False
+73,mint,3.0,False
+74,spice,3.5,True
+74,nut,3.5,True
+74,cocoa,3.5,True
+74,fruit,3.5,True
+75,spicy,3.75,True
+75,strawberry,3.75,True
+76,sticky,2.75,False
+76,nutty,2.75,False
+76,high acidity,2.75,False
+77,hot spice,3.0,False
+77,roasty,3.0,False
+78,woody,3.0,False
+78,red berry,3.0,False
+78,sour,3.0,False
+79,orange,3.75,True
+79,cinamon,3.75,True
+80,strong spice,4.0,True
+80,intense pepper,4.0,True
+81,tart,4.0,True
+81,lemon,4.0,True
+81,smoke,4.0,True
+82,waxy mouthfeel,2.75,False
+82,spicy,2.75,False
+83,fatty,2.75,False
+83,mushroom,2.75,False
+83,off notes,2.75,False
+84,dry,3.0,False
+84,chalky,3.0,False
+84,fudge-like,3.0,False
+85,roasty,3.0,False
+85,oddly sweet,3.0,False
+85,marshmallow,3.0,False
+86,raisins,3.0,False
+86,pungent,3.0,False
+87,few grits,3.5,True
+87,blackcherry,3.5,True
+87,licorice,3.5,True
+88,oily,3.25,False
+88,vanilla,3.25,False
+88,melon,3.25,False
+88,cocoa,3.25,False
+89,oily,3.5,True
+89,vegetal,3.5,True
+89,nutty,3.5,True
+89,cocoa,3.5,True
+90,roasty,3.0,False
+90,brownie,3.0,False
+90,nutty,3.0,False
+91,fruity,3.25,False
+91,sour,3.25,False
+92,high roast,3.25,False
+92,high astringnet,3.25,False
+93,smokey,3.25,False
+93,savory,3.25,False
+94,sandy,3.25,False
+94,roasty,3.25,False
+94,nutty,3.25,False
+95,rich,3.5,True
+95,sour,3.5,True
+95,mild smoke,3.5,True
+96,red wine,3.75,True
+96,rich cocoa,3.75,True
+96,long,3.75,True
+97,creamy,3.0,False
+97,earthy,3.0,False
+97,vegetal,3.0,False
+98,sandy,3.0,False
+98,woody,3.0,False
+98,spicy,3.0,False
+99,fruity with coffee notes,3.5,True
+100,coffee,3.5,True
+100,fruit,3.5,True
+100,woodsy,3.5,True
+101,fatty,3.5,True
+101,dairy,3.5,True
+101,caramel,3.5,True
+101,cocoa,3.5,True
+102,creamy,3.75,True
+102,fruit,3.75,True
+102,cocoa,3.75,True
+103,creamy,3.75,True
+103,raspberry,3.75,True
+103,nutty,3.75,True
+104,vanilla,3.0,False
+104,mint,3.0,False
+104,roasty,3.0,False
+105,vanilla,3.0,False
+105,nuts,3.0,False
+105,roasty,3.0,False
+106,nutty,3.0,False
+106,mild roasty,3.0,False
+106,vanilla,3.0,False
+107,sweet,3.5,True
+107,delicate,3.5,True
+107,complex,3.5,True
+108,nut,2.75,False
+108,fatty,2.75,False
+108,rubbery,2.75,False
+108,rich,2.75,False
+109,creamy,2.75,False
+109,red berry,2.75,False
+109,bitter,2.75,False
+110,very sweet,3.75,True
+110,bright red,3.75,True
+110,banana,3.75,True
+111,roasty,3.75,True
+111,fatty,3.75,True
+111,nutty,3.75,True
+111,coffee,3.75,True
+112,creamy,4.0,True
+112,sweet,4.0,True
+112,cocoa,4.0,True
+112,banana,4.0,True
+113,grainy,3.25,False
+113,sweet,3.25,False
+113,poor aftertaste,3.25,False
+114,chalky,3.0,False
+114,mild fruit,3.0,False
+114,burnt,3.0,False
+115,light roast,3.5,True
+115,caramel,3.5,True
+115,cocoa,3.5,True
+116,burnt toast,3.0,False
+116,cherry,3.0,False
+117,orange citrus,3.25,False
+117,harsh earthiness,3.25,False
+118,earthy,2.5,False
+118,sour milk,2.5,False
+118,leather,2.5,False
+119,bitter,2.75,False
+119,floral,2.75,False
+119,leather,2.75,False
+120,sandy,3.0,False
+120,fruity,3.0,False
+120,short,3.0,False
+121,nutty,3.0,False
+121,mild spice,3.0,False
+121,mild earthy,3.0,False
+122,floral,2.75,False
+122,chemical off,2.75,False
+123,strawberry,3.25,False
+123,butterscotch,3.25,False
+123,off,3.25,False
+124,creamy,3.5,True
+124,rich,3.5,True
+124,rum,3.5,True
+124,roasty,3.5,True
+125,floral,3.5,True
+125,nutty,3.5,True
+125,rich cocoa,3.5,True
+126,spicy,3.5,True
+126,brownie,3.5,True
+126,nutty,3.5,True
+127,intense,3.5,True
+127,floral,3.5,True
+127,bourbon,3.5,True
+128,spicy,3.75,True
+128,cocoa,3.75,True
+129,floral,3.75,True
+129,strawberry,3.75,True
+129,metallic,3.75,True
+130,creamy,4.0,True
+130,sticky,4.0,True
+130,peanut butter,4.0,True
+131,sticky,3.25,False
+131,floral,3.25,False
+131,roasty,3.25,False
+132,chewy,3.25,False
+132,mild floral,3.25,False
+133,smoke,3.25,False
+133,hammy,3.25,False
+133,cocoa base,3.25,False
+134,earthy,3.25,False
+134,nutty,3.25,False
+134,cardboard,3.25,False
+135,delicate,3.5,True
+135,simple,3.5,True
+136,cashew,3.5,True
+136,roasty,3.5,True
+136,chunky melt,3.5,True
+137,subtle,3.5,True
+137,mysterious,3.5,True
+138,nutty,3.5,True
+138,green,3.5,True
+139,appealing smoke,3.75,True
+139,woody,3.75,True
+140,muddy,3.75,True
+140,rich cocoa,3.75,True
+140,raspberry,3.75,True
+141,dark berry,3.75,True
+141,chocolatey,3.75,True
+142,balanced,4.0,True
+142,cherry,4.0,True
+142,choco,4.0,True
+143,creamy,4.0,True
+143,complex,4.0,True
+143,balanced,4.0,True
+144,slight roasty,3.5,True
+144,basic cocoa,3.5,True
+145,sour fruit,3.5,True
+146,rich cocoa,3.5,True
+146,mild roasty,3.5,True
+147,dried fruit,3.5,True
+147,fig,3.5,True
+147,anise,3.5,True
+148,creamy,4.0,True
+148,bright fruit,4.0,True
+149,long lasting,4.0,True
+149,cocoa,4.0,True
+150,nuts,3.0,False
+150,dried fruit,3.0,False
+150,short,3.0,False
+151,smooth,4.0,True
+151,nutty,4.0,True
+151,cocoa,4.0,True
+152,burn butterscotch,3.0,False
+152,rubbery,3.0,False
+153,herbs,3.25,False
+153,mushroom,3.25,False
+153,acidic,3.25,False
+154,cocoa,3.0,False
+154,earthy,3.0,False
+154,hammy,3.0,False
+155,melon,3.25,False
+155,late hammy,3.25,False
+156,smooth,3.5,True
+156,vegetal,3.5,True
+157,roasty,3.5,True
+157,rich cocoa,3.5,True
+158,spicy,3.75,True
+158,minty,3.75,True
+158,vegetal,3.75,True
+159,cocoa,1.75,False
+159,dominate off note,1.75,False
+160,oily,2.5,False
+160,nutty,2.5,False
+160,burnt,2.5,False
+160,sour,2.5,False
+161,gritty,2.75,False
+161,very smokey,2.75,False
+161,sour,2.75,False
+162,sl. bitter,3.0,False
+162,cherry,3.0,False
+162,rich,3.0,False
+163,spicey,3.0,False
+163,mild metallic,3.0,False
+164,spice,3.25,False
+164,cocoa,3.25,False
+164,short,3.25,False
+165,very nutty,1.75,False
+165,very bitter,1.75,False
+166,chewy,3.25,False
+166,grassy,3.25,False
+166,nutty,3.25,False
+167,unrefined,3.25,False
+167,distinct spicey,3.25,False
+168,black pepper and banana,3.5,True
+169,grassy,3.75,True
+169,black licorice,3.75,True
+169,mint,3.75,True
+170,blackpepper,2.75,False
+170,chemical,2.75,False
+170,rubber,2.75,False
+171,nuts,4.0,True
+171,butterscotch,4.0,True
+171,brownie,4.0,True
+172,marshmallow,3.75,True
+172,roasty,3.75,True
+172,nutty,3.75,True
+173,gritty,3.25,False
+173,nutty,3.25,False
+174,creamy,2.75,False
+174,marshmallow,2.75,False
+174,off,2.75,False
+175,cinamon,3.25,False
+175,nutmeg,3.25,False
+175,fatty,3.25,False
+176,strawberry,3.25,False
+176,sour,3.25,False
+177,caramel,3.5,True
+177,sour milk,3.5,True
+178,leather,2.5,False
+178,black licorice,2.5,False
+178,off,2.5,False
+179,smooth,3.0,False
+179,astringent,3.0,False
+179,cocoa,3.0,False
+180,strawberries,3.75,True
+180,mild tart,3.75,True
+180,roasty,3.75,True
+181,creamy,3.75,True
+181,woody,3.75,True
+181,cocoa,3.75,True
+182,grapes,3.75,True
+182,woody,3.75,True
+182,roasty,3.75,True
+183,creamy,3.75,True
+183,rich,3.75,True
+183,blueberry,3.75,True
+184,off aroma,3.0,False
+184,vegetal,3.0,False
+184,honey,3.0,False
+184,sandy,3.0,False
+185,sandy,2.75,False
+185,vanilla,2.75,False
+186,waxy,3.0,False
+186,dried fruit,3.0,False
+187,sandy,3.0,False
+187,roasty,3.0,False
+187,nutty,3.0,False
+188,long,3.5,True
+188,bright fruit,3.5,True
+188,sweet,3.5,True
+188,sour,3.5,True
+189,chemical,2.5,False
+189,spice,2.5,False
+189,earthy,2.5,False
+190,intense,3.0,False
+190,sour tart plum,3.0,False
+190,rubber,3.0,False
+191,chalky,2.5,False
+191,intense,2.5,False
+191,chemical,2.5,False
+192,chalky,2.5,False
+192,fragrant,2.5,False
+192,then off,2.5,False
+193,unrefined,3.0,False
+193,flat,3.0,False
+193,grassy,3.0,False
+194,coarse,3.25,False
+194,smokey,3.25,False
+194,metallic,3.25,False
+195,smoke,3.5,True
+195,ham,3.5,True
+195,papaya,3.5,True
+196,bland,3.0,False
+196,sugary,3.0,False
+196,large grits,3.0,False
+197,molasses,2.75,False
+197,caramel,2.75,False
+197,pungent,2.75,False
+198,black pepper,3.5,True
+198,cardamom,3.5,True
+199,gritty,2.5,False
+199,fatty,2.5,False
+199,sour,2.5,False
+199,off,2.5,False
+200,bitter,2.75,False
+200,fatty,2.75,False
+200,mild fruit,2.75,False
+201,base cocoa,3.25,False
+201,mild fruit,3.25,False
+201,roasty,3.25,False
+202,complex,3.25,False
+202,black pepper,3.25,False
+202,coffee,3.25,False
+203,molasses,3.5,True
+203,toffee,3.5,True
+203,coffee grounds,3.5,True
+204,raspberry,3.75,True
+204,mild sour,3.75,True
+205,creamy,4.0,True
+205,rounded,4.0,True
+205,orange,4.0,True
+206,intense,3.5,True
+206,smokey,3.5,True
+206,dried fruit,3.5,True
+207,slightly dry,3.5,True
+207,cocoa,3.5,True
+207,berry,3.5,True
+208,intense,3.5,True
+208,tangy,3.5,True
+208,alcohol,3.5,True
+209,gritty,2.75,False
+209,floral,2.75,False
+209,vanilla,2.75,False
+210,sandy,3.25,False
+210,floral,3.25,False
+210,sweet,3.25,False
+211,creamy,3.5,True
+211,sweet,3.5,True
+211,fudgey,3.5,True
+212,strawberry,3.75,True
+212,candy flavor,3.75,True
+213,strong vanilla,2.25,False
+213,off notes,2.25,False
+214,caramel,3.0,False
+214,spice,3.0,False
+214,earthy,3.0,False
+215,smokey,3.25,False
+215,woody,3.25,False
+215,tobacco,3.25,False
+216,intense,2.75,False
+216,bitter,2.75,False
+216,dry,2.75,False
+217,sandy,2.75,False
+217,sweet,2.75,False
+217,molasses,2.75,False
+218,intense,2.75,False
+218,floral,2.75,False
+218,black pepper,2.75,False
+219,intense floral,2.75,False
+219,bitter,2.75,False
+219,earthy,2.75,False
+220,pastey,2.75,False
+220,nutty,2.75,False
+221,intense,2.75,False
+221,smokey,2.75,False
+222,sticky,2.75,False
+222,moss,2.75,False
+222,nuts,2.75,False
+223,dry,3.5,True
+223,cinamon,3.5,True
+223,nutmeg,3.5,True
+224,oily,3.25,False
+224,complex,3.25,False
+224,pungent,3.25,False
+225,sticky,3.5,True
+225,delicate,3.5,True
+225,melon,3.5,True
+226,caramel,3.5,True
+226,mild dried fruit,3.5,True
+227,high acidity,3.25,False
+227,nutty,3.25,False
+227,roasty,3.25,False
+228,dominate cocoa notes,3.75,True
+229,unbalanced,2.75,False
+229,tangy,2.75,False
+229,pungent,2.75,False
+230,sweet,3.0,False
+230,nibby,3.0,False
+230,green,3.0,False
+231,balanced,3.5,True
+231,complex,3.5,True
+231,berry,3.5,True
+232,gummy,3.0,False
+232,roasty,3.0,False
+232,fatty,3.0,False
+233,gummy,3.0,False
+233,fatty,3.0,False
+233,sour,3.0,False
+234,off aroma,3.0,False
+234,smokey,3.0,False
+234,off note,3.0,False
+235,intense,3.75,True
+235,red berry,3.75,True
+235,strawberry,3.75,True
+236,smokey,4.0,True
+236,raspberries,4.0,True
+236,cocoa,4.0,True
+237,tobacco,3.5,True
+237,dairy,3.5,True
+237,sour,3.5,True
+238,nutty,3.5,True
+238,roasty,3.5,True
+238,dairy,3.5,True
+239,mocha,3.5,True
+239,intense,3.5,True
+239,sweet,3.5,True
+240,cinamon and nutmeg,4.0,True
+241,sweet,2.75,False
+241,vanilla,2.75,False
+241,cocoa,2.75,False
+242,creamy,3.25,False
+242,macadamia,3.25,False
+242,pepper,3.25,False
+243,nutty,3.25,False
+243,light toffee,3.25,False
+243,mild musty,3.25,False
+244,ham-like,3.5,True
+244,smokey,3.5,True
+244,banana,3.5,True
+245,dark cocoa,3.5,True
+245,spicy pepper,3.5,True
+246,chunky,3.0,False
+246,nutty,3.0,False
+246,banana,3.0,False
+247,bitter then nutty rustic,3.0,False
+247,earthy,3.0,False
+248,creamy,3.5,True
+248,banana,3.5,True
+248,rich,3.5,True
+249,creamy,4.0,True
+249,nutty,4.0,True
+249,cocoa,4.0,True
+250,bitter,2.5,False
+250,molasses,2.5,False
+250,flour,2.5,False
+251,molasses,2.5,False
+251,metallic,2.5,False
+251,earthy,2.5,False
+252,sour,2.5,False
+252,tart,2.5,False
+252,molasses,2.5,False
+253,mild bitter,3.25,False
+253,diluted,3.25,False
+253,vanilla,3.25,False
+254,gritty,3.0,False
+254,spicy,3.0,False
+254,earthy,3.0,False
+255,fatty,3.0,False
+255,bland,3.0,False
+255,nutty,3.0,False
+256,smooth texture,3.5,True
+256,earthy,3.5,True
+256,nutty,3.5,True
+257,rich cocoa,3.0,False
+257,red berry,3.0,False
+257,sour,3.0,False
+258,nutmeg,3.0,False
+258,sour,3.0,False
+259,intense,3.5,True
+259,rum,3.5,True
+259,tea,3.5,True
+260,nutty,3.75,True
+260,astringent,3.75,True
+261,chalky,3.0,False
+261,strong,3.0,False
+261,harsh smoke,3.0,False
+262,rustic,3.25,False
+262,red berry,3.25,False
+262,woody,3.25,False
+263,intense marshmallow,3.5,True
+263,cocoa,3.5,True
+264,chocolate covered cherries,3.5,True
+265,pastey,2.75,False
+265,off spicey,2.75,False
+265,nutty,2.75,False
+266,red berry,3.0,False
+266,strong wine,3.0,False
+266,sour,3.0,False
+267,nutty,3.0,False
+267,mild bitter,3.0,False
+268,dry,3.25,False
+268,cardamom,3.25,False
+268,medicinal,3.25,False
+269,robust,3.75,True
+269,cocoa,3.75,True
+269,fruity,3.75,True
+270,roasted nuts,3.5,True
+270,rich,3.5,True
+270,roasty,3.5,True
+271,floral,3.0,False
+271,molasses,3.0,False
+271,chemical,3.0,False
+272,molasses,3.0,False
+272,earthy,3.0,False
+272,spicy,3.0,False
+273,sweet,3.25,False
+273,sour milk,3.25,False
+274,off,2.75,False
+274,rubbery,2.75,False
+274,burnt molasses,2.75,False
+275,unrefined,2.75,False
+275,fruity,2.75,False
+276,sweet grass,2.75,False
+276,muted spice,2.75,False
+277,rich,3.0,False
+277,leather,3.0,False
+277,woodsy,3.0,False
+278,bright fruit,3.75,True
+278,crisp nibs,3.75,True
+278,cocoa,3.75,True
+279,fatty,2.75,False
+279,nutty,2.75,False
+280,burnt caramel,3.25,False
+280,cocoa,3.25,False
+280,floral,3.25,False
+281,honey with subtle tobacco,3.25,False
+282,oily,2.75,False
+282,flat,2.75,False
+282,woody,2.75,False
+282,sour,2.75,False
+283,complex,3.5,True
+283,fruity,3.5,True
+283,mild bitter,3.5,True
+284,chewy,3.5,True
+284,complex,3.5,True
+284,black pepper,3.5,True
+285,gritty,3.75,True
+285,tart red berry,3.75,True
+285,powerful,3.75,True
+286,roasty,2.75,False
+286,coffee,2.75,False
+286,earthy,2.75,False
+287,astringent,3.0,False
+287,sour,3.0,False
+287,coffee,3.0,False
+288,sandy,3.5,True
+288,tart,3.5,True
+288,sour,3.5,True
+288,sweet,3.5,True
+289,bready,3.5,True
+289,melon,3.5,True
+290,pungent off flavor,2.75,False
+291,sweet,2.5,False
+291,dirty,2.5,False
+291,off notes,2.5,False
+292,sweet,2.75,False
+292,fruit,2.75,False
+292,chemical off note,2.75,False
+293,grassy,3.25,False
+293,savory,3.25,False
+293,sour,3.25,False
+294,acidic,1.5,False
+294,bitter,1.5,False
+294,dry,1.5,False
+295,vegetal,3.0,False
+295,dominant tobacco,3.0,False
+296,spice,3.75,True
+296,woodsy,3.75,True
+296,long lasting,3.75,True
+297,sandy,3.75,True
+297,creamy,3.75,True
+297,berry,3.75,True
+298,mellow,3.75,True
+298,tart,3.75,True
+298,coffee,3.75,True
+299,creamy,4.0,True
+299,fatty,4.0,True
+299,floral,4.0,True
+300,creamy,4.0,True
+300,coconut,4.0,True
+300,tang,4.0,True
+301,dry,2.5,False
+301,floral,2.5,False
+301,bitter,2.5,False
+302,creamy,4.0,True
+302,strawberry,4.0,True
+302,nutty,4.0,True
+303,flat,2.75,False
+303,bread,2.75,False
+303,earthy,2.75,False
+304,oily,3.0,False
+304,intense cocoa,3.0,False
+304,sl. burnt,3.0,False
+305,mild bitter,3.0,False
+305,nut,3.0,False
+305,possible mold,3.0,False
+306,fatty,3.0,False
+306,roasty,3.0,False
+306,earthy,3.0,False
+307,oily,3.25,False
+307,creamy,3.25,False
+307,woody,3.25,False
+308,fatty,3.5,True
+308,raisin,3.5,True
+308,grape,3.5,True
+309,roasty,3.5,True
+309,woody,3.5,True
+309,mint,3.5,True
+310,creamy,3.5,True
+310,cocoa,3.5,True
+310,smokey,3.5,True
+311,oily,3.5,True
+311,fatty,3.5,True
+311,rich,3.5,True
+311,nutty,3.5,True
+312,chunky,3.75,True
+312,very grassy,3.75,True
+312,mild mint,3.75,True
+313,grassy,4.0,True
+313,black pepper,4.0,True
+314,fatty,4.0,True
+314,spicy,4.0,True
+314,gentle roast,4.0,True
+315,fatty,3.25,False
+315,roasty,3.25,False
+315,black pepper,3.25,False
+316,oily,3.5,True
+316,roasted nuts,3.5,True
+316,rich cocoa,3.5,True
+317,roasty,3.25,False
+317,tobacco,3.25,False
+317,earthy,3.25,False
+318,complex,3.75,True
+318,brownie,3.75,True
+318,mint,3.75,True
+318,spice,3.75,True
+319,creamy,4.0,True
+319,homey,4.0,True
+319,nutty,4.0,True
+320,heavy roast,3.5,True
+320,fatty,3.5,True
+320,gateway,3.5,True
+321,oily,4.0,True
+321,subtle,4.0,True
+321,mild coffee,4.0,True
+322,creamy,4.0,True
+322,rich,4.0,True
+322,complex,4.0,True
+323,bold,3.75,True
+323,woody,3.75,True
+323,nut,3.75,True
+323,roasty,3.75,True
+323,creamy,3.75,True
+324,cardboard,1.5,False
+324,very bitter,1.5,False
+324,floral,1.5,False
+325,sticky,3.25,False
+325,lavendar,3.25,False
+325,molasses,3.25,False
+326,sandy,2.75,False
+326,vanilla,2.75,False
+326,candy-like,2.75,False
+327,gritty,2.75,False
+327,sweet,2.75,False
+327,mild coffee,2.75,False
+328,balanced,3.5,True
+328,floral,3.5,True
+328,honey,3.5,True
+329,sweet,3.75,True
+329,rich mocha,3.75,True
+329,acidic,3.75,True
+330,nuts,4.0,True
+330,fruit,4.0,True
+331,very sweet,3.0,False
+331,melon,3.0,False
+331,caramel,3.0,False
+332,oily,3.0,False
+332,vanilla,3.0,False
+332,caramel,3.0,False
+332,dairy,3.0,False
+333,intense,3.25,False
+333,alocohol,3.25,False
+333,floral,3.25,False
+334,fatty,3.5,True
+334,brownie,3.5,True
+334,nutty,3.5,True
+335,intense,3.5,True
+335,cooked banana,3.5,True
+336,intense,3.75,True
+336,cocoa,3.75,True
+336,complex,3.75,True
+337,intense,4.0,True
+337,raisins,4.0,True
+337,roasty,4.0,True
+338,complex,3.75,True
+338,brownie,3.75,True
+338,lime,3.75,True
+338,rich,3.75,True
+339,nutty,3.5,True
+339,slight hammy,3.5,True
+339,rich,3.5,True
+340,simple,3.75,True
+340,rich cocoa,3.75,True
+341,earthy,3.25,False
+341,cherries,3.25,False
+342,sandy,3.75,True
+342,floral,3.75,True
+342,honey,3.75,True
+343,bitter,2.75,False
+343,tart,2.75,False
+343,acidic,2.75,False
+344,roasty,3.0,False
+344,sweet,3.0,False
+344,brownie,3.0,False
+345,bitter,3.25,False
+345,dark berry,3.25,False
+345,fatty,3.25,False
+346,mild smoke,3.25,False
+346,raisins,3.25,False
+346,coffee,3.25,False
+347,citrus,3.25,False
+347,sweet,3.25,False
+347,cocoa,3.25,False
+348,tart,3.5,True
+348,tea,3.5,True
+348,leather,3.5,True
+348,sour,3.5,True
+349,chalky,3.0,False
+349,sandy,3.0,False
+349,tart,3.0,False
+349,bland,3.0,False
+350,fatty,2.75,False
+350,sweet,2.75,False
+350,metallic,2.75,False
+351,sweet,3.0,False
+351,mild molasses,3.0,False
+351,bland,3.0,False
+352,spicy,3.5,True
+352,black pepper,3.5,True
+352,banana,3.5,True
+353,floral,3.5,True
+353,banana,3.5,True
+354,powdery,3.25,False
+354,floral,3.25,False
+354,molasses,3.25,False
+355,gritty,2.75,False
+355,sweet,2.75,False
+355,brownie,2.75,False
+356,dirt,2.5,False
+356,earthy,2.5,False
+356,floral,2.5,False
+357,roasty and under refined,3.0,False
+358,sweet,2.5,False
+358,sour dairy,2.5,False
+359,high roast,3.25,False
+359,coffee,3.25,False
+359,spicy,3.25,False
+360,roasty,3.25,False
+360,fruit,3.25,False
+360,mild metallic,3.25,False
+361,coffee,3.25,False
+361,high roast,3.25,False
+361,spicy,3.25,False
+362,floral,3.5,True
+362,mild citrus,3.5,True
+362,orange,3.5,True
+363,smokey,3.0,False
+363,sour,3.0,False
+364,molasses,3.25,False
+364,sour notes,3.25,False
+365,base cocoa w/ palm notes,3.5,True
+366,off pungent,3.0,False
+366,grassy,3.0,False
+366,melon,3.0,False
+367,vegetal,3.5,True
+367,unique,3.5,True
+368,subtle but refreshing,3.75,True
+369,dirt,2.5,False
+369,floral,2.5,False
+369,sweet,2.5,False
+370,over roasted,2.25,False
+370,bitter,2.25,False
+370,nutty,2.25,False
+371,oily,2.5,False
+371,buttery,2.5,False
+371,intense,2.5,False
+372,creamy,2.75,False
+372,burnt wood,2.75,False
+373,roasty,2.5,False
+373,almost burnt,2.5,False
+373,intense,2.5,False
+374,sandy,2.0,False
+374,dairy,2.0,False
+374,cocoa,2.0,False
+375,creamy,3.0,False
+375,woody,3.0,False
+375,cocoa,3.0,False
+376,dry,2.0,False
+376,flat flavor,2.0,False
+376,astringent,2.0,False
+377,spice,3.0,False
+377,fruit medley,3.0,False
+377,roasty,3.0,False
+378,gritty,3.5,True
+378,sweet,3.5,True
+378,citrus,3.5,True
+379,light color,2.5,False
+379,dirty,2.5,False
+379,musty,2.5,False
+380,light color,3.0,False
+380,dirty,3.0,False
+380,astringent,3.0,False
+381,light color,3.75,True
+381,creamy,3.75,True
+381,hazelnut,3.75,True
+382,intense,2.5,False
+382,earthy,2.5,False
+382,fuel,2.5,False
+383,nutty,3.25,False
+383,intense,3.25,False
+383,leathery,3.25,False
+384,bright fruit,3.5,True
+384,strawberry,3.5,True
+385,fruity,3.75,True
+385,nutty,3.75,True
+385,brownie,3.75,True
+386,intense,3.25,False
+386,black licorice,3.25,False
+386,nutty,3.25,False
+387,spicy,3.25,False
+387,nutty,3.25,False
+387,ends sour,3.25,False
+388,assertive,3.5,True
+388,fruity,3.5,True
+388,acidic,3.5,True
+389,sandy,2.75,False
+389,chalky,2.75,False
+389,earthy,2.75,False
+390,high astringent,2.5,False
+390,sandy,2.5,False
+390,grass,2.5,False
+391,raspberry,3.0,False
+391,dirty,3.0,False
+391,sour,3.0,False
+392,poor texture,3.0,False
+392,earthy,3.0,False
+393,green,2.75,False
+393,vegetal,2.75,False
+393,soil,2.75,False
+393,fuel,2.75,False
+394,intense,3.25,False
+394,spice,3.25,False
+395,intense,3.5,True
+395,marshmallow,3.5,True
+395,fruit,3.5,True
+396,earthy,3.5,True
+396,woody,3.5,True
+396,smoke,3.5,True
+397,rich,3.75,True
+397,nutty,3.75,True
+397,acidic,3.75,True
+398,distinct,3.75,True
+398,short,3.75,True
+398,dried fruit,3.75,True
+399,mild cocoa,3.75,True
+399,astringent,3.75,True
+400,deep cocoa,3.5,True
+400,fatty,3.5,True
+400,dairy,3.5,True
+401,rustic,3.0,False
+401,sweet,3.0,False
+401,one dimensional,3.0,False
+402,rustic,3.25,False
+402,gritty,3.25,False
+402,sweet,3.25,False
+402,fruit,3.25,False
+403,creamy,3.75,True
+403,blueberry,3.75,True
+403,black pepper,3.75,True
+404,oily,3.75,True
+404,cherry,3.75,True
+404,rich cocoa,3.75,True
+405,distinct lemon,4.0,True
+406,creamy,4.0,True
+406,nutty,4.0,True
+406,banana,4.0,True
+406,rich,4.0,True
+407,silky,3.25,False
+407,"""andes"" mint",3.25,False
+407,off nutty,3.25,False
+408,creamy,3.5,True
+408,earthy,3.5,True
+408,dark roast,3.5,True
+409,gritty,3.5,True
+409,fudge-like,3.5,True
+409,nutty,3.5,True
+410,intense,3.5,True
+410,roasty,3.5,True
+410,rich cocoa,3.5,True
+411,creamy,3.75,True
+411,mild spice,3.75,True
+411,hazelnut,3.75,True
+412,creamy,4.0,True
+412,mild spice,4.0,True
+412,cocoa,4.0,True
+413,rich,3.5,True
+413,cherries,3.5,True
+413,acidic,3.5,True
+414,cocoa butter dominates,2.75,False
+414,cocoa,2.75,False
+415,intense,2.75,False
+415,sweet,2.75,False
+415,vanilla dominate,2.75,False
+416,cocoa base,3.0,False
+416,sweet,3.0,False
+416,earthy,3.0,False
+417,sour milk,3.0,False
+417,off,3.0,False
+417,late tart,3.0,False
+418,dried fruit,3.25,False
+418,sour,3.25,False
+418,nutella,3.25,False
+419,balanced,3.5,True
+419,dairy,3.5,True
+419,spicy,3.5,True
+420,high astringent,3.0,False
+420,earthy,3.0,False
+421,creamy,3.25,False
+421,complex,3.25,False
+421,astingent,3.25,False
+422,floral,3.5,True
+422,rum,3.5,True
+423,herbal,3.5,True
+423,cocoa tea,3.5,True
+424,complex,3.5,True
+424,floral,3.5,True
+424,spicy,3.5,True
+424,fruit,3.5,True
+425,smooth,3.5,True
+425,slow,3.5,True
+425,mild grape,3.5,True
+426,chocolate and grapes,4.0,True
+427,klingy,1.5,False
+427,hint of fruit,1.5,False
+427,very bitter,1.5,False
+428,cloying,2.5,False
+428,fatty,2.5,False
+428,bitter,2.5,False
+429,sandy,3.5,True
+429,sweet,3.5,True
+429,bold citrus,3.5,True
+430,dry,3.5,True
+430,spicy,3.5,True
+430,fruity,3.5,True
+431,bitter,1.0,False
+431,cocoa,1.0,False
+432,sweet,2.75,False
+432,metallic,2.75,False
+432,vanilla,2.75,False
+433,burnt up front,2.25,False
+434,burnt coffee,2.5,False
+434,fatty,2.5,False
+435,nutty,3.0,False
+435,ashey,3.0,False
+435,coffee,3.0,False
+436,fatty,3.5,True
+436,controlled bitter,3.5,True
+436,fruit,3.5,True
+437,intense,2.5,False
+437,ashey,2.5,False
+437,earthen,2.5,False
+438,intense,3.0,False
+438,fatty,3.0,False
+438,brownie,3.0,False
+439,oily surface,3.5,True
+439,berry,3.5,True
+439,cream,3.5,True
+440,nutty,2.5,False
+440,burnt,2.5,False
+440,fuel,2.5,False
+441,sweet,2.75,False
+441,acidic,2.75,False
+441,fatty,2.75,False
+442,strong nutty with off notes,3.0,False
+443,sandy,3.0,False
+443,bold,3.0,False
+443,cherry,3.0,False
+444,dairy,3.25,False
+444,chocolate,3.25,False
+444,mild fruit,3.25,False
+445,spice,3.25,False
+445,oats,3.25,False
+445,nutty,3.25,False
+445,fatty,3.25,False
+446,spice,3.25,False
+446,honey,3.25,False
+446,fatty,3.25,False
+447,single note of cocoa,3.5,True
+447,fatty,3.5,True
+448,cocoa base,3.75,True
+448,fruit,3.75,True
+448,creamy,3.75,True
+449,grainy,2.0,False
+449,intense,2.0,False
+449,bitter,2.0,False
+450,perfume,2.5,False
+450,chemical off note,2.5,False
+451,crumbly,2.75,False
+451,cinamon,2.75,False
+452,sweet,3.0,False
+452,floral,3.0,False
+452,yogurt,3.0,False
+453,sticky,3.25,False
+453,sweet,3.25,False
+453,grassy,3.25,False
+454,sandy,3.5,True
+454,sweet,3.5,True
+454,spicy,3.5,True
+455,mild smoke,3.5,True
+455,melon,3.5,True
+456,tart,3.75,True
+456,malt,3.75,True
+456,mild smoke,3.75,True
+457,burnt blueberry,3.0,False
+457,off,3.0,False
+458,unusually tart,3.25,False
+458,nutty,3.25,False
+459,intense,3.25,False
+459,cooked black licorice,3.25,False
+460,strong tobacco,3.25,False
+460,grassy,3.25,False
+461,fatty,2.75,False
+461,fruit,2.75,False
+461,muted,2.75,False
+462,fatty,3.0,False
+462,woody,3.0,False
+462,coffee,3.0,False
+463,floral,3.25,False
+463,earthy,3.25,False
+463,acidic,3.25,False
+464,woody,3.5,True
+464,spicy,3.5,True
+464,tobacco,3.5,True
+465,acidic,3.5,True
+465,astringent,3.5,True
+465,spicy,3.5,True
+466,sweet,3.0,False
+466,marshmallow,3.0,False
+467,nutty,3.25,False
+467,grain,3.25,False
+467,late choco,3.25,False
+468,mild smoke,3.25,False
+468,sweet edge,3.25,False
+469,overly sweet,3.5,True
+469,mild spice,3.5,True
+470,sweet,3.5,True
+470,grassy,3.5,True
+470,nutty,3.5,True
+471,off notes,2.0,False
+471,vanilla,2.0,False
+472,sandy,3.0,False
+472,intense,3.0,False
+472,sweet,3.0,False
+472,rich,3.0,False
+473,molasses,3.25,False
+473,rich,3.25,False
+473,vegetal,3.25,False
+474,sandy,2.5,False
+474,fruity,2.5,False
+474,acidic,2.5,False
+474,metallic,2.5,False
+475,molasses,2.75,False
+475,cocoa,2.75,False
+476,sandy,3.0,False
+476,tobacco,3.0,False
+476,molasses,3.0,False
+477,mild metallic and spice,3.0,False
+478,sandy,3.25,False
+478,nutty,3.25,False
+478,cocoa,3.25,False
+479,sandy,3.25,False
+479,molasses,3.25,False
+479,spice,3.25,False
+480,sandy,3.5,True
+480,mild intensity,3.5,True
+480,fruit,3.5,True
+481,soapy,2.75,False
+481,earthy,2.75,False
+482,caramel,3.5,True
+482,molasses,3.5,True
+482,fruit,3.5,True
+483,caramel,3.5,True
+483,sweet,3.5,True
+483,delicate,3.5,True
+484,roasty,3.5,True
+484,black pepper,3.5,True
+484,nutty,3.5,True
+485,nutty,3.5,True
+485,floral,3.5,True
+485,roasty,3.5,True
+486,med roast,3.75,True
+486,grassy,3.75,True
+486,dried fruit,3.75,True
+487,bright fruit,4.0,True
+487,molasses,4.0,True
+487,nutty,4.0,True
+488,nutty,3.25,False
+488,roasty,3.25,False
+488,caramel,3.25,False
+489,smooth,3.5,True
+489,mellow,3.5,True
+489,floral,3.5,True
+490,smooth,3.75,True
+490,caramel,3.75,True
+490,dried fruit,3.75,True
+491,complex,4.0,True
+491,strawberry,4.0,True
+491,floral,4.0,True
+492,mild strawberry,4.0,True
+492,cocoa,4.0,True
+492,acidic,4.0,True
+493,burnt rubber,2.5,False
+493,leather,2.5,False
+494,mild fruit,2.75,False
+494,off notes,2.75,False
+495,nutty,2.75,False
+495,roasty,2.75,False
+495,smokey,2.75,False
+496,creamy,3.0,False
+496,woody,3.0,False
+496,slight cherry,3.0,False
+497,sticky,2.75,False
+497,mild mint,2.75,False
+497,bitter,2.75,False
+498,sandy,2.75,False
+498,roasty,2.75,False
+498,coffee,2.75,False
+499,cherry,3.0,False
+499,sour milk,3.0,False
+499,brownie,3.0,False
+500,vanilla,3.0,False
+500,sour,3.0,False
+500,bubblegum,3.0,False
+501,dominate grape,3.25,False
+501,plastic off note,3.25,False
+502,dark roast,3.0,False
+502,rich cocoa,3.0,False
+503,butter,3.5,True
+503,roasty,3.5,True
+503,cocoa,3.5,True
+503,nutty,3.5,True
+504,slightly metallic,3.25,False
+504,woody,3.25,False
+504,berry,3.25,False
+505,dry,3.0,False
+505,sandy,3.0,False
+505,cocoa,3.0,False
+506,very sweet,2.75,False
+506,very spicey,2.75,False
+507,green,3.5,True
+507,leafy,3.5,True
+508,spicy,3.0,False
+508,chocolatey,3.0,False
+508,atypical,3.0,False
+509,sl. chalky,3.5,True
+509,floral,3.5,True
+509,pure,3.5,True
+510,early fruit,3.25,False
+510,earthy,3.25,False
+510,alcohol,3.25,False
+511,dried fruit,3.25,False
+511,banana,3.25,False
+511,sweet,3.25,False
+511,vanilla,3.25,False
+512,cocoa,3.5,True
+512,subtle peanut butter,3.5,True
+513,floral,3.25,False
+513,earthy,3.25,False
+514,bland,3.0,False
+514,mild choco & leather,3.0,False
+515,powdery,3.25,False
+515,bland,3.25,False
+515,mild choco,3.25,False
+516,roasty,2.75,False
+516,sour milk,2.75,False
+516,off note,2.75,False
+517,high roast,3.5,True
+517,banana raspberry,3.5,True
+518,grassy,2.5,False
+518,rubbery,2.5,False
+519,chunky,3.25,False
+519,spicy,3.25,False
+519,rubbery,3.25,False
+520,flat,2.5,False
+520,metallic,2.5,False
+520,floral,2.5,False
+521,spicy,2.5,False
+521,earthy off notes,2.5,False
+522,flat,2.75,False
+522,floral,2.75,False
+522,medicinal,2.75,False
+523,sugar dominates,3.0,False
+523,molasses,3.0,False
+524,mild,3.75,True
+524,fruity then nutty,3.75,True
+525,mild,3.75,True
+525,earthy,3.75,True
+525,grassy,3.75,True
+526,sticky,2.5,False
+526,bitter,2.5,False
+526,molasses,2.5,False
+526,tart,2.5,False
+527,sticky,2.5,False
+527,coconut,2.5,False
+527,sour,2.5,False
+527,bitter,2.5,False
+528,gritty,2.5,False
+528,molasses,2.5,False
+528,earthy,2.5,False
+529,roasty,2.75,False
+529,cocoa,2.75,False
+529,molasses,2.75,False
+530,nutty,2.75,False
+530,roasty,2.75,False
+530,bitter,2.75,False
+531,gritty,3.0,False
+531,sweet,3.0,False
+531,molasses,3.0,False
+532,sandy,3.0,False
+532,rich,3.0,False
+532,roasty,3.0,False
+532,earthy,3.0,False
+533,gritty,3.0,False
+533,nutty,3.0,False
+533,caramel,3.0,False
+534,molasses,3.25,False
+534,tart,3.25,False
+534,floral,3.25,False
+535,unrefined,2.75,False
+535,odd,2.75,False
+535,vegetal,2.75,False
+536,earthy,3.25,False
+536,coffee,3.25,False
+536,mild,3.25,False
+536,tang,3.25,False
+537,bold,3.5,True
+537,rich cocoa,3.5,True
+537,coffee,3.5,True
+538,nuts,3.75,True
+538,coffee,3.75,True
+538,peanut butter,3.75,True
+539,sandy,2.5,False
+539,fruity,2.5,False
+539,burnt,2.5,False
+540,sandy,2.75,False
+540,sweet,2.75,False
+540,cocoa,2.75,False
+541,tart,3.25,False
+541,bright fruit,3.25,False
+541,sour coffee,3.25,False
+542,intense orange,3.75,True
+542,floral notes,3.75,True
+543,floral,3.75,True
+543,orange,3.75,True
+543,cocoa,3.75,True
+544,mild bitter,3.75,True
+544,fruit,3.75,True
+544,spice,3.75,True
+545,nutty,2.75,False
+545,mild dried fruit,2.75,False
+545,sandy,2.75,False
+545,off,2.75,False
+546,spicy,3.25,False
+546,banana,3.25,False
+547,nutty,3.0,False
+547,honey,3.0,False
+547,grassy,3.0,False
+548,fatty,2.5,False
+548,vanilla,2.5,False
+548,mass market,2.5,False
+549,sandy,2.5,False
+549,tart,2.5,False
+549,ham,2.5,False
+549,sweet,2.5,False
+550,high astringent,2.75,False
+550,fruit,2.75,False
+550,roasty,2.75,False
+551,sandy,2.75,False
+551,sweet,2.75,False
+552,coarse,3.0,False
+552,vegetal,3.0,False
+552,nibby,3.0,False
+553,rustic,3.25,False
+553,sweet,3.25,False
+553,brownie,3.25,False
+553,banana,3.25,False
+554,grainy,3.25,False
+554,sweet,3.25,False
+554,whole bean,3.25,False
+555,melon,3.25,False
+555,mild spice,3.25,False
+555,cocoa,3.25,False
+556,hazelnut,3.25,False
+556,bold,3.25,False
+556,strong roast,3.25,False
+557,full flavor w/ dominant roast,3.5,True
+558,earthy,2.5,False
+558,floral,2.5,False
+558,mild bitter,2.5,False
+559,sweet,2.5,False
+559,cardboard,2.5,False
+560,sweet,3.0,False
+560,marshmallow,3.0,False
+561,long lasting,3.5,True
+561,cocoa base,3.5,True
+562,chewy,3.25,False
+562,fudge-like,3.25,False
+562,perfume,3.25,False
+563,oily,3.25,False
+563,grassy,3.25,False
+563,minty,3.25,False
+564,earthy,3.25,False
+564,sweet,3.25,False
+565,spicey,3.5,True
+565,cocoa,3.5,True
+566,coarse,2.5,False
+566,sweet,2.5,False
+566,sour,2.5,False
+566,leathery,2.5,False
+567,gritty,2.5,False
+567,mild bitter,2.5,False
+567,off notes,2.5,False
+568,dry,2.5,False
+568,ashey,2.5,False
+568,medicinal,2.5,False
+569,fatty,2.75,False
+569,cigarette butt,2.75,False
+569,coffee,2.75,False
+570,oily,3.0,False
+570,muted,3.0,False
+570,fruity,3.0,False
+571,roasty,3.0,False
+571,tart,3.0,False
+571,slight burnt,3.0,False
+572,slow,3.0,False
+572,fatty,3.0,False
+572,subdued,3.0,False
+572,nutty,3.0,False
+573,rich,3.5,True
+573,raisiny,3.5,True
+573,molasses,3.5,True
+574,mild lemon,3.75,True
+574,cocoa,3.75,True
+574,crisp nibs,3.75,True
+575,fruity,3.75,True
+575,honey,3.75,True
+575,cocoa,3.75,True
+575,roasty,3.75,True
+576,cherry,4.0,True
+576,perfectly balanced roast,4.0,True
+577,roasty,3.5,True
+577,cocoa,3.5,True
+577,sandy,3.5,True
+577,coffee at,3.5,True
+578,hint of lemon,3.75,True
+578,classic brownie,3.75,True
+579,gritty,2.75,False
+579,sweet,2.75,False
+579,hot cocoa,2.75,False
+580,sweet,2.75,False
+580,sandy,2.75,False
+580,spicy,2.75,False
+581,bold,3.75,True
+581,spice,3.75,True
+581,hit of anise,3.75,True
+582,roasty,3.0,False
+582,hammy,3.0,False
+582,nutty,3.0,False
+583,cocoa,3.25,False
+583,woody,3.25,False
+583,basic,3.25,False
+584,rich cocoa,3.5,True
+584,floral,3.5,True
+584,acidic,3.5,True
+585,basic cocoa,3.5,True
+585,mild fruit,3.5,True
+585,sweet,3.5,True
+586,smooth,3.75,True
+586,spicy,3.75,True
+586,cocoa,3.75,True
+587,creamy,4.0,True
+587,dried fruit,4.0,True
+587,nutty,4.0,True
+588,oily,3.75,True
+588,citrus,3.75,True
+588,orange,3.75,True
+589,sweet,3.0,False
+589,peanut butter,3.0,False
+590,red berry,2.75,False
+590,bitter,2.75,False
+590,roasty,2.75,False
+590,sour,2.75,False
+591,chalky,1.0,False
+591,musty,1.0,False
+591,very bitter,1.0,False
+592,bitter,3.0,False
+592,light lime,3.0,False
+592,sour,3.0,False
+593,dry,3.75,True
+593,sandy,3.75,True
+593,cocoa,3.75,True
+593,coffee,3.75,True
+594,short,3.75,True
+594,mild cocoa,3.75,True
+594,mild fruit,3.75,True
+595,spice,3.5,True
+595,earthy,3.5,True
+595,honey,3.5,True
+595,sour,3.5,True
+596,blueberry,3.5,True
+596,sweet edge,3.5,True
+596,pure,3.5,True
+597,creamy,3.5,True
+597,floral,3.5,True
+597,bourbon,3.5,True
+598,balanced,3.5,True
+598,anise,3.5,True
+598,creamy,3.5,True
+599,raw,2.25,False
+599,dirty,2.25,False
+599,metallic,2.25,False
+599,dry,2.25,False
+600,molasses,3.0,False
+600,dried fruit,3.0,False
+600,tart,3.0,False
+600,off,3.0,False
+601,rich cocoa,3.25,False
+601,tart,3.25,False
+601,papery,3.25,False
+602,sweet,3.25,False
+602,cocoa,3.25,False
+602,cardboard off,3.25,False
+603,very sour,2.75,False
+603,mildly bitter,2.75,False
+604,slightly burnt,2.75,False
+604,mildly bitter,2.75,False
+605,dry,3.25,False
+605,coffee,3.25,False
+605,sour,3.25,False
+606,minty,3.75,True
+606,nutty,3.75,True
+606,nutmeg,3.75,True
+607,cocoa then roasted nut,3.25,False
+608,bold,3.5,True
+608,roasty,3.5,True
+608,sticky,3.5,True
+608,brownie,3.5,True
+609,woody,2.75,False
+609,nutty,2.75,False
+609,off sour note,2.75,False
+610,cocoa,2.5,False
+610,grass,2.5,False
+610,off notes,2.5,False
+611,off,2.5,False
+611,harsh,2.5,False
+611,dirty,2.5,False
+611,chemical,2.5,False
+612,spicy,3.25,False
+612,vanilla,3.25,False
+612,sweet,3.25,False
+612,cocoa,3.25,False
+613,cocoa,3.5,True
+613,mild fruit,3.5,True
+614,creamy,3.0,False
+614,woodsy,3.0,False
+614,cocoa,3.0,False
+615,intense,3.0,False
+615,tangy,3.0,False
+615,berry,3.0,False
+615,sour,3.0,False
+616,lemon,3.0,False
+616,sour,3.0,False
+616,slight metallic,3.0,False
+617,creamy,3.0,False
+617,buttery,3.0,False
+617,non descript,3.0,False
+618,woodsy,3.25,False
+618,nutty,3.25,False
+619,slow,3.5,True
+619,less intense berry,3.5,True
+619,nutty,3.5,True
+620,dark berry,3.75,True
+620,winey,3.75,True
+621,harsh aroma,2.5,False
+621,melon floral,2.5,False
+621,off,2.5,False
+622,fruity,3.0,False
+622,bland,3.0,False
+623,dry,3.0,False
+623,spicy,3.0,False
+623,woody,3.0,False
+624,coffee and cocoa,3.25,False
+625,oily,3.25,False
+625,fatty,3.25,False
+625,rum,3.25,False
+626,oily,3.25,False
+626,coffee,3.25,False
+627,high intensity bitter,1.5,False
+628,silky,3.5,True
+628,minty,3.5,True
+629,sandy,3.5,True
+629,sweet,3.5,True
+629,tart red berry,3.5,True
+630,creamy,3.75,True
+630,nutty,3.75,True
+630,cocoa,3.75,True
+631,oily,3.25,False
+631,fragrant,3.25,False
+631,spciy,3.25,False
+632,oily,3.75,True
+632,rich cocoa,3.75,True
+632,nutty,3.75,True
+633,this is not chocolate,1.0,False
+634,spice,3.25,False
+634,roasty,3.25,False
+634,off fatty note,3.25,False
+635,sandy,3.25,False
+635,sweet,3.25,False
+635,smokey,3.25,False
+636,acidic,3.25,False
+636,sweet,3.25,False
+636,cucumber,3.25,False
+637,sandy,3.25,False
+637,sweet,3.25,False
+637,spicy,3.25,False
+637,roasty,3.25,False
+638,sandy,3.5,True
+638,sweet,3.5,True
+638,nutty,3.5,True
+639,true to sugar,2.5,False
+639,molasses,2.5,False
+640,banana nut,2.75,False
+641,oily,3.25,False
+641,mild bitter,3.25,False
+641,nutty,3.25,False
+641,fruit,3.25,False
+642,creamy,3.75,True
+642,complex,3.75,True
+642,fruity,3.75,True
+643,deep cherry,3.25,False
+643,earthy,3.25,False
+643,rubbery,3.25,False
+644,nutty,3.25,False
+644,citrus,3.25,False
+645,bold,3.25,False
+645,black tea,3.25,False
+645,floral,3.25,False
+645,banana,3.25,False
+646,banana,3.5,True
+646,spicy,3.5,True
+646,grassy,3.5,True
+647,sticky,3.75,True
+647,cocoa,3.75,True
+647,honey,3.75,True
+648,sandy,3.25,False
+648,sweet,3.25,False
+648,basic cocoa base,3.25,False
+649,rich malt,3.5,True
+650,raspberry,3.5,True
+650,cocoa,3.5,True
+651,raisins,3.5,True
+651,honey,3.5,True
+651,molassses,3.5,True
+652,deep cocoa,3.75,True
+652,fruit,3.75,True
+652,melon,3.75,True
+653,vanilla,3.25,False
+653,banana,3.25,False
+653,citrus,3.25,False
+654,sandy,2.75,False
+654,candy like vanilla,2.75,False
+654,off,2.75,False
+655,hammy,2.75,False
+655,sour,2.75,False
+655,astringent,2.75,False
+656,off,2.25,False
+656,pungent,2.25,False
+656,intense,2.25,False
+657,oily,2.75,False
+657,grapes,2.75,False
+657,pungent,2.75,False
+658,floral,3.0,False
+658,sour,3.0,False
+658,synthetic,3.0,False
+658,off,3.0,False
+659,floral,3.5,True
+659,banana,3.5,True
+660,sweet,2.5,False
+660,vinegar,2.5,False
+661,harsh woody/green,2.5,False
+661,cocoa base,2.5,False
+662,fresh fruit,3.0,False
+662,sour cherry,3.0,False
+662,roasty,3.0,False
+663,raisiny,3.5,True
+663,slight anise,3.5,True
+663,roasty,3.5,True
+664,dried fruit,3.0,False
+664,tannic,3.0,False
+665,grassy,3.25,False
+665,green,3.25,False
+665,candy spice,3.25,False
+666,spicy,3.75,True
+666,fudgey,3.75,True
+667,acidic,2.75,False
+667,sour,2.75,False
+667,cocoa,2.75,False
+668,licorice,3.25,False
+668,sour,3.25,False
+668,rich cocoa,3.25,False
+669,roasty,3.5,True
+669,oreo shell,3.5,True
+669,coffee,3.5,True
+670,mild smoke,3.5,True
+670,raspberry,3.5,True
+670,cocoa,3.5,True
+671,roasty,2.75,False
+671,spicy,2.75,False
+671,nutty,2.75,False
+672,heavy roast,3.5,True
+672,blackberry,3.5,True
+673,gummy,3.5,True
+673,nutty,3.5,True
+673,bourbon,3.5,True
+674,cherry,3.75,True
+674,rich choco,3.75,True
+675,intense,3.0,False
+675,roasty,3.0,False
+675,coffee,3.0,False
+675,raisin,3.0,False
+676,cherry,3.75,True
+676,rich choco,3.75,True
+677,cocoa,3.0,False
+677,sour,3.0,False
+677,toffee,3.0,False
+677,earthy,3.0,False
+678,vegetal,3.0,False
+678,high astringency,3.0,False
+679,nutty,3.25,False
+679,moderate acidity,3.25,False
+680,ripe orange,3.5,True
+680,citrus,3.5,True
+681,green apple,3.5,True
+681,sticky,3.5,True
+682,pungent,2.75,False
+682,woody,2.75,False
+682,choco pudding,2.75,False
+683,pungent,2.75,False
+683,sour,2.75,False
+683,tart,2.75,False
+683,intense,2.75,False
+684,grape,3.25,False
+684,pungent,3.25,False
+685,orange soda,3.25,False
+685,sour,3.25,False
+686,dairy,3.5,True
+686,honey,3.5,True
+686,cocoa,3.5,True
+687,faint fruit,3.5,True
+687,basic fudgey,3.5,True
+688,distinct choco and graham,4.0,True
+689,grassy,3.25,False
+689,fruity,3.25,False
+689,brownie,3.25,False
+690,brownie,3.25,False
+690,red berry,3.25,False
+691,cocoa flavor dominates,3.25,False
+692,light caramel,3.0,False
+692,sl. dry,3.0,False
+692,earthy,3.0,False
+693,dark woody,3.0,False
+693,plum,3.0,False
+693,astringent,3.0,False
+694,wood,3.25,False
+694,holiday spice,3.25,False
+694,soap,3.25,False
+695,oily,3.5,True
+695,dried fruit,3.5,True
+695,vanilla,3.5,True
+696,gummy,3.0,False
+696,fatty,3.0,False
+696,caramel,3.0,False
+697,nutty,3.25,False
+697,ashey,3.25,False
+697,spicy pepper,3.25,False
+698,spicy,3.75,True
+699,oily,3.75,True
+699,toffee,3.75,True
+699,hints of fruit,3.75,True
+700,sweet spice,4.0,True
+700,floral,4.0,True
+701,fatty,3.25,False
+701,sunflower,3.25,False
+701,peanutbutter,3.25,False
+702,nut,2.75,False
+702,tobacco,2.75,False
+702,burnt,2.75,False
+702,off notes,2.75,False
+703,raisins,3.0,False
+703,astringent,3.0,False
+704,floral,3.25,False
+704,licorice,3.25,False
+704,roasty,3.25,False
+705,muted,3.0,False
+705,creamy,3.0,False
+705,grapes,3.0,False
+705,fatty,3.0,False
+706,muted,3.25,False
+706,creamy,3.25,False
+706,basic cocoa,3.25,False
+707,sweet,3.0,False
+707,strong sour,3.0,False
+707,acidic,3.0,False
+708,intense,3.0,False
+708,sweet,3.0,False
+708,brownie,3.0,False
+709,roasty,3.25,False
+709,nutty,3.25,False
+709,sweet,3.25,False
+710,bold,3.25,False
+710,floral,3.25,False
+710,rum,3.25,False
+711,mild cherry,3.25,False
+711,fatty,3.25,False
+712,nice melt,3.25,False
+712,odd rubber notes,3.25,False
+713,vanilla,2.5,False
+713,fatty,2.5,False
+713,basic cocoa,2.5,False
+714,chalky,2.75,False
+714,vanilla,2.75,False
+714,caramel,2.75,False
+715,fatty,2.75,False
+715,powdery,2.75,False
+715,nut,2.75,False
+715,sl. burnt,2.75,False
+716,texture issues,3.5,True
+716,brownie,3.5,True
+717,one dimensional,3.5,True
+717,brownie,3.5,True
+718,high roast,2.5,False
+718,intense,2.5,False
+718,fatty,2.5,False
+719,high roast,3.0,False
+719,fruit,3.0,False
+720,sandy,2.5,False
+720,cloying,2.5,False
+720,rich cocoa,2.5,False
+721,dark coffee,3.0,False
+721,cocoa,3.0,False
+722,cinamon,3.0,False
+722,nutmeg,3.0,False
+722,coffee,3.0,False
+723,nutty,3.0,False
+723,simple,3.0,False
+723,sweet,3.0,False
+724,waxy,3.0,False
+724,tobacco,3.0,False
+724,smokey,3.0,False
+725,mild mint,3.0,False
+725,basic cocoa,3.0,False
+726,fatty,3.75,True
+726,rich cocoa,3.75,True
+726,roasty,3.75,True
+727,smokey,3.0,False
+727,chalky,3.0,False
+727,berry,3.0,False
+727,caramel,3.0,False
+728,metallic,2.5,False
+728,dirt/ earthy,2.5,False
+729,dirty,2.5,False
+729,floral,2.5,False
+729,unrefined,2.5,False
+730,mild bitter,3.0,False
+730,fatty,3.0,False
+730,grassy,3.0,False
+731,vanilla,2.5,False
+731,chemical,2.5,False
+731,rubber,2.5,False
+732,smokey,3.0,False
+732,roasty,3.0,False
+732,acidic,3.0,False
+732,rich,3.0,False
+733,red berry,3.5,True
+733,lingering coffee,3.5,True
+734,sticky,3.5,True
+734,woodsy,3.5,True
+734,rum,3.5,True
+735,intense fruit,2.75,False
+735,bitter ending,2.75,False
+736,sandy,2.75,False
+736,flat,2.75,False
+736,hint of berry,2.75,False
+737,sticky,2.75,False
+737,very roasty,2.75,False
+737,nutty,2.75,False
+738,earthy,3.0,False
+738,tart,3.0,False
+738,sour,3.0,False
+739,grassy,3.25,False
+739,tea,3.25,False
+739,late sour,3.25,False
+740,dry,2.75,False
+740,mint,2.75,False
+740,medicinal,2.75,False
+741,oily,3.25,False
+741,black pepper,3.25,False
+741,roasty,3.25,False
+742,butter,3.5,True
+742,floral,3.5,True
+742,rum,3.5,True
+743,mild fruit and spice,3.5,True
+743,roasty,3.5,True
+744,sticky,3.75,True
+744,rich,3.75,True
+744,cherry,3.75,True
+745,tropical berry,3.5,True
+745,intense,3.5,True
+746,blackberry,3.75,True
+746,raisns,3.75,True
+747,sticky,3.75,True
+747,roasty nibs,3.75,True
+747,grapes,3.75,True
+748,well defined,4.0,True
+748,creamy,4.0,True
+748,cherry,4.0,True
+749,cocoa,3.75,True
+749,tea,3.75,True
+749,malt,3.75,True
+750,sticky,3.75,True
+750,dried fruit,3.75,True
+750,toast,3.75,True
+750,cocoa,3.75,True
+751,creamy,4.0,True
+751,sticky,4.0,True
+751,dried fruit,4.0,True
+752,burnt honey,3.5,True
+752,earthy,3.5,True
+753,sl. bitter,3.75,True
+753,black licorice,3.75,True
+753,dried fig,3.75,True
+754,dried fruit,4.0,True
+754,fig,4.0,True
+754,astringent,4.0,True
+754,sticky,4.0,True
+755,late cocoa,2.5,False
+755,harsh,2.5,False
+755,off notes,2.5,False
+756,cocoa,2.75,False
+756,raw,2.75,False
+756,dirty,2.75,False
+756,chemical,2.75,False
+757,complex,3.0,False
+757,sweet,3.0,False
+757,sour,3.0,False
+757,grassy,3.0,False
+758,bland,3.0,False
+758,fatty,3.0,False
+758,fruit,3.0,False
+759,mild cherry,3.25,False
+759,earthy,3.25,False
+760,fatty,3.25,False
+760,rasin,3.25,False
+760,nutty,3.25,False
+761,nutty,3.5,True
+761,caramel,3.5,True
+761,toffee,3.5,True
+762,intense,3.0,False
+762,spicy,3.0,False
+762,floral,3.0,False
+763,creamy,3.75,True
+763,nutty,3.75,True
+763,fruity,3.75,True
+764,acidic,1.5,False
+764,astringent,1.5,False
+764,unpleasant,1.5,False
+765,sticky,3.0,False
+765,floral,3.0,False
+766,long lasting,3.0,False
+766,fruit,3.0,False
+767,floral,3.25,False
+767,olive,3.25,False
+768,creamy,3.5,True
+768,basic cocoa,3.5,True
+769,sticky,3.25,False
+769,smoke,3.25,False
+769,ham,3.25,False
+769,earthy,3.25,False
+770,mild spice,3.25,False
+770,licorice,3.25,False
+771,fruity,3.5,True
+771,basic cocoa,3.5,True
+772,smooth,3.5,True
+772,banana,3.5,True
+772,cocoa,3.5,True
+773,creamy,3.75,True
+773,smokey,3.75,True
+773,tobacco,3.75,True
+774,creamy,4.0,True
+774,complex,4.0,True
+774,coffee,4.0,True
+775,creamy,4.0,True
+775,nuts,4.0,True
+775,woody,4.0,True
+775,cocoa,4.0,True
+776,creamy,4.0,True
+776,mint,4.0,True
+776,tobacco,4.0,True
+776,olive,4.0,True
+777,cucumber,3.0,False
+777,hot spices,3.0,False
+778,creamy,3.0,False
+778,woody,3.0,False
+778,earthy,3.0,False
+779,sticky,3.5,True
+779,grassy,3.5,True
+779,coffee,3.5,True
+780,sticky,3.75,True
+780,olive,3.75,True
+781,subtle,3.0,False
+781,caramel,3.0,False
+781,sour milk,3.0,False
+782,smooth,3.5,True
+782,intense,3.5,True
+782,smoke,3.5,True
+782,nut,3.5,True
+783,sticky,3.5,True
+783,nutty,3.5,True
+784,creamy,3.75,True
+784,coffee,3.75,True
+784,caramel,3.75,True
+785,smooth,3.0,False
+785,fruit,3.0,False
+785,coffee,3.0,False
+785,bitter,3.0,False
+786,floral,3.75,True
+786,well developed,3.75,True
+786,creamy,3.75,True
+787,nutty,3.75,True
+787,strawberry,3.75,True
+787,creamy,3.75,True
+788,creamy,4.0,True
+788,sticky,4.0,True
+788,fruit,4.0,True
+789,burnt rubber,2.5,False
+789,molasses,2.5,False
+790,bitter,2.75,False
+790,molasses,2.75,False
+790,marshmallow,2.75,False
+791,fruity,2.75,False
+791,molasses,2.75,False
+792,licorice,2.75,False
+792,molasses,2.75,False
+792,rubber,2.75,False
+793,molasses notes from sugar,2.75,False
+794,near perfect shine,3.5,True
+794,cocoa,3.5,True
+795,molasses,3.5,True
+795,fruit,3.5,True
+796,molasses notes dominate,3.25,False
+797,dry,2.5,False
+797,earthy,2.5,False
+797,walnut,2.5,False
+798,dry,2.75,False
+798,sour,2.75,False
+798,sweet,2.75,False
+798,mild fruit,2.75,False
+799,dry,3.0,False
+799,cocoa,3.0,False
+799,grassy,3.0,False
+799,spicy,3.0,False
+800,chalky,2.5,False
+800,bread,2.5,False
+800,dirt,2.5,False
+801,caramel and cocoa,3.5,True
+802,rich cocoa,3.75,True
+802,fruity,3.75,True
+802,strong floral,3.75,True
+803,dark forest berry,3.75,True
+803,spice,3.75,True
+804,licorice,3.0,False
+804,leathery,3.0,False
+805,intense,3.25,False
+805,almond,3.25,False
+805,coffee,3.25,False
+806,heavy roast,3.5,True
+806,woody,3.5,True
+806,berry,3.5,True
+807,intense cocoa,3.5,True
+808,dried fruit,3.75,True
+808,grapes,3.75,True
+808,sour,3.75,True
+809,creamy,3.75,True
+809,nutty,3.75,True
+810,sandy,3.5,True
+810,full bodied,3.5,True
+810,spicy,3.5,True
+811,black pepper,3.75,True
+811,rich,3.75,True
+811,intense,3.75,True
+812,intense,4.0,True
+812,spicy,4.0,True
+812,butterscotch,4.0,True
+813,candy like off flavor,2.75,False
+814,intense earthy,3.25,False
+814,cocoa,3.25,False
+814,roasty,3.25,False
+815,cocoa,3.5,True
+815,honey,3.5,True
+815,watery,3.5,True
+815,sweet,3.5,True
+816,fruit,3.5,True
+816,holiday spice,3.5,True
+817,coarse,3.25,False
+817,earthy,3.25,False
+817,mild banana,3.25,False
+818,fatty,2.75,False
+818,muted,2.75,False
+819,dates,3.25,False
+819,acidic,3.25,False
+819,rich cocoa,3.25,False
+820,cherry,3.25,False
+820,earthy,3.25,False
+820,tobacco,3.25,False
+821,sandy,3.5,True
+821,orange,3.5,True
+821,butterscotch,3.5,True
+822,fatty,3.5,True
+822,roasty,3.5,True
+822,intense brownie,3.5,True
+823,blackberry and cinnamon,4.0,True
+824,smoth,4.0,True
+824,dense,4.0,True
+824,grape,4.0,True
+825,waxy,3.25,False
+825,spicy,3.25,False
+825,tobacco,3.25,False
+826,ultra fruity,3.5,True
+827,spicy,3.75,True
+827,cocoa,3.75,True
+828,dried fruit,3.25,False
+828,strong floral,3.25,False
+829,mild,3.25,False
+829,dried fruit,3.25,False
+829,chocolate,3.25,False
+830,buttery,2.75,False
+830,burlap,2.75,False
+831,nutty,3.5,True
+831,almond butter,3.5,True
+832,dry,3.0,False
+832,gritty,3.0,False
+832,cardboard,3.0,False
+832,nutty,3.0,False
+833,molasses,3.0,False
+833,red fruit,3.0,False
+833,astringent,3.0,False
+834,cocoa,3.0,False
+834,spice,3.0,False
+834,alcohol,3.0,False
+834,dirty,3.0,False
+835,lemon,2.75,False
+835,tart,2.75,False
+835,burnt,2.75,False
+835,chemical,2.75,False
+836,nutty,3.75,True
+836,rich,3.75,True
+836,red berry,3.75,True
+837,gritty,2.75,False
+837,chalky,2.75,False
+837,earthy,2.75,False
+837,sour,2.75,False
+838,sandy,2.5,False
+838,banana,2.5,False
+838,sour,2.5,False
+839,gritty,2.5,False
+839,sweet,2.5,False
+839,banana,2.5,False
+839,smoke,2.5,False
+840,muted,3.0,False
+840,cherry,3.0,False
+840,banana,3.0,False
+841,very sweet,2.75,False
+841,marshmallow,2.75,False
+842,sandy,3.0,False
+842,bold,3.0,False
+842,cherry,3.0,False
+842,peanut butter,3.0,False
+843,spicy,3.75,True
+843,caramel,3.75,True
+843,vanilla,3.75,True
+844,cocoa,3.5,True
+844,fig notes,3.5,True
+845,low refinement,2.75,False
+845,too sweet,2.75,False
+846,sandy,3.25,False
+846,tannic,3.25,False
+846,earthy,3.25,False
+847,coarse,3.0,False
+847,woody,3.0,False
+847,roasty,3.0,False
+848,brownine,3.5,True
+848,nutty,3.5,True
+849,earthy,3.25,False
+849,floral,3.25,False
+849,cocoa,3.25,False
+850,simple,3.5,True
+850,mild cocoa,3.5,True
+850,fruit,3.5,True
+851,spicy,3.5,True
+851,sweet,3.5,True
+852,fruity,3.5,True
+852,roasty,3.5,True
+853,carrots,3.25,False
+853,heavy roast,3.25,False
+854,intens,3.0,False
+854,brownie,3.0,False
+854,spicy,3.0,False
+854,metal,3.0,False
+855,dirty,2.5,False
+855,earthy,2.5,False
+855,burnt,2.5,False
+855,honey,2.5,False
+856,fruit,3.0,False
+856,dirty,3.0,False
+857,muddy,3.5,True
+857,raisins,3.5,True
+857,nut,3.5,True
+857,rubbery,3.5,True
+858,unrefined,3.25,False
+858,crumbly,3.25,False
+858,sweet,3.25,False
+859,mild bitter,3.0,False
+859,smoke,3.0,False
+859,hammy,3.0,False
+860,spicy,3.25,False
+860,green,3.25,False
+860,long,3.25,False
+860,intense,3.25,False
+861,grit,3.25,False
+861,smoke,3.25,False
+861,wood,3.25,False
+861,blackberry,3.25,False
+862,woody,3.0,False
+862,cocoa,3.0,False
+863,sticky,2.0,False
+863,slight plum,2.0,False
+863,medicinal,2.0,False
+864,sweet,2.75,False
+864,vanilla,2.75,False
+864,sticky,2.75,False
+865,hazelnut,3.5,True
+865,fruit,3.5,True
+865,slight bitter,3.5,True
+866,nutty,2.75,False
+866,ginger,2.75,False
+866,off notes,2.75,False
+867,sweet,3.0,False
+867,too few nibs,3.0,False
+867,cocoa,3.0,False
+868,mild licorice,3.5,True
+868,late mocha,3.5,True
+869,gritty,2.5,False
+869,overyly sweet,2.5,False
+869,fruit punch,2.5,False
+870,grits,2.5,False
+870,very sweet,2.5,False
+870,banana,2.5,False
+871,strong vanilla,2.5,False
+871,strawberry,2.5,False
+871,nut,2.5,False
+872,gritty,2.5,False
+872,sweet,2.5,False
+872,vanilla,2.5,False
+872,woody,2.5,False
+873,sweet,2.75,False
+873,vanilla,2.75,False
+873,mild banana,2.75,False
+874,mild fruit,3.0,False
+874,earthy,3.0,False
+875,spicy,3.5,True
+875,roasty,3.5,True
+875,mild bitter,3.5,True
+876,coarse,3.75,True
+876,mild bitter,3.75,True
+876,raisin,3.75,True
+877,prominent plum note,3.5,True
+878,sandy,3.0,False
+878,basic cocoa,3.0,False
+878,sweet,3.0,False
+879,dominated by heavy roast,3.0,False
+880,perfume,2.75,False
+880,floral,2.75,False
+880,vanilla,2.75,False
+881,fatty,2.5,False
+881,sandy,2.5,False
+881,nutty,2.5,False
+881,off notes,2.5,False
+882,metallic,2.75,False
+882,off notes,2.75,False
+882,powdery,2.75,False
+883,roasty,3.0,False
+883,spicy,3.0,False
+883,nutty,3.0,False
+884,malitol,2.0,False
+884,cocoa,2.0,False
+885,basic cocoa,3.0,False
+885,short length,3.0,False
+886,creamy,3.0,False
+886,floral,3.0,False
+886,complex,3.0,False
+887,creamy,3.0,False
+887,roasty,3.0,False
+887,cocoa,3.0,False
+888,fatty,3.5,True
+888,rich,3.5,True
+888,spice,3.5,True
+888,nutty,3.5,True
+889,complex,4.0,True
+889,raspberry,4.0,True
+889,cocoa,4.0,True
+890,spicey,3.5,True
+890,marshmallow,3.5,True
+891,intense,2.25,False
+891,molasses,2.25,False
+891,sweet,2.25,False
+892,intense,2.5,False
+892,molasses,2.5,False
+892,bitter,2.5,False
+893,molasses,3.0,False
+893,licorice,3.0,False
+893,bitter,3.0,False
+894,sandy,3.25,False
+894,sweet,3.25,False
+894,mild fruit,3.25,False
+895,off,2.75,False
+895,hammy,2.75,False
+895,roasty,2.75,False
+896,nutty,2.75,False
+896,melon,2.75,False
+896,vinegar,2.75,False
+897,banana,3.0,False
+897,bland,3.0,False
+897,sour,3.0,False
+897,off,3.0,False
+898,fruit,3.25,False
+898,cocoa,3.25,False
+898,fatty,3.25,False
+899,creamy,3.25,False
+899,honey,3.25,False
+899,mild hammy,3.25,False
+900,caramel,3.5,True
+900,acidic,3.5,True
+900,creamy,3.5,True
+901,plums,3.5,True
+901,cocoa,3.5,True
+902,cherry,3.75,True
+902,cocoa,3.75,True
+902,creamy,3.75,True
+903,hammy,2.75,False
+903,dried fruit,2.75,False
+904,hammy,2.75,False
+904,large grits,2.75,False
+905,high acidity,3.0,False
+905,bitter,3.0,False
+905,nutty,3.0,False
+906,roasty,3.5,True
+906,simple,3.5,True
+907,molasses,3.0,False
+907,sour notes,3.0,False
+908,muted,3.5,True
+908,mild sweet cocoa,3.5,True
+909,fruit,3.5,True
+909,spicy mild molasses,3.5,True
+910,coconut,2.75,False
+910,true to sugar bar,2.75,False
+911,strong vanilla,2.75,False
+911,earthy,2.75,False
+911,nutty,2.75,False
+912,vanilla,2.75,False
+912,dried fruit,2.75,False
+912,nuts,2.75,False
+913,gummy,2.75,False
+913,bland,2.75,False
+913,sour,2.75,False
+914,sticky,3.5,True
+914,floral,3.5,True
+915,gummy,3.75,True
+915,sandy,3.75,True
+915,complex,3.75,True
+916,coffee,2.75,False
+916,acidic,2.75,False
+916,astringent,2.75,False
+917,nuts,3.0,False
+917,sour milk,3.0,False
+918,sandy,3.0,False
+918,powdery,3.0,False
+918,late sour,3.0,False
+919,sandy,3.25,False
+919,dried fruit,3.25,False
+919,roasty,3.25,False
+920,roasty,3.5,True
+920,hazelnut,3.5,True
+920,cocoa,3.5,True
+921,sticky,3.0,False
+921,dried sour fruit,3.0,False
+921,roasty,3.0,False
+922,roasted nuts,3.5,True
+922,citrus,3.5,True
+922,creamy,3.5,True
+923,dried fruit (fig),3.5,True
+923,black licorice,3.5,True
+924,dairy,3.5,True
+924,cocoa,3.5,True
+924,mild sour,3.5,True
+925,off,3.0,False
+925,tropical,3.0,False
+925,vegetal,3.0,False
+925,rubbery,3.0,False
+926,honey,3.0,False
+926,mild floral,3.0,False
+926,mild off,3.0,False
+927,fruit,3.0,False
+927,smokey,3.0,False
+927,mocha,3.0,False
+928,dirty,3.0,False
+928,roasty,3.0,False
+928,acidic,3.0,False
+929,nutty,3.25,False
+929,bland,3.25,False
+929,late sour,3.25,False
+930,floral,3.75,True
+930,orange,3.75,True
+930,cocoa,3.75,True
+931,fig,3.75,True
+931,mild anise,3.75,True
+932,grits,3.5,True
+932,hazelnut,3.5,True
+932,rum,3.5,True
+933,nutty,3.75,True
+933,dried fruit,3.75,True
+934,intense,3.5,True
+934,tobacco,3.5,True
+934,nuts,3.5,True
+935,caramel,3.75,True
+935,dairy,3.75,True
+936,large grits,2.5,False
+936,sweet,2.5,False
+937,large grits,3.0,False
+938,sl. dry,3.0,False
+938,gritty,3.0,False
+938,fruity,3.0,False
+938,nuts,3.0,False
+939,dried fruit,3.25,False
+939,large grits,3.25,False
+940,nutty,3.5,True
+941,coarse,3.5,True
+941,hazelnut,3.5,True
+941,peanut,3.5,True
+942,banana,3.5,True
+943,intense,3.0,False
+943,bitter,3.0,False
+943,off notes,3.0,False
+944,few grits,3.5,True
+944,spicy,3.5,True
+944,cocoa,3.5,True
+945,very coarse,3.5,True
+945,intense,3.5,True
+945,spice,3.5,True
+946,coarse,3.5,True
+946,perfume,3.5,True
+946,heavy roast,3.5,True
+947,choco covered strawberry,3.5,True
+948,sandpaper,2.0,False
+948,some fruit,2.0,False
+948,bitter,2.0,False
+949,fruit,2.5,False
+949,cough medicine,2.5,False
+950,olive,3.5,True
+950,rum,3.5,True
+951,spice,3.5,True
+951,citrus,3.5,True
+951,sweet,3.5,True
+952,mild bitter,3.0,False
+952,roasty,3.0,False
+952,red berry,3.0,False
+953,sweet,3.25,False
+953,tobacco,3.25,False
+954,roasty,3.5,True
+954,grapes,3.5,True
+954,rich brownie,3.5,True
+955,slight dry,3.5,True
+955,citrus,3.5,True
+955,grapefruit,3.5,True
+956,tea,3.25,False
+956,spicy,3.25,False
+956,sweet,3.25,False
+957,slightly burnt,2.75,False
+957,earthy,2.75,False
+958,creamy,3.0,False
+958,simple,3.0,False
+958,nutty,3.0,False
+959,creamy,3.25,False
+959,roasty,3.25,False
+959,tobacco,3.25,False
+960,complex,3.5,True
+960,mild licorice,3.5,True
+960,spice,3.5,True
+961,mild bitter,2.75,False
+961,mild cocoa,2.75,False
+961,roasty,2.75,False
+962,woody,2.75,False
+962,red fruit,2.75,False
+962,sour,2.75,False
+963,sandy,3.0,False
+963,cocoa,3.0,False
+963,red fruit,3.0,False
+964,grassy,3.25,False
+964,brownie,3.25,False
+964,astringent,3.25,False
+965,spicy,3.25,False
+965,cocoa,3.25,False
+966,bready,3.25,False
+966,nutty,3.25,False
+966,earthy,3.25,False
+966,intense,3.25,False
+967,red berry,3.5,True
+967,some roasty notes,3.5,True
+968,woody,3.5,True
+968,grassy,3.5,True
+968,long,3.5,True
+969,tart,4.0,True
+969,roasted cocoa,4.0,True
+970,sandy,3.0,False
+970,smoke,3.0,False
+970,red berry,3.0,False
+971,mild smoke and fruit,3.5,True
+972,smoke,3.5,True
+972,fruit,3.5,True
+972,sour,3.5,True
+972,hammy,3.5,True
+973,caramel,4.0,True
+973,nuts,4.0,True
+973,dried fruit,4.0,True
+974,tart,4.0,True
+974,red berry,4.0,True
+974,smoke,4.0,True
+975,mildly burnt caramel,3.25,False
+976,blackberries,3.75,True
+976,caramel,3.75,True
+976,roasty,3.75,True
+977,cocoa and fresh grapes,3.75,True
+978,chocolate covered banana,4.0,True
+979,light color,3.0,False
+979,leathery flavor,3.0,False
+980,orange,3.5,True
+980,mellow but flavorful,3.5,True
+981,fruity,3.5,True
+981,floral,3.5,True
+981,caramel,3.5,True
+982,slow develop,3.5,True
+982,caramel,3.5,True
+982,roasty,3.5,True
+983,rich cocoa,3.5,True
+983,mild,3.5,True
+983,fatty,3.5,True
+984,rich cocoa,3.5,True
+984,nuts,3.5,True
+985,long lasting,3.75,True
+985,fruit,3.75,True
+985,spicy,3.75,True
+986,roasty,3.25,False
+986,mild fatty,3.25,False
+987,complex,3.5,True
+987,nuts,3.5,True
+987,spice,3.5,True
+987,floral,3.5,True
+988,licorice,3.0,False
+988,caramel,3.0,False
+988,floral,3.0,False
+988,dirty,3.0,False
+989,coconut,3.25,False
+989,high astringency,3.25,False
+990,spicey,3.25,False
+990,herbal,3.25,False
+990,ripe,3.25,False
+990,sl. burnt,3.25,False
+991,fudgey,3.5,True
+991,spicey,3.5,True
+991,nutty,3.5,True
+992,oily,3.5,True
+992,black licorice,3.5,True
+992,spicey,3.5,True
+993,raspberry,3.5,True
+993,mild sour,3.5,True
+993,cocoa,3.5,True
+994,rich chocolate,3.75,True
+994,late spice notes,3.75,True
+995,robust cocoa,4.0,True
+995,dried cranberry,4.0,True
+996,creamy,3.5,True
+996,fragrant,3.5,True
+997,creamy,3.75,True
+997,simple,3.75,True
+997,strong choco,3.75,True
+998,spice,3.5,True
+998,fatty,3.5,True
+998,mild cocoa,3.5,True
+999,strong fruit,3.5,True
+999,ham,3.5,True
+999,deep cocoa,3.5,True
+1000,banana,4.0,True
+1000,yogurt,4.0,True
+1000,cocoa,4.0,True
+1001,vegetal,3.5,True
+1001,herbs,3.5,True
+1001,raw,3.5,True
+1002,creamy,3.75,True
+1002,black pepper,3.75,True
+1002,nut,3.75,True
+1003,sweet,3.0,False
+1003,metallic,3.0,False
+1004,floral,3.0,False
+1004,sticky,3.0,False
+1005,woody,3.25,False
+1005,grassy,3.25,False
+1005,spicy,3.25,False
+1006,high acidity,3.25,False
+1006,grassy,3.25,False
+1007,unique flavor,3.5,True
+1007,floral-spice mix,3.5,True
+1008,delicate,3.5,True
+1008,balanced,3.5,True
+1009,strong cocoa,3.75,True
+1009,orange citrus,3.75,True
+1010,cocoa,3.75,True
+1010,savory,3.75,True
+1011,black pepper,3.75,True
+1011,high astringency,3.75,True
+1012,honey,4.0,True
+1012,deep cocoa,4.0,True
+1013,banana,4.0,True
+1013,dairy,4.0,True
+1013,cocoa,4.0,True
+1014,fatty,3.25,False
+1014,leathery,3.25,False
+1014,earthy,3.25,False
+1015,tobacco,3.5,True
+1015,woody,3.5,True
+1015,wild berry,3.5,True
+1016,roasty,3.5,True
+1016,fatty,3.5,True
+1016,woody,3.5,True
+1017,intense olive,3.25,False
+1017,citrus,3.25,False
+1017,vegetal,3.25,False
+1018,spicy,3.25,False
+1018,earthy,3.25,False
+1019,oily,3.25,False
+1019,fatty,3.25,False
+1019,bold olive,3.25,False
+1020,oily,3.75,True
+1020,gritty,3.75,True
+1020,savory,3.75,True
+1021,oily,3.25,False
+1021,burnt black pepper,3.25,False
+1022,baked bread,3.5,True
+1023,mild fatty,3.5,True
+1023,nutty,3.5,True
+1023,roasty,3.5,True
+1024,oily,3.0,False
+1024,sweet,3.0,False
+1024,dairy,3.0,False
+1024,bland,3.0,False
+1025,oily,3.25,False
+1025,spicy,3.25,False
+1025,sour,3.25,False
+1026,fatty,3.0,False
+1026,sweet,3.0,False
+1026,vanilla,3.0,False
+1027,cocoa,3.25,False
+1027,spicy,3.25,False
+1027,sweet,3.25,False
+1028,oily,2.5,False
+1028,tart,2.5,False
+1028,chlorine,2.5,False
+1029,sandy,3.0,False
+1029,sweet,3.0,False
+1029,molasses,3.0,False
+1029,floral,3.0,False
+1030,dried fruit,3.75,True
+1030,intense,3.75,True
+1031,acidic,3.0,False
+1031,undefined,3.0,False
+1031,brownie,3.0,False
+1031,off,3.0,False
+1032,delicate,3.75,True
+1032,hebs,3.75,True
+1032,choco,3.75,True
+1033,oily,3.75,True
+1033,tropical,3.75,True
+1034,oily,4.0,True
+1034,dried fruit,4.0,True
+1034,leather,4.0,True
+1035,black current,3.5,True
+1035,bitter,3.5,True
+1035,astringent,3.5,True
+1036,balanced,3.75,True
+1036,fruit,3.75,True
+1036,nut,3.75,True
+1036,roasty,3.75,True
+1037,sl. bitter up front,3.25,False
+1037,fatty,3.25,False
+1037,intense,3.25,False
+1038,dried fruit,3.75,True
+1038,cocoa base,3.75,True
+1038,fatty,3.75,True
+1039,black licorice,3.75,True
+1039,tangy,3.75,True
+1040,cheesy off flavor,2.5,False
+1041,grainy texture,3.0,False
+1041,sour,3.0,False
+1041,hammy,3.0,False
+1042,accessible,3.0,False
+1042,sweet,3.0,False
+1042,sandy,3.0,False
+1043,dried fruit,3.5,True
+1043,cocoa,3.5,True
+1044,gritty,2.5,False
+1044,ambiguous,2.5,False
+1045,sandy,3.25,False
+1045,sweet,3.25,False
+1045,candy tart,3.25,False
+1046,sticky,3.5,True
+1046,spice,3.5,True
+1046,roasty,3.5,True
+1046,earthy,3.5,True
+1047,deep cocoa,3.5,True
+1047,fruit,3.5,True
+1047,spice,3.5,True
+1048,red fruit,3.5,True
+1048,tart,3.5,True
+1048,fat,3.5,True
+1048,leathery,3.5,True
+1049,cocoa and coconut,4.0,True
+1050,chewy,3.5,True
+1050,woody,3.5,True
+1050,rustic,3.5,True
+1051,fatty,3.5,True
+1051,creamy,3.5,True
+1051,roasty,3.5,True
+1052,dry,2.75,False
+1052,grainy,2.75,False
+1052,spicy,2.75,False
+1052,roasty,2.75,False
+1053,earthy,2.75,False
+1053,roasty,2.75,False
+1053,strong vanilla,2.75,False
+1054,mild woody,3.0,False
+1054,black licorice,3.0,False
+1055,mild strawberry,3.5,True
+1055,cocoa,3.5,True
+1056,sour off flavor,2.75,False
+1056,nutty,2.75,False
+1056,earthy,2.75,False
+1057,sweet edge,3.25,False
+1057,bright fruit,3.25,False
+1057,sour,3.25,False
+1058,mild molasses,3.25,False
+1058,rich,3.25,False
+1058,gateway,3.25,False
+1059,creamy,3.25,False
+1059,fig,3.25,False
+1060,acidic,2.5,False
+1060,mildly burnt,2.5,False
+1060,metallic,2.5,False
+1061,floral,3.0,False
+1061,rubbery,3.0,False
+1061,woody,3.0,False
+1062,banana,3.75,True
+1062,cocoa,3.75,True
+1062,late floral,3.75,True
+1063,fruit,2.75,False
+1063,tart,2.75,False
+1063,rubber,2.75,False
+1064,sweet,3.0,False
+1064,dominate cocoa,3.0,False
+1064,spice,3.0,False
+1065,spice/herb dominate cocoa base,3.25,False
+1066,sandy,3.25,False
+1066,sweet,3.25,False
+1066,earthy,3.25,False
+1066,deep cocoa,3.25,False
+1067,fatty,3.0,False
+1067,vanilla,3.0,False
+1067,dairy,3.0,False
+1068,fruity,3.5,True
+1068,cocoa,3.5,True
+1068,sweet,3.5,True
+1069,nutty,3.5,True
+1069,spicy,3.5,True
+1069,candied orange,3.5,True
+1070,dried fruit,3.5,True
+1070,orange peel,3.5,True
+1070,cocoa,3.5,True
+1071,roasty,3.5,True
+1071,sweet,3.5,True
+1071,fruity,3.5,True
+1071,cocoa,3.5,True
+1072,mildly rich,2.5,False
+1072,basic,2.5,False
+1072,roasty,2.5,False
+1073,rich,3.5,True
+1073,coffee,3.5,True
+1073,cherry,3.5,True
+1074,sour grapes,2.5,False
+1074,pungent,2.5,False
+1074,ashey,2.5,False
+1075,spicy,3.0,False
+1075,vanilla,3.0,False
+1076,very sour,2.5,False
+1076,grassy,2.5,False
+1076,fatty,2.5,False
+1077,very sweet,2.75,False
+1077,coffee,2.75,False
+1077,mild sour,2.75,False
+1078,chunky,3.25,False
+1078,muted,3.25,False
+1078,mild bitter,3.25,False
+1079,sl. sweet,3.0,False
+1079,nutty,3.0,False
+1079,off note,3.0,False
+1080,hot cocoa,3.0,False
+1080,very nutty,3.0,False
+1081,light perfume,3.0,False
+1081,mild,3.0,False
+1081,sweet,3.0,False
+1082,gritty,3.0,False
+1082,roasty,3.0,False
+1082,strong coffee,3.0,False
+1083,mild nutty,3.25,False
+1083,spicy,3.25,False
+1083,brownie,3.25,False
+1084,earthy,2.75,False
+1084,chemical or burnt note,2.75,False
+1085,sweet,2.5,False
+1085,creamy,2.5,False
+1085,vanilla,2.5,False
+1086,creamy,3.0,False
+1086,sweet,3.0,False
+1086,floral,3.0,False
+1086,vanilla,3.0,False
+1087,fatty,3.0,False
+1087,cocoa,3.0,False
+1087,fruity,3.0,False
+1088,creamy,3.5,True
+1088,sweet,3.5,True
+1088,blueberry,3.5,True
+1089,creamy,3.5,True
+1089,blackberry,3.5,True
+1090,sweet,3.5,True
+1090,rich cocoa,3.5,True
+1090,mild citrus,3.5,True
+1091,creamy,3.5,True
+1091,sandy,3.5,True
+1091,nutmeg,3.5,True
+1091,moss,3.5,True
+1092,sweet,3.0,False
+1092,vanilla,3.0,False
+1092,rich,3.0,False
+1093,perfume,3.0,False
+1093,vanilla,3.0,False
+1094,creamy,3.5,True
+1094,nutty,3.5,True
+1095,sweet,3.0,False
+1095,mild lemon,3.0,False
+1096,bitter,3.0,False
+1096,fatty,3.0,False
+1096,fruit,3.0,False
+1097,complex,3.5,True
+1097,fruit,3.5,True
+1097,nut,3.5,True
+1097,raisin,3.5,True
+1098,creamy,3.0,False
+1098,mild tobacco,3.0,False
+1098,ham,3.0,False
+1099,dutched?,2.75,False
+1099,intense,2.75,False
+1099,rich cocoa,2.75,False
+1100,sweet,3.25,False
+1100,creamy,3.25,False
+1100,floral,3.25,False
+1100,orange,3.25,False
+1101,dry,3.25,False
+1101,sticky,3.25,False
+1101,brownie,3.25,False
+1102,creamy,2.75,False
+1102,sl. burnt,2.75,False
+1102,roasty,2.75,False
+1103,floral,2.75,False
+1103,over roasted,2.75,False
+1103,harsh,2.75,False
+1104,sweet,3.25,False
+1104,vanilla,3.25,False
+1104,cocoa,3.25,False
+1105,very spicy,3.5,True
+1105,roasty,3.5,True
+1106,nutty,3.75,True
+1106,black licorice,3.75,True
+1107,unrefined,2.0,False
+1107,bitter,2.0,False
+1107,earthy,2.0,False
+1108,smokey,2.75,False
+1108,cherries,2.75,False
+1108,sour,2.75,False
+1109,xl nibs,2.75,False
+1109,sour,2.75,False
+1109,cardboard,2.75,False
+1110,molasses,2.75,False
+1110,sweet,2.75,False
+1110,long,2.75,False
+1110,cocoa,2.75,False
+1111,fatty,3.0,False
+1111,nutty,3.0,False
+1111,earthy,3.0,False
+1112,sandy,3.0,False
+1112,roasted vegetal,3.0,False
+1113,chalky,3.25,False
+1113,berry,3.25,False
+1113,cocoa,3.25,False
+1114,muted,3.25,False
+1114,mild fruit,3.25,False
+1114,sweet,3.25,False
+1115,sandy,3.5,True
+1115,intense,3.5,True
+1115,cherry,3.5,True
+1116,buttery,2.5,False
+1116,floral,2.5,False
+1116,burnt,2.5,False
+1117,overyly sweet,2.75,False
+1117,banana,2.75,False
+1117,yogurt,2.75,False
+1118,chewy,3.0,False
+1118,fatty,3.0,False
+1118,sweet,3.0,False
+1118,nutty,3.0,False
+1119,vanilla,3.0,False
+1119,chocolate milk,3.0,False
+1120,sandy,3.0,False
+1120,sweet,3.0,False
+1120,dried fruit,3.0,False
+1121,rich chocolate,3.5,True
+1121,sweet edge,3.5,True
+1122,rich chocolate,3.5,True
+1122,sandy texture,3.5,True
+1123,powdery,3.25,False
+1123,rich,3.25,False
+1123,coffee,3.25,False
+1123,roasty,3.25,False
+1124,flat,3.0,False
+1124,late tart notes,3.0,False
+1125,sandy,3.0,False
+1125,sweet,3.0,False
+1125,cocoa,3.0,False
+1126,sandy,3.25,False
+1126,brownie,3.25,False
+1126,coconut,3.25,False
+1127,pungent,2.75,False
+1127,chemical,2.75,False
+1128,cocoa,3.25,False
+1128,fatty,3.25,False
+1128,fruit,3.25,False
+1129,earthy,3.5,True
+1129,dirty,3.5,True
+1129,dried fruit,3.5,True
+1130,delicate,3.5,True
+1130,carame,3.5,True
+1130,tang,3.5,True
+1131,powdery,2.75,False
+1131,vanilla,2.75,False
+1131,artificial,2.75,False
+1132,rubber,2.5,False
+1132,fatty,2.5,False
+1132,sandy,2.5,False
+1132,grape,2.5,False
+1133,sandy,2.5,False
+1133,fatty,2.5,False
+1133,chemical,2.5,False
+1134,nutty,3.0,False
+1134,sweet,3.0,False
+1134,fatty,3.0,False
+1134,sandy,3.0,False
+1135,pungent raisin,3.25,False
+1135,metallic,3.25,False
+1136,mostly earthy,3.5,True
+1136,mild dried fruit,3.5,True
+1137,woody,3.0,False
+1137,earthy,3.0,False
+1137,medicinal,3.0,False
+1138,full flavor spectrum,3.5,True
+1139,nutty,3.75,True
+1139,butterscotch,3.75,True
+1140,spicy,3.75,True
+1140,intense,3.75,True
+1140,fades fast,3.75,True
+1141,astringent,3.5,True
+1141,smoke,3.5,True
+1141,cream,3.5,True
+1142,floral,3.5,True
+1143,strong floral,3.5,True
+1143,black licorice,3.5,True
+1144,creamy,3.75,True
+1144,mild nutty & woody,3.75,True
+1145,dark berry,4.0,True
+1145,honey,4.0,True
+1145,cream,4.0,True
+1146,too sweet,2.75,False
+1146,spicy,2.75,False
+1146,candied,2.75,False
+1147,sandy,3.5,True
+1147,sweet,3.5,True
+1147,mild fruit,3.5,True
+1148,harsh,2.75,False
+1148,earthy,2.75,False
+1148,dirty,2.75,False
+1149,delicate fruit,3.25,False
+1149,black tea,3.25,False
+1150,intense,2.75,False
+1150,palm,2.75,False
+1150,earthy,2.75,False
+1151,sandy,3.0,False
+1151,tart,3.0,False
+1151,tangy,3.0,False
+1151,palm,3.0,False
+1152,intense,3.0,False
+1152,palm,3.0,False
+1152,nutty,3.0,False
+1153,floral,3.25,False
+1153,palm,3.25,False
+1153,sour,3.25,False
+1154,palm,3.25,False
+1154,spicy,3.25,False
+1154,flour,3.25,False
+1155,light color,2.25,False
+1155,sour,2.25,False
+1155,pungent,2.25,False
+1156,harsh flavor,2.5,False
+1156,hay,2.5,False
+1157,sour,2.75,False
+1157,citrus,2.75,False
+1157,molasses,2.75,False
+1158,lemon,3.0,False
+1158,late sour & molasses,3.0,False
+1159,fruity,3.5,True
+1159,tannic,3.5,True
+1159,coconut,3.5,True
+1160,sour,2.75,False
+1160,earthy,2.75,False
+1161,nutty,2.75,False
+1161,off notes,2.75,False
+1162,intense,3.25,False
+1162,bitter,3.25,False
+1162,coffee,3.25,False
+1163,mild caramel,3.5,True
+1163,honey,3.5,True
+1164,high acid,3.25,False
+1164,sweet,3.25,False
+1164,nut,3.25,False
+1164,strawberry,3.25,False
+1165,butterscotch,3.5,True
+1165,burnt cinnamon,3.5,True
+1166,perfume,2.0,False
+1166,burning,2.0,False
+1167,sandy,2.5,False
+1167,perfume,2.5,False
+1167,nutty,2.5,False
+1168,dry,3.0,False
+1168,floral,3.0,False
+1168,slight musty,3.0,False
+1169,dry,3.25,False
+1169,intense floral,3.25,False
+1169,spciy,3.25,False
+1170,dry,3.5,True
+1170,nutty,3.5,True
+1170,sweet,3.5,True
+1171,dry,2.5,False
+1171,sour,2.5,False
+1171,cheesey,2.5,False
+1171,off,2.5,False
+1172,sandy,2.75,False
+1172,red berry,2.75,False
+1172,sour,2.75,False
+1173,coffee,3.5,True
+1173,red berry,3.5,True
+1173,tart,3.5,True
+1174,red berry,3.75,True
+1174,cocoa,3.75,True
+1174,mild coffee,3.75,True
+1175,floral,3.5,True
+1175,roasty,3.5,True
+1175,coffee,3.5,True
+1176,rich cocoa,3.5,True
+1176,fatty,3.5,True
+1177,creamy,3.5,True
+1177,nutty,3.5,True
+1177,tea,3.5,True
+1177,fatty,3.5,True
+1178,muted,3.5,True
+1178,fatty,3.5,True
+1178,nutty,3.5,True
+1179,sour,2.75,False
+1179,raw,2.75,False
+1179,green,2.75,False
+1180,true to sugar,2.5,False
+1180,green,2.5,False
+1180,fatty,2.5,False
+1181,pastey,1.75,False
+1181,bitter,1.75,False
+1181,unfixable,1.75,False
+1182,cardamon,4.0,True
+1183,smoke,2.75,False
+1183,cocoa,2.75,False
+1183,fruit,2.75,False
+1183,fuel,2.75,False
+1184,dry,2.75,False
+1184,woody,2.75,False
+1184,dried fruit,2.75,False
+1185,sour raisin,3.0,False
+1185,woody,3.0,False
+1185,fatty,3.0,False
+1186,fatty,3.0,False
+1186,mild bitter,3.0,False
+1186,banana,3.0,False
+1187,charred,2.5,False
+1187,espresso,2.5,False
+1188,sandy,2.75,False
+1188,sweet,2.75,False
+1188,mild cocoa,2.75,False
+1189,grassy,3.0,False
+1189,tobacco,3.0,False
+1189,intense,3.0,False
+1190,fungal,3.0,False
+1190,mushroom,3.0,False
+1190,mild burn,3.0,False
+1191,spicy,2.75,False
+1191,sour,2.75,False
+1191,burning,2.75,False
+1192,ashey,2.75,False
+1192,woody,2.75,False
+1192,bright red,2.75,False
+1193,earthy,3.0,False
+1193,woody,3.0,False
+1193,sour mint,3.0,False
+1194,mild bitter,3.0,False
+1194,floral,3.0,False
+1195,woody,3.0,False
+1195,nutty,3.0,False
+1195,short,3.0,False
+1196,sweet,3.25,False
+1196,cocoa,3.25,False
+1196,grassy,3.25,False
+1197,sweet,3.5,True
+1197,red berry,3.5,True
+1197,sour,3.5,True
+1198,candy,2.5,False
+1198,uncontrolled bitterness,2.5,False
+1199,spice,2.75,False
+1199,cocoa,2.75,False
+1199,tolerable bitter,2.75,False
+1200,trop. fruit,2.75,False
+1200,coffee,2.75,False
+1200,bitter,2.75,False
+1201,sandy,3.0,False
+1201,vegetal,3.0,False
+1201,sour,3.0,False
+1202,oily,3.0,False
+1202,leathery,3.0,False
+1202,intense bitter,3.0,False
+1203,nutty,3.0,False
+1203,mild coffee,3.0,False
+1204,tart,3.5,True
+1204,fruity,3.5,True
+1204,intense,3.5,True
+1205,oily,3.5,True
+1205,spicy,3.5,True
+1205,sl. burnt,3.5,True
+1206,fatty,3.25,False
+1206,gritty,3.25,False
+1206,roasty,3.25,False
+1207,nutty,3.75,True
+1207,coffee,3.75,True
+1207,rich,3.75,True
+1208,intense,3.0,False
+1208,cherry,3.0,False
+1208,metallic,3.0,False
+1209,woody,3.0,False
+1209,floral,3.0,False
+1209,metallic,3.0,False
+1210,earthy,3.0,False
+1210,metallic edge,3.0,False
+1211,spicy,3.5,True
+1211,mild fruit,3.5,True
+1211,fatty,3.5,True
+1212,raisins,3.75,True
+1212,rich choco,3.75,True
+1213,spicy,3.5,True
+1213,mild roasty,3.5,True
+1214,creamy,3.25,False
+1214,sour,3.25,False
+1214,raisin,3.25,False
+1215,creamy,3.5,True
+1215,nutty,3.5,True
+1215,muted,3.5,True
+1216,creamy,3.75,True
+1216,cocoa,3.75,True
+1216,lemon,3.75,True
+1217,creamy,3.75,True
+1217,roasted nuts,3.75,True
+1217,fatty,3.75,True
+1218,creamy,3.75,True
+1218,nutty,3.75,True
+1218,cocoa,3.75,True
+1219,creamy,4.0,True
+1219,nutty,4.0,True
+1219,delicate fruit,4.0,True
+1220,creamy,4.0,True
+1220,nutty,4.0,True
+1220,fruity,4.0,True
+1221,peanut,4.0,True
+1221,coffee,4.0,True
+1221,cocoa,4.0,True
+1221,bread,4.0,True
+1222,creamy,4.0,True
+1222,nutty,4.0,True
+1222,earthy,4.0,True
+1223,fatty,3.75,True
+1223,rich,3.75,True
+1223,berry notes,3.75,True
+1224,sour,2.5,False
+1224,sweet,2.5,False
+1224,rubber,2.5,False
+1225,buttery,3.0,False
+1225,intense,3.0,False
+1225,spice,3.0,False
+1225,roasty,3.0,False
+1226,molasses,3.25,False
+1226,roasty,3.25,False
+1227,very sandy,2.75,False
+1227,sweet,2.75,False
+1227,spicy,2.75,False
+1228,sandy,3.0,False
+1228,caramel,3.0,False
+1229,off notes,2.25,False
+1229,pungent,2.25,False
+1230,mild metallic,3.25,False
+1230,spice,3.25,False
+1230,tea,3.25,False
+1231,roasty,3.25,False
+1231,nutty,3.25,False
+1231,spicy,3.25,False
+1232,intense,3.5,True
+1232,tart,3.5,True
+1232,earthy,3.5,True
+1233,woody,2.75,False
+1233,meaty,2.75,False
+1233,vegetal,2.75,False
+1234,intense,2.75,False
+1234,molasses,2.75,False
+1234,fruit,2.75,False
+1235,intense,3.5,True
+1235,cherry,3.5,True
+1235,rich,3.5,True
+1235,metallic,3.5,True
+1236,gritty,2.0,False
+1236,unrefined,2.0,False
+1236,off notes,2.0,False
+1237,sandy,3.25,False
+1237,sweet,3.25,False
+1238,candy like,3.0,False
+1238,sweet,3.0,False
+1238,dairy,3.0,False
+1239,floral,3.0,False
+1239,tobacco,3.0,False
+1239,candied,3.0,False
+1240,dairy,3.5,True
+1240,nutty,3.5,True
+1240,butterscotch,3.5,True
+1241,sweet,3.5,True
+1241,fruity,3.5,True
+1241,vanilla,3.5,True
+1242,floral,3.5,True
+1242,bourbon,3.5,True
+1242,salt,3.5,True
+1243,vanilla,3.5,True
+1243,gateway,3.5,True
+1244,full bodied,3.75,True
+1244,floral,3.75,True
+1245,gritty,3.0,False
+1245,coffee,3.0,False
+1245,sweet,3.0,False
+1245,hammy,3.0,False
+1246,complex,3.25,False
+1246,bold,3.25,False
+1246,gritty,3.25,False
+1247,bold,3.25,False
+1247,spice,3.25,False
+1247,sour fruit,3.25,False
+1247,gritty,3.25,False
+1248,off note,2.75,False
+1248,vanilla,2.75,False
+1248,basic cocoa,2.75,False
+1249,harsh,2.75,False
+1249,burnt nuts,2.75,False
+1249,powdery,2.75,False
+1250,floral,3.0,False
+1250,earthy,3.0,False
+1250,grassy,3.0,False
+1251,nutty,3.5,True
+1251,cocoa,3.5,True
+1251,sour veggie,3.5,True
+1252,herbal,3.5,True
+1252,tea-like,3.5,True
+1253,brownie,3.75,True
+1254,nutty,3.0,False
+1254,sour milk,3.0,False
+1254,off note,3.0,False
+1255,very sweet,3.25,False
+1255,basic cocoa,3.25,False
+1256,candy-like,3.25,False
+1256,peanut butter,3.25,False
+1257,raisins,3.5,True
+1257,prunes,3.5,True
+1258,rich cocoa,3.75,True
+1258,dried fruit,3.75,True
+1258,roasty,3.75,True
+1259,light color,3.75,True
+1259,nutty,3.75,True
+1259,caramel,3.75,True
+1260,banana,3.75,True
+1260,fall spices,3.75,True
+1260,earthy,3.75,True
+1261,sandy,3.0,False
+1261,sweet,3.0,False
+1261,acidic,3.0,False
+1262,creamy,3.0,False
+1262,black tea,3.0,False
+1262,vegetal,3.0,False
+1263,creamy,3.5,True
+1263,balanced,3.5,True
+1263,fig,3.5,True
+1263,cocoa,3.5,True
+1264,creamy,3.75,True
+1264,floral,3.75,True
+1264,dried fruit,3.75,True
+1265,creamy,3.75,True
+1265,distinct,3.75,True
+1265,dried fruit,3.75,True
+1266,spicy,3.0,False
+1266,tobacco,3.0,False
+1267,muted,3.0,False
+1267,grapes,3.0,False
+1267,astringent,3.0,False
+1268,base cocoa,3.25,False
+1268,fruit,3.25,False
+1268,fatty,3.25,False
+1269,cocoa,3.75,True
+1269,strong distinct spice,3.75,True
+1270,chewy,2.5,False
+1270,vanilla,2.5,False
+1270,metallic,2.5,False
+1271,crumbly,2.5,False
+1271,vanilla,2.5,False
+1271,bitter,2.5,False
+1272,grassy,2.5,False
+1272,earthy,2.5,False
+1272,coffee,2.5,False
+1273,sweet,2.75,False
+1273,vanilla,2.75,False
+1273,coffee,2.75,False
+1274,creamy,2.75,False
+1274,nutty,2.75,False
+1274,bitter,2.75,False
+1274,flat,2.75,False
+1275,creamy,3.0,False
+1275,mild marshmallow,3.0,False
+1276,spicy,3.0,False
+1276,mild bitter,3.0,False
+1277,fruity,3.0,False
+1277,floral,3.0,False
+1277,cooling sensation,3.0,False
+1278,intense,3.5,True
+1278,mint,3.5,True
+1278,marshmallow,3.5,True
+1279,mild bitter and chemical off,2.75,False
+1280,spicy,2.75,False
+1280,floral,2.75,False
+1280,bitter,2.75,False
+1281,licorice,3.25,False
+1281,melon,3.25,False
+1282,plum,3.5,True
+1282,molasses,3.5,True
+1283,fatty,3.75,True
+1283,dark berry,3.75,True
+1283,grassy,3.75,True
+1284,sweet,2.0,False
+1284,vanilla domintates,2.0,False
+1284,nut,2.0,False
+1285,poor finish,3.25,False
+1285,cocoa,3.25,False
+1285,grassy,3.25,False
+1286,gritty,3.0,False
+1286,overly sweet,3.0,False
+1286,citrus,3.0,False
+1287,gritty,3.0,False
+1287,sour,3.0,False
+1287,berries,3.0,False
+1288,sticky,3.0,False
+1288,molasses,3.0,False
+1288,sour,3.0,False
+1289,medium roast,3.25,False
+1289,nutty,3.25,False
+1290,roasty,3.0,False
+1290,nutty,3.0,False
+1291,nuts,3.25,False
+1291,dried fruit,3.25,False
+1291,grassy,3.25,False
+1292,intense,3.75,True
+1292,high acidity,3.75,True
+1293,light color,3.0,False
+1294,astringent,3.25,False
+1294,smomkey cocoa,3.25,False
+1295,intense,2.5,False
+1295,pungent,2.5,False
+1295,tangy,2.5,False
+1296,nutty,2.75,False
+1296,pungent,2.75,False
+1296,sour,2.75,False
+1297,nutty,3.0,False
+1297,sour milk,3.0,False
+1298,strawberry,3.25,False
+1298,intense,3.25,False
+1298,sour,3.25,False
+1299,intense,3.25,False
+1299,spicy,3.25,False
+1299,pungent,3.25,False
+1300,spicy,3.25,False
+1300,molasses,3.25,False
+1300,earthy,3.25,False
+1301,earthy,3.25,False
+1301,fatty,3.25,False
+1301,tea,3.25,False
+1302,astringent,2.75,False
+1302,unbalanced,2.75,False
+1302,off,2.75,False
+1303,spicy,3.25,False
+1303,vanilla,3.25,False
+1303,dairy,3.25,False
+1304,creamy,3.75,True
+1304,mild flavors,3.75,True
+1305,oranges,3.75,True
+1306,vanilla,2.5,False
+1306,earth,2.5,False
+1306,cardboard,2.5,False
+1307,intense,2.5,False
+1307,bourbon,2.5,False
+1307,vanilla,2.5,False
+1308,vanilla,3.0,False
+1308,candy-like,3.0,False
+1308,sour milk,3.0,False
+1309,mild vanilla and mild fruit,3.0,False
+1310,rich,3.0,False
+1310,spice,3.0,False
+1310,cheese,3.0,False
+1311,smooth,3.5,True
+1311,rich,3.5,True
+1311,lemon,3.5,True
+1312,cocoa,3.0,False
+1312,nutty,3.0,False
+1312,acidic,3.0,False
+1312,burning,3.0,False
+1313,creamy,3.25,False
+1313,cocoa,3.25,False
+1313,spice,3.25,False
+1314,simple,3.75,True
+1314,rich hot cocoa,3.75,True
+1315,spicy,3.75,True
+1315,roasty,3.75,True
+1315,coffee,3.75,True
+1316,floral,3.25,False
+1316,soapy,3.25,False
+1316,earthy,3.25,False
+1317,berry,3.75,True
+1317,rich cocoa dominates,3.75,True
+1318,creamy,4.0,True
+1318,woody,4.0,True
+1318,nutty,4.0,True
+1319,unrefined,3.0,False
+1319,sweet,3.0,False
+1319,basic cocoa,3.0,False
+1320,molasses,2.25,False
+1320,cardboard,2.25,False
+1320,off note,2.25,False
+1321,metallic,2.5,False
+1321,cardboard,2.5,False
+1321,fruit,2.5,False
+1322,nutty,3.0,False
+1322,fatty,3.0,False
+1323,grit,3.0,False
+1323,earthy,3.0,False
+1323,musty,3.0,False
+1324,anise,3.0,False
+1324,spicy,3.0,False
+1324,earthy,3.0,False
+1325,earthy,3.0,False
+1325,molasses,3.0,False
+1325,dried fruit,3.0,False
+1326,molasses,3.25,False
+1326,high acidity,3.25,False
+1327,tart,3.25,False
+1327,molasses,3.25,False
+1327,grits,3.25,False
+1328,fruit,3.5,True
+1328,cocoa,3.5,True
+1328,grape,3.5,True
+1329,dry,3.5,True
+1329,melon,3.5,True
+1329,cocoa,3.5,True
+1330,sandy,3.5,True
+1330,grapes,3.5,True
+1331,roasty,3.5,True
+1331,dark berry,3.5,True
+1331,rich,3.5,True
+1332,rich,3.0,False
+1332,sweet,3.0,False
+1332,cocoa,3.0,False
+1332,intense,3.0,False
+1333,rich cocoa,3.25,False
+1333,burning sensation,3.25,False
+1334,nutty,3.5,True
+1334,grassy,3.5,True
+1334,rich cocoa,3.5,True
+1335,cocoa,3.75,True
+1335,caramel,3.75,True
+1335,sweet,3.75,True
+1336,rich,3.5,True
+1336,vegetal,3.5,True
+1336,banana,3.5,True
+1336,spice,3.5,True
+1337,nutty,3.5,True
+1337,pear,3.5,True
+1337,sour milk,3.5,True
+1338,brownie,2.75,False
+1338,cocoa,2.75,False
+1338,sour,2.75,False
+1338,sweet,2.75,False
+1339,creamy,3.25,False
+1339,rich,3.25,False
+1339,dairy,3.25,False
+1339,nutty,3.25,False
+1340,sweet,3.25,False
+1340,nutty,3.25,False
+1340,cocoa,3.25,False
+1341,peanut butter,2.5,False
+1341,burnt rubber,2.5,False
+1342,sweet,3.25,False
+1342,fudgey,3.25,False
+1342,tang,3.25,False
+1343,mild hammy,3.0,False
+1343,roasty,3.0,False
+1343,sour,3.0,False
+1344,rich cocoa,3.5,True
+1344,mild fruit & nut,3.5,True
+1345,citrus,3.5,True
+1345,prononced orange,3.5,True
+1346,fatty,2.75,False
+1346,roasty,2.75,False
+1346,coffee,2.75,False
+1346,off note,2.75,False
+1347,nutty,2.75,False
+1347,woody,2.75,False
+1347,leathery,2.75,False
+1348,roasty,2.75,False
+1348,sour,2.75,False
+1348,cardboard,2.75,False
+1349,gritty,2.75,False
+1349,roasty,2.75,False
+1349,waxy,2.75,False
+1349,off,2.75,False
+1350,slight burnt,3.0,False
+1350,astringent,3.0,False
+1350,fruit,3.0,False
+1351,roasty,3.0,False
+1351,nutty,3.0,False
+1351,rich cocoa,3.0,False
+1352,sandy,3.25,False
+1352,fatty,3.25,False
+1352,roasty,3.25,False
+1352,fruit,3.25,False
+1353,smokey,3.25,False
+1353,rich cocoa,3.25,False
+1353,spice,3.25,False
+1354,rich,3.5,True
+1354,roasty,3.5,True
+1354,nutty,3.5,True
+1354,smoke,3.5,True
+1355,creamy,3.75,True
+1355,mild honey,3.75,True
+1355,floral,3.75,True
+1356,floral,3.5,True
+1356,caramel,3.5,True
+1357,dry,2.5,False
+1357,roasty,2.5,False
+1357,toffee,2.5,False
+1358,chalky,3.0,False
+1358,fatty,3.0,False
+1358,sweet,3.0,False
+1359,chalky,3.0,False
+1359,cocoa,3.0,False
+1359,tangy,3.0,False
+1360,fatty,3.0,False
+1360,nutty,3.0,False
+1360,woody,3.0,False
+1361,spicy,3.5,True
+1361,grassy,3.5,True
+1361,roasty,3.5,True
+1362,simple,3.0,False
+1362,earthy,3.0,False
+1362,cocoa,3.0,False
+1363,sandy,3.25,False
+1363,rich cocoa,3.25,False
+1364,complex,3.5,True
+1364,dairy,3.5,True
+1364,roasty,3.5,True
+1365,well balanced,3.75,True
+1365,melon,3.75,True
+1366,sandy,2.75,False
+1366,off,2.75,False
+1366,hammy,2.75,False
+1367,base cocoa,3.25,False
+1367,mild ham,3.25,False
+1367,woody,3.25,False
+1368,sandy,3.5,True
+1368,light color,3.5,True
+1368,grape,3.5,True
+1369,intense,3.5,True
+1369,sticky,3.5,True
+1369,cocoa,3.5,True
+1370,roasty,3.0,False
+1370,black pepper,3.0,False
+1370,woody,3.0,False
+1371,dried fruit,3.25,False
+1371,nutty,3.25,False
+1371,mushroom,3.25,False
+1372,red fruit,3.25,False
+1372,brownie,3.25,False
+1373,cocoa,3.5,True
+1373,spice,3.5,True
+1373,fruit,3.5,True
+1374,subtle,3.5,True
+1374,spicy,3.5,True
+1374,banana,3.5,True
+1375,floral,3.25,False
+1375,black licorice,3.25,False
+1376,smokey,3.25,False
+1376,mild berry,3.25,False
+1377,strong raspberry,3.5,True
+1377,mocha,3.5,True
+1378,mild,4.0,True
+1378,licorice,4.0,True
+1378,coffee,4.0,True
+1378,cocoa,4.0,True
+1379,brownie,3.75,True
+1380,woody,3.25,False
+1380,mocha,3.25,False
+1380,molasses,3.25,False
+1381,spoiled milk,3.25,False
+1381,sweet,3.25,False
+1381,molasses,3.25,False
+1382,buttery,3.5,True
+1382,sunflower,3.5,True
+1382,astringent,3.5,True
+1383,home baked banana nut bread,3.75,True
+1384,sandy,3.5,True
+1384,citrus,3.5,True
+1385,sweet edge,3.0,False
+1385,bright fruit,3.0,False
+1385,off,3.0,False
+1386,grits,2.75,False
+1386,roasted,2.75,False
+1386,nutty,2.75,False
+1387,fatty,3.0,False
+1387,roasty,3.0,False
+1387,cocoa,3.0,False
+1388,creamy,3.5,True
+1388,strawberry,3.5,True
+1388,cocoa,3.5,True
+1389,fatty,3.5,True
+1389,nutty,3.5,True
+1389,melon like,3.5,True
+1390,fatty,3.5,True
+1390,grassy,3.5,True
+1390,cocoa,3.5,True
+1391,rich cocoa,3.75,True
+1391,spicy edge,3.75,True
+1392,harsh burnt,3.0,False
+1392,mild cocoa,3.0,False
+1392,tang,3.0,False
+1393,grassy,2.5,False
+1393,rubbery,2.5,False
+1393,chemical,2.5,False
+1394,basic cocoa,3.0,False
+1394,dirty/burnt edge,3.0,False
+1395,spicy,3.0,False
+1395,sweet,3.0,False
+1395,cocoa,3.0,False
+1396,black pepper,2.5,False
+1396,vanilla,2.5,False
+1396,harsh,2.5,False
+1397,aluminum,3.0,False
+1397,mild coffee,3.0,False
+1397,roasty,3.0,False
+1398,strong,3.0,False
+1398,brandy,3.0,False
+1398,smoke,3.0,False
+1399,sandy,3.5,True
+1399,floral,3.5,True
+1399,vanilla,3.5,True
+1399,candy,3.5,True
+1400,sweet,3.25,False
+1400,candy-like,3.25,False
+1400,nutty,3.25,False
+1401,spicy,3.75,True
+1401,candied,3.75,True
+1401,complex,3.75,True
+1402,dairy,3.75,True
+1402,pudding,3.75,True
+1403,sweet,2.75,False
+1403,sl. smokiness,2.75,False
+1403,fruit,2.75,False
+1404,cherry,3.0,False
+1404,fatty,3.0,False
+1404,cocoa,3.0,False
+1405,multiple off flavors,2.0,False
+1405,metallic,2.0,False
+1406,potting soil,2.5,False
+1407,smokey,3.0,False
+1407,earthy,3.0,False
+1407,cocoa,3.0,False
+1408,nutty,3.25,False
+1408,mild dairy,3.25,False
+1409,intense mocha flavor,3.5,True
+1410,oily,3.25,False
+1410,burnt,3.25,False
+1410,earthy,3.25,False
+1411,rustic,3.0,False
+1411,basic cocoa,3.0,False
+1411,earthy,3.0,False
+1412,mild sweet honey,3.25,False
+1412,rum,3.25,False
+1412,off,3.25,False
+1413,smoke,3.25,False
+1413,fruit,3.25,False
+1413,ham,3.25,False
+1413,fatty,3.25,False
+1414,very sweet,2.75,False
+1414,caramel,2.75,False
+1414,candy,2.75,False
+1415,sticky,3.0,False
+1415,marshmallow,3.0,False
+1415,cocoa,3.0,False
+1416,watered down coffee,3.0,False
+1416,cocoa,3.0,False
+1417,marshmallow,3.5,True
+1417,rich brownie,3.5,True
+1418,deep cocoa,3.0,False
+1418,sl. pungent,3.0,False
+1418,sandy,3.0,False
+1419,roasted pear,3.25,False
+1419,cocoa,3.25,False
+1419,sour,3.25,False
+1420,fatty,3.25,False
+1420,dominant roast,3.25,False
+1420,spice,3.25,False
+1421,candied,3.25,False
+1421,sweet cocoa,3.25,False
+1421,roasty,3.25,False
+1422,spice,3.5,True
+1422,coconut,3.5,True
+1423,extremely sweet,2.25,False
+1423,vanilla,2.25,False
+1424,vanilla,1.5,False
+1424,strong chemical,1.5,False
+1425,gritty,2.5,False
+1425,roasty,2.5,False
+1425,rubbery,2.5,False
+1426,gritty,2.75,False
+1426,cocoa base,2.75,False
+1426,ashey,2.75,False
+1427,sandy,3.5,True
+1427,red berry,3.5,True
+1427,cocoa,3.5,True
+1428,sticky,3.5,True
+1428,bitter,3.5,True
+1428,nutty,3.5,True
+1429,sandy,3.75,True
+1429,woody,3.75,True
+1429,peanut butter,3.75,True
+1430,intense,4.0,True
+1430,nutty,4.0,True
+1430,cocoa,4.0,True
+1431,very sticky,2.5,False
+1431,nutty,2.5,False
+1431,woody,2.5,False
+1432,raisiny,2.75,False
+1432,chewy,2.75,False
+1433,sandy,2.5,False
+1433,sweet,2.5,False
+1433,strong vanilla,2.5,False
+1434,sticky,2.75,False
+1434,strong vanilla,2.75,False
+1434,pepper,2.75,False
+1435,creamy,3.25,False
+1435,vanilla,3.25,False
+1435,rich fruit,3.25,False
+1436,creamy,3.25,False
+1436,burnt nuts,3.25,False
+1436,woody,3.25,False
+1437,vanilla,3.5,True
+1437,brownie,3.5,True
+1437,peanut,3.5,True
+1438,intense vanilla,2.75,False
+1438,swiss miss,2.75,False
+1439,fatty,2.75,False
+1439,vanilla,2.75,False
+1439,candy-like,2.75,False
+1440,vanilla,2.75,False
+1440,earthy,2.75,False
+1440,caramel,2.75,False
+1441,strong vanilla,3.5,True
+1441,nut,3.5,True
+1441,coffee,3.5,True
+1442,mild earthy,3.5,True
+1442,mild cocoa,3.5,True
+1442,nut,3.5,True
+1443,chalky,2.0,False
+1443,astringent,2.0,False
+1443,vanilla,2.0,False
+1444,creamy,3.0,False
+1444,nutty,3.0,False
+1444,mass market,3.0,False
+1445,nutty,3.25,False
+1445,cooling sensation,3.25,False
+1446,creamy,3.75,True
+1446,hay,3.75,True
+1446,nutty,3.75,True
+1447,strong vanilla,2.0,False
+1447,some spice,2.0,False
+1448,cardboard,2.75,False
+1448,tea-like,2.75,False
+1449,creamy,3.5,True
+1449,sublte grape notes,3.5,True
+1450,sandy,3.5,True
+1450,sweet,3.5,True
+1450,cocoa,3.5,True
+1451,gummy,2.75,False
+1451,smokey,2.75,False
+1451,hammy,2.75,False
+1452,sweet,2.75,False
+1452,vanilla,2.75,False
+1452,easter candy,2.75,False
+1453,creamy,3.5,True
+1453,crunchy,3.5,True
+1453,very sweet,3.5,True
+1454,hammy,3.0,False
+1454,unrecognizable,3.0,False
+1455,berry,3.75,True
+1455,nutty,3.75,True
+1455,sour,3.75,True
+1456,rubber,2.5,False
+1456,off medicinal,2.5,False
+1457,nutty,2.75,False
+1457,green,2.75,False
+1458,soil,2.5,False
+1458,wet,2.5,False
+1458,off notes,2.5,False
+1459,muted,2.75,False
+1459,nutty,2.75,False
+1460,oily,2.75,False
+1460,tangy,2.75,False
+1460,fruit,2.75,False
+1460,earthy,2.75,False
+1461,banana,3.0,False
+1461,menthol,3.0,False
+1461,medicinal,3.0,False
+1462,molassses,3.25,False
+1462,intense,3.25,False
+1462,off,3.25,False
+1462,herb,3.25,False
+1463,molasses,3.25,False
+1463,sweet,3.25,False
+1463,cocoa,3.25,False
+1464,orange,3.75,True
+1464,cocoa,3.75,True
+1465,smoke,3.5,True
+1465,fruit,3.5,True
+1466,dried fruit,3.75,True
+1466,balanced,3.75,True
+1466,cocoa,3.75,True
+1467,sweet,3.25,False
+1467,fatty,3.25,False
+1467,fig,3.25,False
+1468,dried fruit,3.5,True
+1468,spicy,3.5,True
+1468,sticky,3.5,True
+1468,intense,3.5,True
+1469,chewy,3.25,False
+1469,brownie like,3.25,False
+1470,grits,3.25,False
+1470,roaste brownie,3.25,False
+1471,cocoa,3.5,True
+1471,coconut,3.5,True
+1472,coarse,3.5,True
+1472,intense,3.5,True
+1472,nutty,3.5,True
+1473,nutty,3.75,True
+1473,intense,3.75,True
+1473,roasty,3.75,True
+1474,nutty,3.5,True
+1474,roasty,3.5,True
+1475,basic,3.75,True
+1475,balanced,3.75,True
+1475,deep cocoa,3.75,True
+1476,heavy roast,2.75,False
+1476,few grits,2.75,False
+1476,rich,2.75,False
+1477,roasty,2.75,False
+1477,coffee,2.75,False
+1477,rubber,2.75,False
+1478,sweet,3.0,False
+1478,fatty,3.0,False
+1478,roasty,3.0,False
+1479,fruity,3.5,True
+1479,tangy,3.5,True
+1479,cocoa,3.5,True
+1480,delicate,3.5,True
+1480,caramel,3.5,True
+1480,peanut,3.5,True
+1481,coarse,3.5,True
+1481,floral,3.5,True
+1481,rum,3.5,True
+1482,rich,3.5,True
+1482,bright fruit,3.5,True
+1483,lemon,3.5,True
+1483,spicy,3.5,True
+1483,cocoa,3.5,True
+1484,grassy,3.5,True
+1484,woody,3.5,True
+1484,sweet,3.5,True
+1485,intense,3.25,False
+1485,sour,3.25,False
+1485,tart,3.25,False
+1486,earthy,3.0,False
+1486,tobacco,3.0,False
+1486,ashey,3.0,False
+1487,off notes,3.0,False
+1487,rubbery,3.0,False
+1487,hammy,3.0,False
+1488,sweet,3.25,False
+1488,spicy,3.25,False
+1488,dirty,3.25,False
+1489,complex,3.5,True
+1489,creamy,3.5,True
+1489,cherry,3.5,True
+1490,smokey,2.75,False
+1490,dirty,2.75,False
+1490,sour,2.75,False
+1491,smoked nuts,3.25,False
+1491,tang,3.25,False
+1492,mild orange,3.5,True
+1492,herbaceous,3.5,True
+1493,earthy,2.75,False
+1493,musty,2.75,False
+1493,sweet,2.75,False
+1494,floral,2.75,False
+1494,earthy,2.75,False
+1494,acidic,2.75,False
+1494,harsh,2.75,False
+1495,delicate,3.25,False
+1495,nutty,3.25,False
+1495,butterscotch,3.25,False
+1496,earthy,3.25,False
+1496,coffee,3.25,False
+1496,roasty,3.25,False
+1497,dried fruit,2.75,False
+1497,woody,2.75,False
+1497,dirty,2.75,False
+1498,creamy,3.0,False
+1498,fatty,3.0,False
+1498,black pepper,3.0,False
+1499,citrus,3.5,True
+1500,roasty,3.5,True
+1500,coffee,3.5,True
+1501,cocoa,3.5,True
+1501,spice,3.5,True
+1501,late sour,3.5,True
+1502,sticky,3.5,True
+1502,pepper,3.5,True
+1502,cinamon,3.5,True
+1502,rich,3.5,True
+1503,melon,3.5,True
+1503,roasty,3.5,True
+1504,fatty,3.5,True
+1504,heavy roast,3.5,True
+1504,nutty,3.5,True
+1505,long,3.25,False
+1505,mild honey,3.25,False
+1505,rich cocoa,3.25,False
+1506,roasty,3.5,True
+1506,rich,3.5,True
+1506,coffee,3.5,True
+1506,nut,3.5,True
+1507,spicy and fragrant,3.75,True
+1508,fatty,3.5,True
+1508,roasty,3.5,True
+1508,nutty,3.5,True
+1509,intense orange,3.0,False
+1509,floral,3.0,False
+1510,chewy,3.0,False
+1510,earthy,3.0,False
+1510,spicy,3.0,False
+1511,cocoa,3.25,False
+1511,earth,3.25,False
+1511,wheat,3.25,False
+1512,intense,3.5,True
+1512,dark berry,3.5,True
+1512,cocoa,3.5,True
+1513,waxy,2.25,False
+1513,rubber,2.25,False
+1513,medicinal,2.25,False
+1514,fatty,2.5,False
+1514,rubber,2.5,False
+1514,medicinal,2.5,False
+1515,sticky,2.75,False
+1515,pungent,2.75,False
+1515,off note,2.75,False
+1516,sandy,3.0,False
+1516,earthy,3.0,False
+1516,sweet edge,3.0,False
+1517,sandy,3.25,False
+1517,mild floral,3.25,False
+1517,mild nutty,3.25,False
+1518,sticky,2.75,False
+1518,woody,2.75,False
+1518,musty,2.75,False
+1519,dry,3.0,False
+1519,sticky,3.0,False
+1519,nutty,3.0,False
+1519,earthy,3.0,False
+1520,sticky,3.25,False
+1520,earthy,3.25,False
+1520,coffee,3.25,False
+1521,gritty,2.75,False
+1521,high astringent,2.75,False
+1521,sour,2.75,False
+1522,gritty,2.75,False
+1522,sticky,2.75,False
+1522,smoke,2.75,False
+1522,hammy,2.75,False
+1523,sandy,3.0,False
+1523,strawberry,3.0,False
+1523,sour,3.0,False
+1524,dry,3.0,False
+1524,sandy,3.0,False
+1524,intense,3.0,False
+1524,berry,3.0,False
+1525,orange,3.0,False
+1525,lemon,3.0,False
+1525,coffee ground,3.0,False
+1526,dry,3.25,False
+1526,gritty,3.25,False
+1526,red berry,3.25,False
+1526,coffee,3.25,False
+1527,rich cocoa,3.5,True
+1527,coffee,3.5,True
+1527,roasty,3.5,True
+1528,gritty,3.5,True
+1528,tangy,3.5,True
+1528,cocoa,3.5,True
+1529,gritty,3.75,True
+1529,raspberry,3.75,True
+1529,sour,3.75,True
+1530,gritty,2.5,False
+1530,overly tart,2.5,False
+1530,sour,2.5,False
+1531,gritty,2.75,False
+1531,sour,2.75,False
+1531,sweet,2.75,False
+1532,gritty,3.5,True
+1532,fruit,3.5,True
+1532,tart,3.5,True
+1532,rich,3.5,True
+1533,tart,3.75,True
+1533,deep choco,3.75,True
+1534,mild bitter,3.0,False
+1534,citrus,3.0,False
+1534,intense,3.0,False
+1535,green,3.25,False
+1535,vegetal,3.25,False
+1535,mild spice,3.25,False
+1536,sticky,3.5,True
+1536,butterscotch,3.5,True
+1536,nutty,3.5,True
+1537,nutty,3.75,True
+1537,fruity,3.75,True
+1537,spicy,3.75,True
+1538,sticky,4.0,True
+1538,red fruit,4.0,True
+1539,creamy,4.0,True
+1539,grassy,4.0,True
+1539,smoke,4.0,True
+1539,nut,4.0,True
+1540,sweet,3.5,True
+1540,banana,3.5,True
+1540,mild sour orange,3.5,True
+1541,heavy roast,3.25,False
+1541,smoke,3.25,False
+1542,roasty,3.25,False
+1542,coffee,3.25,False
+1543,intense,3.25,False
+1543,burnt,3.25,False
+1543,bitter,3.25,False
+1543,spice,3.25,False
+1544,sweet,3.5,True
+1544,cherry,3.5,True
+1544,cream,3.5,True
+1544,raisin,3.5,True
+1545,nutty,3.0,False
+1545,cheese,3.0,False
+1545,savory,3.0,False
+1546,roasty,3.0,False
+1546,hammy,3.0,False
+1546,dirty,3.0,False
+1547,sweet edge,3.25,False
+1547,sour fruit,3.25,False
+1548,gritty,3.0,False
+1548,sweet,3.0,False
+1548,earthy,3.0,False
+1549,musty,2.5,False
+1549,woody,2.5,False
+1549,rubbery,2.5,False
+1549,roasty,2.5,False
+1550,cocoa,3.25,False
+1550,strawberry,3.25,False
+1551,pungent,2.5,False
+1551,off,2.5,False
+1552,molasses,2.75,False
+1552,sweet,2.75,False
+1552,choco,2.75,False
+1553,spicy,3.0,False
+1553,metallic,3.0,False
+1553,molasses,3.0,False
+1554,fatty,3.0,False
+1554,sligthly bland,3.0,False
+1554,earthy,3.0,False
+1555,high roast,3.5,True
+1555,nutty,3.5,True
+1555,deep choco,3.5,True
+1556,floral,2.5,False
+1556,earthy,2.5,False
+1556,bitter,2.5,False
+1557,dry,2.75,False
+1557,floral,2.75,False
+1557,dirty,2.75,False
+1557,coconut,2.75,False
+1558,smooth,3.25,False
+1558,coconut,3.25,False
+1558,cocoa,3.25,False
+1559,creamy,3.25,False
+1559,coconut,3.25,False
+1559,cocoa,3.25,False
+1560,sticky,2.5,False
+1560,tart,2.5,False
+1560,slight burnt,2.5,False
+1561,uneven,2.5,False
+1561,smokey,2.5,False
+1561,hammy,2.5,False
+1562,intense,3.25,False
+1562,ham,3.25,False
+1562,butterscotch,3.25,False
+1563,acidic,3.25,False
+1563,pomegrant,3.25,False
+1563,brownie,3.25,False
+1564,intense,3.5,True
+1564,grassy,3.5,True
+1564,spicy,3.5,True
+1564,rich,3.5,True
+1565,dried fruit,3.5,True
+1565,rich cocoa,3.5,True
+1566,fatty,2.75,False
+1566,bitter,2.75,False
+1566,woody,2.75,False
+1566,roasty,2.75,False
+1567,dairy,3.0,False
+1567,caramel,3.0,False
+1568,earthy,2.5,False
+1568,floral,2.5,False
+1568,rubbery,2.5,False
+1569,fatty,3.0,False
+1569,creamy,3.0,False
+1569,olive,3.0,False
+1570,creamy,3.5,True
+1570,fatty,3.5,True
+1570,mild cherry,3.5,True
+1571,roasty/smokey,3.25,False
+1571,high acidity,3.25,False
+1572,dried fruit,3.75,True
+1572,mild hammy,3.75,True
+1573,accesible,3.5,True
+1573,simple cocoa note,3.5,True
+1574,grape,3.5,True
+1574,mild smoke,3.5,True
+1574,sandy,3.5,True
+1575,sweet,2.0,False
+1575,crisp nibs,2.0,False
+1576,bitter coffee flavor,2.0,False
+1577,smooth,2.0,False
+1577,bold,2.0,False
+1577,bitter,2.0,False
+1578,creamy,3.0,False
+1578,licorice,3.0,False
+1578,herbs,3.0,False
+1579,creamy,3.75,True
+1579,raisins,3.75,True
+1579,licorice,3.75,True
+1580,grapefruit,3.75,True
+1580,spices,3.75,True
+1581,tropical fruit and mild smoke,3.75,True
+1582,cocoa,3.5,True
+1582,orange,3.5,True
+1583,creamy,3.5,True
+1583,smoke,3.5,True
+1583,raspberry,3.5,True
+1584,raisins,3.75,True
+1584,melon,3.75,True
+1585,sandy,3.25,False
+1585,earthy,3.25,False
+1585,fatty,3.25,False
+1586,sandy,3.0,False
+1586,grits,3.0,False
+1586,nutty,3.0,False
+1586,vanilla,3.0,False
+1587,dairy,3.5,True
+1587,cocoa,3.5,True
+1587,fatty,3.5,True
+1587,apple,3.5,True
+1588,chemical,1.5,False
+1588,salt,1.5,False
+1588,wtf,1.5,False
+1589,sticky,2.0,False
+1589,cardboard,2.0,False
+1589,why bother,2.0,False
+1590,leather,2.5,False
+1590,salt,2.5,False
+1591,molassses,2.5,False
+1591,palm,2.5,False
+1591,spicy,2.5,False
+1592,strawberry,3.25,False
+1592,cream,3.25,False
+1592,spice,3.25,False
+1593,banana,3.25,False
+1593,melon,3.25,False
+1593,fatty,3.25,False
+1594,woody,3.5,True
+1594,lemon,3.5,True
+1594,mild bitter,3.5,True
+1595,black pepper,3.5,True
+1595,dairy,3.5,True
+1596,rum,3.5,True
+1596,herbal,3.5,True
+1596,rich,3.5,True
+1597,spicy,3.75,True
+1597,rich,3.75,True
+1597,mint,3.75,True
+1598,nutty,3.75,True
+1598,grassy,3.75,True
+1598,woody,3.75,True
+1599,fatty,3.0,False
+1599,simple,3.0,False
+1600,candy spices,3.25,False
+1600,sweet,3.25,False
+1601,complex,3.25,False
+1601,true to origin,3.25,False
+1602,grape,3.5,True
+1602,cocoa,3.5,True
+1603,wine,3.5,True
+1603,brownie batter,3.5,True
+1604,unrefined,2.5,False
+1604,burnt nuts,2.5,False
+1604,vanilla,2.5,False
+1605,sandy,3.0,False
+1605,nutmeg,3.0,False
+1605,astringent,3.0,False
+1606,dry,3.0,False
+1606,sandy,3.0,False
+1606,empty,3.0,False
+1606,sweet,3.0,False
+1607,dry,3.0,False
+1607,sandy,3.0,False
+1607,dirt,3.0,False
+1607,empty,3.0,False
+1608,sandy,2.75,False
+1608,green,2.75,False
+1608,grassy,2.75,False
+1608,harsh,2.75,False
+1609,unripe fruit,3.0,False
+1609,sour,3.0,False
+1609,watery,3.0,False
+1610,sandy,3.0,False
+1610,bitter,3.0,False
+1610,sour fruit,3.0,False
+1611,intense,3.0,False
+1611,sour,3.0,False
+1611,hammy,3.0,False
+1612,cocounut,3.25,False
+1612,late sour,3.25,False
+1613,cocoa,3.5,True
+1613,mild pear,3.5,True
+1613,sticky,3.5,True
+1614,grape,3.75,True
+1614,thick,3.75,True
+1614,chewy,3.75,True
+1615,dry,2.75,False
+1615,coffee notes from roaster,2.75,False
+1616,sandy,2.75,False
+1616,harsh,2.75,False
+1616,floral,2.75,False
+1617,gritty,3.5,True
+1617,sweet,3.5,True
+1617,earty,3.5,True
+1618,few grits,3.0,False
+1618,intense smoke,3.0,False
+1619,tangy,3.25,False
+1619,roasty,3.25,False
+1619,ham,3.25,False
+1620,sweet,3.5,True
+1620,licoric,3.5,True
+1621,slight grainy,3.5,True
+1621,roasty,3.5,True
+1621,spicy,3.5,True
+1622,complex,3.75,True
+1622,fruit,3.75,True
+1622,nut,3.75,True
+1622,rich,3.75,True
+1623,sour fig,3.5,True
+1623,cocoa,3.5,True
+1623,creamy,3.5,True
+1623,fatty,3.5,True
+1624,coarse,3.5,True
+1624,smokey,3.5,True
+1624,citrus,3.5,True
+1625,sticky,3.75,True
+1625,blackberry,3.75,True
+1625,acidic,3.75,True
+1626,powdery,3.0,False
+1626,intense,3.0,False
+1626,floral,3.0,False
+1627,vanilla,2.5,False
+1627,artificial,2.5,False
+1627,sweet,2.5,False
+1628,rough,2.75,False
+1628,sweet,2.75,False
+1628,dairy,2.75,False
+1628,vanilla,2.75,False
+1629,strawberry,3.0,False
+1629,blueberry,3.0,False
+1630,basic cocoa,3.25,False
+1631,dirty,2.5,False
+1631,rubbery,2.5,False
+1631,spicy,2.5,False
+1632,earthy,3.0,False
+1633,roasty,3.0,False
+1633,honey,3.0,False
+1633,sweet,3.0,False
+1634,dark berry,3.5,True
+1634,earthy,3.5,True
+1635,cocoa,3.75,True
+1635,fig,3.75,True
+1635,classic,3.75,True
+1636,creamy,2.75,False
+1636,off note,2.75,False
+1636,rubbery,2.75,False
+1636,petro,2.75,False
+1637,dark fruit,3.25,False
+1637,slight harsh molasses,3.25,False
+1638,intense,2.75,False
+1638,smokey,2.75,False
+1638,floral,2.75,False
+1639,overly intense,3.0,False
+1639,tart,3.0,False
+1639,red fruit,3.0,False
+1640,dry,3.25,False
+1640,nutty,3.25,False
+1640,fruity,3.25,False
+1641,unrefined,2.75,False
+1641,hay,2.75,False
+1641,sweet,2.75,False
+1642,unrefined,2.75,False
+1642,bright berry,2.75,False
+1642,sweet,2.75,False
+1643,fatty,3.25,False
+1643,floral,3.25,False
+1643,spicy,3.25,False
+1644,earthy,3.5,True
+1644,spicy,3.5,True
+1644,cocoa,3.5,True
+1645,black tea,3.5,True
+1645,floral,3.5,True
+1646,smoke,3.25,False
+1646,ham,3.25,False
+1646,sour milk,3.25,False
+1647,chalky,3.25,False
+1647,powdery,3.25,False
+1647,molasses,3.25,False
+1648,licorice,3.5,True
+1648,cocoa,3.5,True
+1649,intense,3.75,True
+1649,floral,3.75,True
+1649,cocoa,3.75,True
+1649,long lasting,3.75,True
+1650,spicy,3.25,False
+1650,smoke,3.25,False
+1650,sour,3.25,False
+1651,spicy,3.5,True
+1651,sweet,3.5,True
+1651,fragrant,3.5,True
+1652,spicy,3.5,True
+1652,fragrant,3.5,True
+1652,bitter,3.5,True
+1653,light color,3.0,False
+1653,spicy,3.0,False
+1653,sweet,3.0,False
+1653,sour,3.0,False
+1654,grassy,3.5,True
+1654,spicy,3.5,True
+1654,sweet,3.5,True
+1655,sweet,3.5,True
+1655,rich,3.5,True
+1656,fruity,3.5,True
+1656,roasty,3.5,True
+1657,gritty,2.75,False
+1657,sweet,2.75,False
+1657,earthy,2.75,False
+1658,dry,2.75,False
+1658,earthy,2.75,False
+1658,atypical,2.75,False
+1659,sweet,2.75,False
+1659,molasses,2.75,False
+1659,gritty,2.75,False
+1660,gritty,3.0,False
+1660,tart,3.0,False
+1660,molasses,3.0,False
+1661,too sweet,2.5,False
+1661,earthy,2.5,False
+1661,off notes,2.5,False
+1662,earthy,3.0,False
+1662,spicy,3.0,False
+1662,cocoa,3.0,False
+1663,sandy,2.5,False
+1663,oranges,2.5,False
+1664,sandy,3.75,True
+1664,floral,3.75,True
+1664,spice,3.75,True
+1664,roasty,3.75,True
+1665,orange,3.75,True
+1665,floral,3.75,True
+1665,caramel,3.75,True
+1666,coarse,2.75,False
+1666,sweet,2.75,False
+1666,minty,2.75,False
+1667,coarse,3.0,False
+1667,sweet,3.0,False
+1668,sandy,3.25,False
+1668,intense,3.25,False
+1668,tropical fruit,3.25,False
+1669,strong,2.75,False
+1669,rubbery,2.75,False
+1669,woody,2.75,False
+1669,sweet,2.75,False
+1670,bold,3.25,False
+1670,savory,3.25,False
+1670,creamy,3.25,False
+1671,sandy,3.5,True
+1671,spicy,3.5,True
+1671,earthy,3.5,True
+1672,metallic,2.25,False
+1672,medicinal,2.25,False
+1672,pungent,2.25,False
+1673,grassy,2.5,False
+1673,dirt,2.5,False
+1673,mild spice,2.5,False
+1674,intense,2.5,False
+1674,pungent,2.5,False
+1674,sour fruit,2.5,False
+1675,brownie,3.5,True
+1675,toffee,3.5,True
+1676,dry,3.25,False
+1676,sandy,3.25,False
+1676,sweet,3.25,False
+1676,acidic,3.25,False
+1677,non descript,2.0,False
+1677,poor aftertaste,2.0,False
+1678,grassy,2.75,False
+1678,earthy,2.75,False
+1678,burnt,2.75,False
+1679,pastey,3.0,False
+1679,complex,3.0,False
+1679,coffee,3.0,False
+1679,vanilla,3.0,False
+1680,pastey,1.0,False
+1680,strong off flavor,1.0,False
+1681,complex,3.75,True
+1681,intense banana,3.75,True
+1682,gritty,2.5,False
+1682,vanilla,2.5,False
+1682,non-descript,2.5,False
+1683,molasses,2.25,False
+1683,nut,2.25,False
+1683,roasty,2.25,False
+1683,bitter,2.25,False
+1684,molasses,2.75,False
+1684,rum,2.75,False
+1684,tea,2.75,False
+1685,molasses,3.0,False
+1685,bright fruit,3.0,False
+1686,molasses,3.0,False
+1686,malt,3.0,False
+1686,raisin,3.0,False
+1687,notes from sugar,3.0,False
+1688,spicy,2.75,False
+1688,red fruit,2.75,False
+1688,raisins,2.75,False
+1689,single note,3.5,True
+1689,spicy,3.5,True
+1690,floral,3.75,True
+1690,cocoa,3.75,True
+1690,creamy,3.75,True
+1691,pungent,3.0,False
+1691,grape,3.0,False
+1691,sour,3.0,False
+1692,spicy,2.75,False
+1692,vanilla,2.75,False
+1692,sweet,2.75,False
+1693,sweet,3.0,False
+1693,melon notes,3.0,False
+1694,basic cocoa,3.0,False
+1694,sour ending,3.0,False
+1695,sour,2.75,False
+1695,rubbery,2.75,False
+1695,off,2.75,False
+1696,strong base cocoa,3.25,False
+1696,rubber,3.25,False
+1697,nutty,3.0,False
+1697,high roast,3.0,False
+1697,spice,3.0,False
+1698,coconut,3.0,False
+1698,mild metallic,3.0,False
+1699,roasty,3.25,False
+1699,mild orange,3.25,False
+1700,sweet,3.0,False
+1700,candy like,3.0,False
+1700,dairy,3.0,False
+1701,sweet,3.0,False
+1701,spicy,3.0,False
+1701,cocoa,3.0,False
+1702,fatty,2.75,False
+1702,honey,2.75,False
+1702,earthy,2.75,False
+1703,woody,3.0,False
+1703,coffee,3.0,False
+1703,roasted cherry,3.0,False
+1704,sandy,3.25,False
+1704,strawberries,3.25,False
+1705,earthy,2.75,False
+1705,roasted nuts,2.75,False
+1706,intense,3.0,False
+1706,slightly burnt,3.0,False
+1707,fruity,3.5,True
+1707,sour,3.5,True
+1707,high astringent,3.5,True
+1708,rich,3.75,True
+1708,cherry,3.75,True
+1708,smoke,3.75,True
+1708,cocoa,3.75,True
+1709,rich,3.75,True
+1709,mild smoke,3.75,True
+1709,red fruit,3.75,True
+1710,cocoa,3.0,False
+1710,nut,3.0,False
+1710,dried fruit,3.0,False
+1710,rubbery,3.0,False
+1711,spicy,3.25,False
+1711,cocoa,3.25,False
+1711,hammy,3.25,False
+1712,nutty,3.5,True
+1712,banana,3.5,True
+1712,cocoa,3.5,True
+1713,grassy,2.5,False
+1713,vanilla,2.5,False
+1713,burnt,2.5,False
+1714,creamy,3.75,True
+1714,roasty,3.75,True
+1714,mild grape,3.75,True
+1715,intense grapes,3.75,True
+1715,sweet cocoa,3.75,True
+1716,melon,3.75,True
+1716,earthy,3.75,True
+1716,tobacco,3.75,True
+1717,peanut butter,4.0,True
+1717,raspberry,4.0,True
+1718,smoke,2.75,False
+1718,sour fruit,2.75,False
+1718,hammy,2.75,False
+1719,smoke,3.0,False
+1719,sour fruit,3.0,False
+1719,hammy,3.0,False
+1720,intense,3.25,False
+1720,bitter,3.25,False
+1720,sour,3.25,False
+1720,smokey,3.25,False
+1721,smokey,3.5,True
+1721,intense,3.5,True
+1721,coffee,3.5,True
+1722,bitter,2.75,False
+1722,intense,2.75,False
+1722,nutty,2.75,False
+1723,cocoa,3.5,True
+1723,roasty,3.5,True
+1723,nutty,3.5,True
+1724,damp woody,3.0,False
+1724,leather,3.0,False
+1724,cocoa,3.0,False
+1725,sour banana,3.0,False
+1725,muted,3.0,False
+1726,dominant hazelnut,3.25,False
+1726,fudge,3.25,False
+1727,intense tart,3.25,False
+1727,sourness,3.25,False
+1728,walnut,3.25,False
+1728,tobacco,3.25,False
+1728,grassy,3.25,False
+1729,silky smooth,3.75,True
+1729,cherry,3.75,True
+1729,cocoa,3.75,True
+1730,complex,3.75,True
+1730,cranberry,3.75,True
+1730,malt,3.75,True
+1730,vanilla,3.75,True
+1731,sharp fruit,3.0,False
+1731,intense,3.0,False
+1731,sl. sour,3.0,False
+1732,berries,3.0,False
+1732,burnt,3.0,False
+1732,rubbery,3.0,False
+1732,off,3.0,False
+1733,burnt fudge,3.25,False
+1733,nutty,3.25,False
+1734,deep cocoa,3.25,False
+1734,cherry,3.25,False
+1734,slight ashy,3.25,False
+1735,strong start,3.5,True
+1735,fruity,3.5,True
+1735,acidic,3.5,True
+1736,blackberry,3.75,True
+1736,tang,3.75,True
+1737,off notes,2.75,False
+1737,sour,2.75,False
+1737,roasty,2.75,False
+1738,sweet,3.0,False
+1738,sandy,3.0,False
+1738,fruit,3.0,False
+1738,pungent,3.0,False
+1739,rich cocoa,3.5,True
+1739,one dimensional,3.5,True
+1740,creamy,3.75,True
+1740,cherry,3.75,True
+1740,acidic,3.75,True
+1741,sandy,2.75,False
+1741,cheese,2.75,False
+1741,sour,2.75,False
+1742,fatty,3.0,False
+1742,cheese,3.0,False
+1742,musty,3.0,False
+1743,earthy,3.0,False
+1743,cheesy,3.0,False
+1744,gritty,3.0,False
+1744,simple cocoa,3.0,False
+1744,burnt,3.0,False
+1745,intense,2.0,False
+1745,medicinal,2.0,False
+1745,leathery,2.0,False
+1746,rubber,2.75,False
+1746,cocoa,2.75,False
+1746,bitter,2.75,False
+1747,creamy,2.75,False
+1747,medicinal,2.75,False
+1747,mint,2.75,False
+1747,bitter,2.75,False
+1748,sticky,3.0,False
+1748,berry,3.0,False
+1748,bitter,3.0,False
+1749,grits,2.75,False
+1749,strong vanilla,2.75,False
+1749,brownie,2.75,False
+1750,intensely smokey,3.0,False
+1751,red berry,3.5,True
+1751,mild molasses,3.5,True
+1752,sweet,3.75,True
+1752,dried fruit,3.75,True
+1752,gateway,3.75,True
+1753,intense spice,3.0,False
+1753,coarse,3.0,False
+1754,sweet,3.25,False
+1754,tart,3.25,False
+1754,raisin,3.25,False
+1754,sour ending,3.25,False
+1755,roast dominates,3.25,False
+1755,spicy,3.25,False
+1755,astringent,3.25,False
+1756,sweet edge,3.5,True
+1756,dried fruit,3.5,True
+1756,lemon,3.5,True
+1757,burnt honey,2.75,False
+1757,rubbery,2.75,False
+1758,caramel,3.25,False
+1758,honey,3.25,False
+1758,roasty,3.25,False
+1759,grape,3.25,False
+1759,punchy,3.25,False
+1759,deep cocoa,3.25,False
+1760,tart,3.5,True
+1760,green apple,3.5,True
+1760,rich,3.5,True
+1761,sandy,2.75,False
+1761,ashey,2.75,False
+1761,mild fruit,2.75,False
+1762,sandy,2.75,False
+1762,roasty,2.75,False
+1762,fruity,2.75,False
+1763,grits,2.75,False
+1763,roasty,2.75,False
+1763,woody,2.75,False
+1764,sandy,3.0,False
+1764,cinamon,3.0,False
+1764,high roast,3.0,False
+1765,spicy,3.0,False
+1765,sweet,3.0,False
+1765,high roast,3.0,False
+1766,fatty,3.0,False
+1766,bland,3.0,False
+1766,some spice,3.0,False
+1767,vegetable and honey,3.0,False
+1768,creamy,3.0,False
+1768,sour banana,3.0,False
+1768,lemon,3.0,False
+1769,rich cocoa,3.25,False
+1769,bread notes,3.25,False
+1770,creamy,3.75,True
+1770,melon,3.75,True
+1770,subtle,3.75,True
+1771,fatty,2.75,False
+1771,dates,2.75,False
+1771,musty,2.75,False
+1772,creamy,3.25,False
+1772,mild bitter,3.25,False
+1772,coffee,3.25,False
+1773,muddy,3.0,False
+1773,pastey,3.0,False
+1773,sweet,3.0,False
+1773,vanilla,3.0,False
+1774,sticky,3.0,False
+1774,tobacco,3.0,False
+1775,dry,3.0,False
+1775,banana,3.0,False
+1775,molasses,3.0,False
+1776,sandy,3.0,False
+1776,molasses,3.0,False
+1776,brownie,3.0,False
+1777,bitter,2.0,False
+1777,earthy,2.0,False
+1778,floral,2.75,False
+1778,rubber,2.75,False
+1778,vanilla,2.75,False
+1778,metallic,2.75,False
+1779,sandy,3.0,False
+1779,rubber,3.0,False
+1779,spice,3.0,False
+1779,floral,3.0,False
+1780,creamy,3.0,False
+1780,sweet,3.0,False
+1780,green,3.0,False
+1781,sandy,3.5,True
+1781,green,3.5,True
+1781,spice,3.5,True
+1781,nuts,3.5,True
+1782,waxy,3.5,True
+1782,sandy,3.5,True
+1782,floral,3.5,True
+1783,spice,2.75,False
+1783,mostly bitter,2.75,False
+1784,light color,4.0,True
+1784,complex,4.0,True
+1784,molasses,4.0,True
+1785,floral,3.25,False
+1785,green,3.25,False
+1785,tannic,3.25,False
+1786,savory,3.5,True
+1786,smokey,3.5,True
+1787,creamy,3.75,True
+1787,green fruit,3.75,True
+1787,candied,3.75,True
+1788,creamy,4.0,True
+1788,spicy,4.0,True
+1788,cocoa,4.0,True
+1789,complex,4.0,True
+1789,balanced,4.0,True
+1790,molasses,3.25,False
+1790,tart,3.25,False
+1790,vegetal,3.25,False
+1791,vanilla,3.5,True
+1791,sweet,3.5,True
+1791,gateway,3.5,True
+1792,creamy,3.75,True
+1792,tobacco,3.75,True
+1792,cocoa,3.75,True
+1793,vinegar,2.75,False
+1793,sour,2.75,False
+1794,earthy,2.75,False
+1794,nutty,2.75,False
+1794,black pepper,2.75,False
+1795,intense floral,3.5,True
+1795,slight woody,3.5,True
+1796,red fruit,3.75,True
+1796,intense,3.75,True
+1796,bright,3.75,True
+1797,mellow,3.75,True
+1797,fruity,3.75,True
+1797,brownie,3.75,True
+1798,slow,3.25,False
+1798,sweet,3.25,False
+1798,spicy,3.25,False
+1799,maple,3.25,False
+1799,spicy,3.25,False
+1799,cocoa,3.25,False
+1800,rich cocoa,3.5,True
+1800,dried fruit,3.5,True
+1801,cocoa,3.75,True
+1801,melon,3.75,True
+1801,dairy,3.75,True
+1802,fruity,2.75,False
+1802,off rubber,2.75,False
+1803,strawberry,3.0,False
+1803,savory,3.0,False
+1804,grape,2.75,False
+1804,pungent,2.75,False
+1804,off sour,2.75,False
+1805,creamy,2.75,False
+1805,burnt rubber,2.75,False
+1805,off,2.75,False
+1806,sticky,3.5,True
+1806,bold,3.5,True
+1806,nutty,3.5,True
+1806,fig,3.5,True
+1807,intense spicy,3.5,True
+1807,floral,3.5,True
+1808,intense,3.0,False
+1808,bitter,3.0,False
+1808,spicy,3.0,False
+1809,harsh,2.75,False
+1809,tobacco,2.75,False
+1809,roasty,2.75,False
+1810,burnt caramel,3.0,False
+1810,coffee,3.0,False
+1811,fig,3.25,False
+1811,sour,3.25,False
+1811,rubbery,3.25,False
+1812,fruit,3.25,False
+1812,sour,3.25,False
+1812,roasty,3.25,False
+1813,cocoa,3.25,False
+1813,earthy,3.25,False
+1813,roasty,3.25,False
+1814,sandy,3.5,True
+1814,fruit,3.5,True
+1814,cocoa,3.5,True
+1814,sour,3.5,True
+1815,mild nutty,3.5,True
+1815,basic cocoa,3.5,True
+1816,gritty,3.0,False
+1816,woody,3.0,False
+1816,acidic,3.0,False
+1817,mild spice,3.5,True
+1817,grapes,3.5,True
+1818,intense,3.5,True
+1818,blackberry,3.5,True
+1818,acidic,3.5,True
+1819,sour,3.25,False
+1819,earthy,3.25,False
+1819,roasty,3.25,False
+1820,fatty,2.75,False
+1820,woody,2.75,False
+1820,poor aftertaste,2.75,False
+1821,rubbery,2.75,False
+1821,buttery,2.75,False
+1821,soil,2.75,False
+1822,nut,3.0,False
+1822,roasty,3.0,False
+1822,high astringent,3.0,False
+1823,gritty,2.5,False
+1823,sweet,2.5,False
+1823,off,2.5,False
+1824,gritty,2.75,False
+1824,earthy,2.75,False
+1824,melon,2.75,False
+1825,mild tart,4.0,True
+1825,wine,4.0,True
+1825,red fruit,4.0,True
+1825,long,4.0,True
+1826,creamy,3.5,True
+1826,fruit forward,3.5,True
+1826,rich,3.5,True
+1827,earthy,3.5,True
+1827,nutty,3.5,True
+1828,simple red berry,4.0,True
+1828,rich,4.0,True
+1828,long,4.0,True
+1829,smooth,3.75,True
+1829,red berry,3.75,True
+1829,cocoa,3.75,True
+1830,creamy,4.0,True
+1830,cocoa,4.0,True
+1830,grapes,4.0,True
+1831,sticky,2.25,False
+1831,mild citrus,2.25,False
+1831,earthy,2.25,False
+1832,coarse,2.75,False
+1832,sweet,2.75,False
+1832,tart,2.75,False
+1832,earthy,2.75,False
+1833,coarse,3.0,False
+1833,earthy,3.0,False
+1833,sweet,3.0,False
+1834,mild smokey,3.0,False
+1834,black licorice,3.0,False
+1835,off aroma,3.25,False
+1835,anise,3.25,False
+1835,dried fruit,3.25,False
+1836,red fruit,3.0,False
+1836,smokey,3.0,False
+1836,sour,3.0,False
+1837,rich cocoa,3.75,True
+1837,marshmallow,3.75,True
+1838,mild tart,4.0,True
+1838,long and rich,4.0,True
+1839,cinamon,3.5,True
+1839,bitter aftertaste,3.5,True
+1840,creamy,3.75,True
+1840,cocoa,3.75,True
+1840,grassy,3.75,True
+1841,rich cocoa,4.0,True
+1841,tart citrus,4.0,True
+1842,tangy,4.0,True
+1842,floral,4.0,True
+1842,spicy,4.0,True
+1842,cocoa,4.0,True
+1843,smokey,3.0,False
+1843,floral,3.0,False
+1843,mild,3.0,False
+1844,bland,3.0,False
+1844,subtle dairy,3.0,False
+1844,burning,3.0,False
+1845,strong vanilla,3.0,False
+1845,nutty,3.0,False
+1845,spicey,3.0,False
+1846,bitter,3.0,False
+1846,coffee,3.0,False
+1846,cocoa,3.0,False
+1847,berry notes with sweet edge,3.25,False
+1848,chunky,3.75,True
+1848,rich and spicy,3.75,True
+1849,mild fruit,3.25,False
+1849,woody,3.25,False
+1850,powdery,3.0,False
+1850,roasty,3.0,False
+1850,off flavor,3.0,False
+1851,rich cocoa,3.0,False
+1851,off flavor,3.0,False
+1852,fruity,3.5,True
+1852,rich,3.5,True
+1852,grassy,3.5,True
+1853,swiss miss,3.0,False
+1853,pistachio,3.0,False
+1853,rich,3.0,False
+1854,sweet,3.5,True
+1854,cream,3.5,True
+1854,cherry,3.5,True
+1854,rich,3.5,True
+1855,creamy,3.5,True
+1855,fruity,3.5,True
+1855,mocha,3.5,True
+1856,banana,2.5,False
+1856,earthy ending,2.5,False
+1857,intense smoke,2.5,False
+1857,medicinal,2.5,False
+1858,intense,3.25,False
+1858,dried fruit,3.25,False
+1858,roasty,3.25,False
+1859,tobacco,3.25,False
+1859,woody,3.25,False
+1859,rum,3.25,False
+1860,intense,3.5,True
+1860,floral,3.5,True
+1860,leather,3.5,True
+1861,coarse,2.5,False
+1861,earthy,2.5,False
+1861,metal,2.5,False
+1861,sweet,2.5,False
+1862,dry,2.75,False
+1862,sandy,2.75,False
+1862,earthy,2.75,False
+1862,leathery,2.75,False
+1863,metal,2.75,False
+1863,earthy,2.75,False
+1863,pungent,2.75,False
+1864,metal,2.75,False
+1864,molasses,2.75,False
+1864,roasty,2.75,False
+1865,chunky,3.25,False
+1865,dairy,3.25,False
+1865,nutty,3.25,False
+1865,rich,3.25,False
+1866,sandy,3.0,False
+1866,dried fruit,3.0,False
+1866,earthy,3.0,False
+1867,slightly bitter,3.0,False
+1867,earthy,3.0,False
+1867,fruity,3.0,False
+1868,raisins,3.25,False
+1868,grapes,3.25,False
+1868,tart,3.25,False
+1869,molasses,2.5,False
+1869,banana,2.5,False
+1869,chemical,2.5,False
+1870,dry,2.75,False
+1870,red berry,2.75,False
+1870,off note,2.75,False
+1871,sweet,2.75,False
+1871,spoiled milk,2.75,False
+1871,vegetal,2.75,False
+1872,tart with woody undertones,3.0,False
+1873,extra sweet,3.0,False
+1873,nutty,3.0,False
+1873,deep cocoa,3.0,False
+1874,bright red fruit,3.75,True
+1874,smoke,3.75,True
+1874,powerful,3.75,True
+1875,grassy,2.75,False
+1875,earthy,2.75,False
+1876,fudgey,3.0,False
+1876,mild smoke,3.0,False
+1877,grass,3.5,True
+1877,chewy,3.5,True
+1877,nibs add bitterness,3.5,True
+1878,mint,3.5,True
+1878,candied,3.5,True
+1879,mildy nutty,3.75,True
+1879,cocoa,3.75,True
+1879,spice,3.75,True
+1880,dense,3.75,True
+1880,rich,3.75,True
+1880,nuanced,3.75,True
+1881,marshmallow,4.0,True
+1881,distinquished,4.0,True
+1882,light cocoa,3.75,True
+1882,dairy,3.75,True
+1882,faint cinnamon,3.75,True
+1883,anise,3.75,True
+1883,cocoa,3.75,True
+1883,dried fruit,3.75,True
+1884,smoke dominates,3.0,False
+1884,mild fruit,3.0,False
+1885,earthy,3.0,False
+1885,tobacco,3.0,False
+1885,mushroom,3.0,False
+1886,sandy,3.0,False
+1886,roasty,3.0,False
+1886,cocoa,3.0,False
+1887,creamy,3.0,False
+1887,fatty,3.0,False
+1887,burnt,3.0,False
+1888,tart,3.5,True
+1888,fruit,3.5,True
+1888,cocoa,3.5,True
+1889,creamy,3.75,True
+1889,spicy,3.75,True
+1890,vegetal,3.75,True
+1890,fruit,3.75,True
+1890,smoke,3.75,True
+1891,large nibs,4.0,True
+1891,spicy,4.0,True
+1891,cocoa,4.0,True
+1892,sandy,2.0,False
+1892,sour,2.0,False
+1893,fatty,3.0,False
+1893,mild fruit,3.0,False
+1893,bitter,3.0,False
+1893,smoke,3.0,False
+1894,complex,3.5,True
+1894,herbal,3.5,True
+1894,sour,3.5,True
+1895,creamy,2.0,False
+1895,burnt,2.0,False
+1895,ashey,2.0,False
+1895,lemon,2.0,False
+1896,nutty,3.5,True
+1896,red berry,3.5,True
+1896,rich,3.5,True
+1897,burnt nuts,3.25,False
+1897,subtle fruit,3.25,False
+1898,subdued,3.25,False
+1898,floral,3.25,False
+1898,nutty,3.25,False
+1898,fatty,3.25,False
+1899,complex,3.0,False
+1899,smoke,3.0,False
+1899,intense,3.0,False
+1899,ham,3.0,False
+1900,fruit,3.0,False
+1900,woody,3.0,False
+1900,ashey,3.0,False
+1900,fatty,3.0,False
+1901,roasty,3.0,False
+1901,black licorice,3.0,False
+1901,rubbery,3.0,False
+1902,high acidity,3.0,False
+1902,roasty,3.0,False
+1902,sour,3.0,False
+1902,chalky,3.0,False
+1903,sandy,3.0,False
+1903,coffee,3.0,False
+1903,sweet,3.0,False
+1903,roasty,3.0,False
+1904,tobacco,3.25,False
+1904,deep cocoa,3.25,False
+1904,sl. burnt,3.25,False
+1905,rich cocoa,3.25,False
+1905,fatty,3.25,False
+1905,roasty,3.25,False
+1906,deep cocoa,3.5,True
+1906,fatty,3.5,True
+1906,mild ashey,3.5,True
+1907,spicy,3.5,True
+1907,cocoa,3.5,True
+1908,dried fruit,3.5,True
+1908,floral,3.5,True
+1909,sour palm,3.25,False
+1909,rich cocoa,3.25,False
+1909,fruit,3.25,False
+1910,molasses,3.25,False
+1910,coffee,3.25,False
+1910,cocoa,3.25,False
+1911,fruit,2.75,False
+1911,tart,2.75,False
+1911,fertilzer,2.75,False
+1912,nutty,2.75,False
+1912,fuel,2.75,False
+1912,intense,2.75,False
+1913,floral,2.75,False
+1913,slightly burnt,2.75,False
+1913,intense,2.75,False
+1914,perfume,3.0,False
+1914,roasted caramel,3.0,False
+1915,long,3.25,False
+1915,mellow,3.25,False
+1915,buttery,3.25,False
+1916,chunky,2.75,False
+1916,earthy,2.75,False
+1916,rubber,2.75,False
+1917,dark berry,3.5,True
+1917,mild floral,3.5,True
+1918,dairy,3.5,True
+1918,butterscotch,3.5,True
+1918,caramel,3.5,True
+1919,floral,3.5,True
+1919,grain,3.5,True
+1919,deep cocoa,3.5,True
+1920,sticky,3.75,True
+1920,mild,3.75,True
+1920,hay,3.75,True
+1920,honey,3.75,True
+1921,dominant savory,3.25,False
+1922,fatty,2.75,False
+1922,vanilla,2.75,False
+1922,orange,2.75,False
+1923,few grits,3.25,False
+1923,strong floral,3.25,False
+1924,intense smoke,3.25,False
+1925,intense,3.5,True
+1925,fig,3.5,True
+1925,roasty,3.5,True
+1925,citrus,3.5,True
+1926,spice,3.5,True
+1926,sunflower,3.5,True
+1927,peanut,3.75,True
+1927,soy,3.75,True
+1927,sunflower,3.75,True
+1928,sweet,3.0,False
+1928,intense banana,3.0,False
+1929,muted,3.25,False
+1929,banana,3.25,False
+1929,hot cocoa,3.25,False
+1930,creamy,2.75,False
+1930,too sweet,2.75,False
+1930,sour,2.75,False
+1931,sticky,3.25,False
+1931,intense,3.25,False
+1931,roasty,3.25,False
+1931,fruit,3.25,False
+1932,tannic,3.25,False
+1932,fruity,3.25,False
+1932,cocoa,3.25,False
+1933,mild bitter,3.5,True
+1933,banana,3.5,True
+1933,citrus,3.5,True
+1934,pungent,3.0,False
+1934,grapes,3.0,False
+1935,bold,3.75,True
+1935,nutty,3.75,True
+1935,floral,3.75,True
+1935,wine,3.75,True
+1936,intense plum,3.5,True
+1936,harsh woody,3.5,True
+1937,grapes and honey,4.0,True
+1938,bold,3.75,True
+1938,fig w/ floral undertone,3.75,True
+1939,gritty,2.75,False
+1939,waxy,2.75,False
+1939,leather,2.75,False
+1940,waxy,3.0,False
+1940,gritty,3.0,False
+1940,spicy,3.0,False
+1940,hammy,3.0,False
+1941,creamy,3.5,True
+1941,pasty,3.5,True
+1941,bitter,3.5,True
+1941,cocoa,3.5,True
+1942,gritty,3.25,False
+1942,sticky,3.25,False
+1942,candied,3.25,False
+1943,refined,2.75,False
+1943,honey,2.75,False
+1943,rubber,2.75,False
+1944,pungent,3.0,False
+1944,green,3.0,False
+1944,citrus,3.0,False
+1945,green,3.25,False
+1946,basic cocoa,3.5,True
+1947,easter candy,2.75,False
+1947,burnt,2.75,False
+1948,slightly dry and super spicey,3.0,False
+1949,oily,2.5,False
+1949,intense vinegar,2.5,False
+1950,fruity,3.25,False
+1950,melon,3.25,False
+1951,dried fruit,3.5,True
+1951,raisins,3.5,True
+1951,nutty,3.5,True
+1952,fruit,3.25,False
+1952,yogurt,3.25,False
+1952,astringent,3.25,False
+1953,fatty,3.25,False
+1953,cocoa,3.25,False
+1954,floral,3.5,True
+1954,malt,3.5,True
+1954,high astringcy,3.5,True
+1955,creamy,3.75,True
+1955,complex,3.75,True
+1955,maple,3.75,True
+1956,dominant spice,3.75,True
+1957,floral,3.5,True
+1957,roasted cacao,3.5,True
+1957,dirty,3.5,True
+1958,grassy,3.5,True
+1958,earthy,3.5,True
+1958,roasty,3.5,True
+1958,dirty,3.5,True
+1959,gateway,3.5,True
+1959,nutty,3.5,True
+1959,rich cocoa,3.5,True
+1960,smooth,2.5,False
+1960,green,2.5,False
+1960,vegetal,2.5,False
+1961,cinamon,3.0,False
+1961,hazelnut,3.0,False
+1961,roasty,3.0,False
+1962,creamy,3.5,True
+1962,caramel,3.5,True
+1962,dairy,3.5,True
+1963,vanilla,3.75,True
+1963,dark roast,3.75,True
+1963,spicy,3.75,True
+1964,strong rubber,2.5,False
+1964,off chemical,2.5,False
+1965,strong spicey,3.25,False
+1965,earthy green,3.25,False
+1966,dark berry,3.5,True
+1966,woody,3.5,True
+1966,astringent,3.5,True
+1967,dried fruit,3.25,False
+1967,nut,3.25,False
+1967,bitter,3.25,False
+1967,roasty,3.25,False
+1968,orange,3.5,True
+1968,heavy roast,3.5,True
+1969,dark berry,4.0,True
+1969,tropical,4.0,True
+1969,nutty,4.0,True
+1970,intense,3.0,False
+1970,roasty,3.0,False
+1970,spice,3.0,False
+1971,thick,3.75,True
+1971,slow,3.75,True
+1971,pure,3.75,True
+1972,mild bitter,3.5,True
+1972,woody,3.5,True
+1972,bourbon,3.5,True
+1973,sticky,3.5,True
+1973,woody,3.5,True
+1974,floral,3.75,True
+1974,bourbon,3.75,True
+1974,balanced,3.75,True
+1975,smooth,3.75,True
+1975,coffee,3.75,True
+1975,rich cocoa,3.75,True
+1976,complex,3.5,True
+1976,honey,3.5,True
+1976,fruit,3.5,True
+1976,nut,3.5,True
+1977,rich brownie,3.5,True
+1977,dried fruit,3.5,True
+1978,tart fruit,3.5,True
+1978,roasty,3.5,True
+1979,muted,3.0,False
+1979,heavy roast,3.0,False
+1980,fatty,2.5,False
+1980,rubbery,2.5,False
+1980,nutty,2.5,False
+1981,fatty,2.5,False
+1981,rubbery,2.5,False
+1981,off,2.5,False
+1982,dried fruit,3.25,False
+1982,intense,3.25,False
+1983,fatty,3.25,False
+1983,honey,3.25,False
+1983,slight sour,3.25,False
+1984,roasty,3.25,False
+1984,coffee,3.25,False
+1984,intense,3.25,False
+1985,rich cocoa,3.25,False
+1985,nutty,3.25,False
+1986,basic cocoa,3.25,False
+1986,large nibs,3.25,False
+1987,earthy,3.5,True
+1987,mild nutty,3.5,True
+1988,nutty,2.75,False
+1988,earthy,2.75,False
+1988,mild off note,2.75,False
+1989,sandy,2.75,False
+1989,heavy roast,2.75,False
+1989,woody,2.75,False
+1990,raisins,3.0,False
+1990,sour,3.0,False
+1990,roasty,3.0,False
+1991,dry,3.0,False
+1991,honey,3.0,False
+1991,roasty,3.0,False
+1992,mint,3.5,True
+1992,sweet spices,3.5,True
+1993,smooth,3.75,True
+1993,intense,3.75,True
+1993,fruit,3.75,True
+1993,complex,3.75,True
+1994,rich brownie,3.0,False
+1994,roasty,3.0,False
+1994,sour,3.0,False
+1995,floral,3.75,True
+1995,bourbon,3.75,True
+1995,mocha,3.75,True
+1996,creamy,3.5,True
+1996,heavy roast,3.5,True
+1996,citrus,3.5,True
+1997,sticky,3.5,True
+1997,earthy,3.5,True
+1997,smokey,3.5,True
+1998,intense,3.75,True
+1998,dark berry,3.75,True
+1998,spice,3.75,True
+1999,smooth,4.0,True
+1999,banana,4.0,True
+1999,tart,4.0,True
+1999,roasty,4.0,True
+2000,red fruit,3.75,True
+2000,intense,3.75,True
+2000,earthy,3.75,True
+2001,roasty,3.25,False
+2001,dried fruit,3.25,False
+2001,sour,3.25,False
+2002,deep,3.75,True
+2002,rich,3.75,True
+2002,nutty,3.75,True
+2002,roasty,3.75,True
+2003,robust,3.75,True
+2003,tart,3.75,True
+2003,roasty,3.75,True
+2004,intense,2.5,False
+2004,burnt,2.5,False
+2004,chemical,2.5,False
+2005,smokey,2.75,False
+2005,nutty,2.75,False
+2005,fat residue,2.75,False
+2006,fatty,3.5,True
+2006,roasty,3.5,True
+2006,coffee,3.5,True
+2007,uneven melt,3.5,True
+2007,cashew,3.5,True
+2008,fatty,2.25,False
+2008,burnt,2.25,False
+2008,nut,2.25,False
+2008,vegetal,2.25,False
+2009,fatty,2.5,False
+2009,chemical,2.5,False
+2009,roasty,2.5,False
+2010,buttery,2.5,False
+2010,sour tang,2.5,False
+2010,off notes,2.5,False
+2011,nuts,3.75,True
+2011,chocolate,3.75,True
+2011,mellow,3.75,True
+2012,blackberry,3.75,True
+2012,mild floral,3.75,True
+2013,off note,2.75,False
+2013,vegetal,2.75,False
+2013,nibby,2.75,False
+2014,cocoa base,3.0,False
+2014,spice,3.0,False
+2015,complex,3.5,True
+2015,coarse,3.5,True
+2015,astringent,3.5,True
+2016,mild smoke,2.75,False
+2016,tart,2.75,False
+2016,spice,2.75,False
+2016,harsh,2.75,False
+2017,clean,3.5,True
+2017,pure cocoa,3.5,True
+2017,cherry,3.5,True
+2017,gritty,3.5,True
+2018,sticky,1.5,False
+2018,intense,1.5,False
+2018,very bitter,1.5,False
+2019,fudgey,3.0,False
+2019,astringent,3.0,False
+2019,sour,3.0,False
+2020,sandy,3.5,True
+2020,subtle fruit then cocoa,3.5,True
+2021,fatty,3.5,True
+2021,cocoa,3.5,True
+2021,nutty,3.5,True
+2022,sandy,3.5,True
+2022,sweet,3.5,True
+2022,spice,3.5,True
+2023,grassy,2.75,False
+2023,strong bitter,2.75,False
+2024,grassy,3.25,False
+2024,maple,3.25,False
+2025,creamy,3.5,True
+2025,vanilla,3.5,True
+2025,rich,3.5,True
+2026,nutty,3.5,True
+2026,spicy,3.5,True
+2026,floral,3.5,True
+2027,nutty,3.5,True
+2027,basic cocoa,3.5,True
+2028,floral,3.5,True
+2028,spicey,3.5,True
+2029,few grits,3.25,False
+2029,basic,3.25,False
+2029,gateway,3.25,False
+2030,too sweet,2.0,False
+2030,candy-like,2.0,False
+2031,sweet,3.0,False
+2031,cherry,3.0,False
+2031,marshmallow,3.0,False
+2032,rustic,3.75,True
+2032,cherry,3.75,True
+2032,marshmallow,3.75,True
+2033,roasty,2.75,False
+2033,rich cocoa,2.75,False
+2033,marshmallow,2.75,False
+2034,sweet,3.0,False
+2034,marshmallow,3.0,False
+2035,perfume,2.75,False
+2035,vanilla,2.75,False
+2036,dry,2.0,False
+2036,bitter,2.0,False
+2036,poor aftertaste,2.0,False
+2037,fruity,2.0,False
+2037,smokey,2.0,False
+2037,burnt,2.0,False
+2038,fresh nibs,2.0,False
+2038,chocolate base off,2.0,False
+2039,tobacco,3.0,False
+2039,sweet,3.0,False
+2039,dairy,3.0,False
+2040,cherry,3.5,True
+2040,mild bitter,3.5,True
+2041,strong smokey tobacco,3.0,False
+2042,sweet,3.0,False
+2042,base cocoa,3.0,False
+2043,smooth,3.0,False
+2043,complex,3.0,False
+2043,cocoa base,3.0,False
+2044,complex,3.75,True
+2044,strawberry,3.75,True
+2044,tart,3.75,True
+2045,grassy,3.0,False
+2045,black pepper,3.0,False
+2045,smoke,3.0,False
+2046,smooth,3.75,True
+2046,tart,3.75,True
+2046,earthy,3.75,True
+2047,creamy,3.75,True
+2047,grassy,3.75,True
+2047,banana,3.75,True
+2047,tart,3.75,True
+2048,simple,4.0,True
+2048,delicate cocoa,4.0,True
+2048,long,4.0,True
+2049,smooth,3.5,True
+2049,grassy,3.5,True
+2049,minty,3.5,True
+2050,clingy,3.75,True
+2050,subtle,3.75,True
+2050,tangy,3.75,True
+2050,citrus,3.75,True
+2051,cherry,3.75,True
+2051,wine,3.75,True
+2051,rich,3.75,True
+2051,smoke,3.75,True
+2052,banana,4.0,True
+2052,pear,4.0,True
+2052,spice,4.0,True
+2052,cheese,4.0,True
+2053,rustic,2.75,False
+2053,vegetal,2.75,False
+2053,earthy,2.75,False
+2054,off,2.75,False
+2054,sweet,2.75,False
+2054,orange,2.75,False
+2054,rubber,2.75,False
+2055,dry,2.75,False
+2055,earthy,2.75,False
+2055,surface mark,2.75,False
+2056,earthy,3.0,False
+2056,mild fruit,3.0,False
+2056,sticky,3.0,False
+2057,sticky,3.25,False
+2057,cherry,3.25,False
+2057,cocoa,3.25,False
+2058,sharp,2.75,False
+2058,raw,2.75,False
+2058,metallic,2.75,False
+2059,cocoa,3.5,True
+2059,roasty,3.5,True
+2059,sticky,3.5,True
+2060,sl roasty,3.25,False
+2060,woody,3.25,False
+2060,melon,3.25,False
+2060,spicy,3.25,False
+2061,orange,3.5,True
+2061,fig,3.5,True
+2061,cocoa,3.5,True
+2062,blueberry & cocoa dominate,3.5,True
+2063,sticky,3.5,True
+2063,dark berry,3.5,True
+2063,roasty edge,3.5,True
+2064,spicy,3.0,False
+2064,rich cocoa,3.0,False
+2064,sweet,3.0,False
+2065,black pepper,3.0,False
+2065,astringent,3.0,False
+2066,full cocoa flavor,3.5,True
+2067,coffee,3.0,False
+2067,nutty,3.0,False
+2068,fruity,3.25,False
+2068,blueberry,3.25,False
+2069,smoked ham,2.75,False
+2069,tangy,2.75,False
+2069,berry,2.75,False
+2070,sticky,3.25,False
+2070,dried fruit,3.25,False
+2070,smoke,3.25,False
+2071,chewy,3.5,True
+2071,smoke,3.5,True
+2071,fruit,3.5,True
+2071,cocoa,3.5,True
+2072,grapes,3.5,True
+2072,tangy,3.5,True
+2072,cocoa,3.5,True
+2073,sticky,2.0,False
+2073,earthy,2.0,False
+2073,medicinal,2.0,False
+2074,perfume,2.5,False
+2074,floral,2.5,False
+2074,chemical,2.5,False
+2075,strong spice,3.5,True
+2075,perfume,3.5,True
+2075,roasty,3.5,True
+2076,earthy,3.25,False
+2076,roasty,3.25,False
+2076,vegetal,3.25,False
+2077,gritty,3.25,False
+2077,fatty,3.25,False
+2077,coffee,3.25,False
+2078,gritty,3.5,True
+2078,bold,3.5,True
+2078,black pepper,3.5,True
+2079,sandy,2.5,False
+2079,sweet,2.5,False
+2079,vanilla,2.5,False
+2080,fatty,3.0,False
+2080,cocoa,3.0,False
+2080,spicy,3.0,False
+2081,fatty,3.0,False
+2081,salty,3.0,False
+2081,caramel,3.0,False
+2082,nutty,3.25,False
+2082,salty,3.25,False
+2083,fatty,3.25,False
+2083,sweet,3.25,False
+2083,salty,3.25,False
+2084,tart,3.75,True
+2084,sweet edge,3.75,True
+2085,intense fruity,3.75,True
+2085,mild sour,3.75,True
+2086,intense,3.75,True
+2086,rich,3.75,True
+2086,burnt,3.75,True
+2086,licorice,3.75,True
+2087,creamy,3.0,False
+2087,tart,3.0,False
+2087,bitter,3.0,False
+2088,floral,3.0,False
+2088,bourbon,3.0,False
+2088,bitter,3.0,False
+2089,waxy,3.0,False
+2089,earthy,3.0,False
+2089,cocoa,3.0,False
+2089,roasty,3.0,False
+2090,waxy,3.25,False
+2090,maple,3.25,False
+2090,flat,3.25,False
+2091,oily,3.25,False
+2091,medium roasted cocoa,3.25,False
+2092,sticky,3.5,True
+2092,raisins,3.5,True
+2092,fudgey,3.5,True
+2093,basic cocoa,3.5,True
+2093,gateway,3.5,True
+2094,rich cocoa,3.75,True
+2094,spicy,3.75,True
+2095,caramel,3.75,True
+2095,anise,3.75,True
+2095,dried fruit,3.75,True
+2096,bland,3.0,False
+2096,sour,3.0,False
+2096,lacks development,3.0,False
+2097,butterscotch,3.25,False
+2097,slight burnt note,3.25,False
+2098,sweet,2.75,False
+2098,vanilla,2.75,False
+2098,cocoa,2.75,False
+2098,mold,2.75,False
+2099,mild,3.0,False
+2099,nutty,3.0,False
+2099,vanilla,3.0,False
+2099,cocoa,3.0,False
+2100,floral,2.75,False
+2100,intense,2.75,False
+2100,pungent,2.75,False
+2101,light brown,3.0,False
+2101,grits,3.0,False
+2101,floral,3.0,False
+2102,few grits,3.25,False
+2102,sweet,3.25,False
+2102,orange,3.25,False
+2103,few grits,3.5,True
+2103,bold,3.5,True
+2103,dark berry,3.5,True
+2104,smokey,3.5,True
+2104,tart,3.5,True
+2104,astringent,3.5,True
+2105,bold cherry,3.75,True
+2105,rich cooa,3.75,True
+2106,cigar,3.75,True
+2106,tobacco,3.75,True
+2106,grass,3.75,True
+2106,spice,3.75,True
+2107,mild cacao and fruit notes,3.75,True
+2108,creamy,4.0,True
+2108,pistachio,4.0,True
+2108,floral,4.0,True
+2109,creamy,3.0,False
+2109,molasses,3.0,False
+2109,off note,3.0,False
+2110,gummy,3.25,False
+2110,fatty,3.25,False
+2110,earthy,3.25,False
+2111,creamy,3.75,True
+2111,fruit,3.75,True
+2111,cocoa,3.75,True
+2112,apple,3.75,True
+2112,mild cherry,3.75,True
+2113,delicate,3.75,True
+2113,smooth,3.75,True
+2113,dairy,3.75,True
+2114,ligt color,4.0,True
+2114,creamy,4.0,True
+2114,peanut,4.0,True
+2115,cherry,3.5,True
+2115,rich choco,3.5,True
+2116,complex,3.5,True
+2116,earthy,3.5,True
+2116,melon,3.5,True
+2117,mild cocoa,3.0,False
+2117,fruity,3.0,False
+2118,fudgey then spicy,3.25,False
+2118,vanilla,3.25,False
+2119,perfume,1.5,False
+2119,strong chemical,1.5,False
+2120,nuts,3.25,False
+2120,fruit,3.25,False
+2120,cocoa,3.25,False
+2121,grassy,2.75,False
+2121,hammy,2.75,False
+2122,tangy,3.0,False
+2122,sour,3.0,False
+2122,intense,3.0,False
+2123,intense,3.5,True
+2123,simple,3.5,True
+2123,floral,3.5,True
+2123,earthy,3.5,True
+2124,sticky,2.75,False
+2124,hammy,2.75,False
+2124,bitter,2.75,False
+2125,sticky,2.75,False
+2125,sandy,2.75,False
+2125,pungent,2.75,False
+2126,intense,2.5,False
+2126,dirty,2.5,False
+2126,floral,2.5,False
+2126,medicinal,2.5,False
+2127,sweet,3.25,False
+2127,roasty,3.25,False
+2127,spicy,3.25,False
+2128,spicy,3.25,False
+2128,roasted,3.25,False
+2128,fresh nibs,3.25,False
+2129,dry,3.0,False
+2129,molasses,3.0,False
+2129,sour,3.0,False
+2130,dairy,3.0,False
+2130,cheese,3.0,False
+2130,molasses,3.0,False
+2131,intense,3.25,False
+2131,leathery,3.25,False
+2131,cocoa,3.25,False
+2132,molasses,3.25,False
+2132,grape,3.25,False
+2132,sour,3.25,False
+2133,creamy,3.5,True
+2133,nutty,3.5,True
+2133,cocoa,3.5,True
+2134,molasses,3.0,False
+2134,licorice,3.0,False
+2134,muted,3.0,False
+2135,sticky,3.25,False
+2135,strong molasses,3.25,False
+2136,molasses undertone,3.25,False
+2136,tangy,3.25,False
+2137,molasses,3.5,True
+2137,raisins,3.5,True
+2137,astringent,3.5,True
+2138,sticky,3.0,False
+2138,few grits,3.0,False
+2138,mild fruit,3.0,False
+2138,sour,3.0,False
+2139,slow to develop,3.0,False
+2139,nutty,3.0,False
+2140,earthy,3.5,True
+2140,woody,3.5,True
+2140,vegetal,3.5,True
+2141,smokey,3.5,True
+2141,mushroom,3.5,True
+2141,woodsy,3.5,True
+2142,subtle red berry,3.75,True
+2142,complex,3.75,True
+2143,black tea,3.75,True
+2144,complex,3.75,True
+2144,nut,3.75,True
+2144,dried fruit,3.75,True
+2144,earth,3.75,True
+2145,super temper,2.75,False
+2145,astringent,2.75,False
+2145,burn,2.75,False
+2146,earthy,3.5,True
+2146,mild tannic,3.5,True
+2146,woody,3.5,True
+2147,strawberry,3.5,True
+2147,green mint,3.5,True
+2148,dried fruit,3.75,True
+2148,tart,3.75,True
+2149,strawberry,4.0,True
+2149,cocoa,4.0,True
+2149,nutty,4.0,True
+2150,complex,4.0,True
+2150,spice,4.0,True
+2150,caramel,4.0,True
+2150,cocoa,4.0,True
+2151,uneven,3.25,False
+2151,grassy,3.25,False
+2151,roasty,3.25,False
+2152,sandy,3.5,True
+2152,earthy,3.5,True
+2152,tangy wine,3.5,True
+2153,smoke,3.5,True
+2153,tobacco,3.5,True
+2153,black pepper,3.5,True
+2154,mild smoke,3.5,True
+2154,fruit,3.5,True
+2154,mild burnt,3.5,True
+2155,cranberries,3.75,True
+2155,cocoa,3.75,True
+2156,intense,3.75,True
+2156,rich burnt caramel,3.75,True
+2157,creamy,4.0,True
+2157,raisin,4.0,True
+2157,lemon,4.0,True
+2158,creamy,4.0,True
+2158,complex,4.0,True
+2158,peanut,4.0,True
+2159,creamy,2.75,False
+2159,medicinal,2.75,False
+2159,mild fruit,2.75,False
+2160,creamy,3.25,False
+2160,smokey,3.25,False
+2160,some fruit,3.25,False
+2161,grassy,3.25,False
+2161,dairy,3.25,False
+2161,mild fatty,3.25,False
+2162,creamy,3.25,False
+2162,nutty,3.25,False
+2162,roasty,3.25,False
+2163,smoke,3.75,True
+2163,burnt caramel,3.75,True
+2163,citrus,3.75,True
+2164,creamy,3.75,True
+2164,brownie mix,3.75,True
+2164,roasty,3.75,True
+2165,nutty,3.75,True
+2165,chocolate ice cream,3.75,True
+2166,pronounced berry,4.0,True
+2166,mild smoke,4.0,True
+2167,delicate,4.0,True
+2167,nutty,4.0,True
+2167,cocoa,4.0,True
+2167,dairy,4.0,True
+2168,roasted nuts,4.0,True
+2168,burnt brownie,4.0,True
+2169,floral,4.0,True
+2169,berry,4.0,True
+2169,clove,4.0,True
+2170,spicy,3.25,False
+2170,woodsy,3.25,False
+2171,tart,3.25,False
+2171,mild sour,3.25,False
+2172,basic chocolate,3.5,True
+2172,accessible,3.5,True
+2173,robust,3.5,True
+2173,nutty,3.5,True
+2173,brownie,3.5,True
+2174,creamy,3.75,True
+2174,sour orange,3.75,True
+2175,creamy,3.75,True
+2175,smokey,3.75,True
+2175,rich cocoa,3.75,True
+2176,roasted nuts,3.5,True
+2176,dried fruit,3.5,True
+2177,balanced,4.0,True
+2177,nuts,4.0,True
+2177,strawberry,4.0,True
+2178,nutty,3.25,False
+2178,banana,3.25,False
+2178,harsh ending,3.25,False
+2179,creamy,3.5,True
+2179,sweet,3.5,True
+2179,deep choco,3.5,True
+2180,robust dark tropical fruit,3.5,True
+2181,creamy,3.5,True
+2181,diluted,3.5,True
+2181,mild choco,3.5,True
+2182,evolves black pepper to citrus,3.75,True
+2183,banana,3.75,True
+2183,nutty,3.75,True
+2184,creamy,4.0,True
+2184,honey,4.0,True
+2184,blackberry,4.0,True
+2185,creamy,3.25,False
+2185,roasty,3.25,False
+2185,woody,3.25,False
+2186,creamy,4.0,True
+2186,honey,4.0,True
+2186,marshmallow,4.0,True
+2187,sweet edge,3.0,False
+2187,lemon,3.0,False
+2187,muted,3.0,False
+2188,creamy,4.0,True
+2188,acidic,4.0,True
+2188,balanced,4.0,True
+2189,nutty,4.0,True
+2189,cocoa,4.0,True
+2190,sweet,3.25,False
+2190,cocoa,3.25,False
+2190,candy like,3.25,False
+2191,red fruit,3.5,True
+2191,peanut butter,3.5,True
+2191,cocoa,3.5,True
+2192,spice,3.5,True
+2192,sour malt,3.5,True
+2192,woody,3.5,True
+2193,cinamon,4.0,True
+2193,nutmeg,4.0,True
+2193,hot cocoa,4.0,True
+2194,earthy,3.25,False
+2194,dried fruit,3.25,False
+2194,complex,3.25,False
+2195,intense,3.5,True
+2195,tannic,3.5,True
+2195,choco,3.5,True
+2195,earthy,3.5,True
+2196,few grits,3.25,False
+2196,sweet,3.25,False
+2196,cocoa,3.25,False
+2197,dry,3.25,False
+2197,floral,3.25,False
+2197,earthy,3.25,False
+2198,sandy,3.25,False
+2198,smokey,3.25,False
+2198,fruit,3.25,False
+2198,sour,3.25,False
+2199,tart,3.5,True
+2199,sour,3.5,True
+2199,basic,3.5,True
+2200,dry,3.5,True
+2200,earthy,3.5,True
+2200,roasty,3.5,True
+2201,sticky,3.5,True
+2201,mild fruit,3.5,True
+2201,brownie,3.5,True
+2202,oily,3.0,False
+2202,floral,3.0,False
+2202,dairy,3.0,False
+2203,fatty,3.0,False
+2203,muted strawberry,3.0,False
+2204,oily,3.25,False
+2204,floral,3.25,False
+2205,bready,2.75,False
+2205,sour milk,2.75,False
+2205,fatty,2.75,False
+2206,spicy,3.5,True
+2206,chocolatey,3.5,True
+2207,floral,3.75,True
+2207,sandy,3.75,True
+2208,powdery,3.75,True
+2208,cherry,3.75,True
+2208,astringent,3.75,True
+2209,floral,2.75,False
+2209,earthy,2.75,False
+2209,burnt rubber,2.75,False
+2210,floral,3.5,True
+2210,astringent,3.5,True
+2211,sandy,3.75,True
+2211,robust,3.75,True
+2211,grapes,3.75,True
+2211,malt,3.75,True
+2212,strong roast,3.25,False
+2212,tart raspberry,3.25,False
+2213,plum,3.5,True
+2213,roasty undertone,3.5,True
+2213,sour,3.5,True
+2214,dairy,3.5,True
+2214,cocoa,3.5,True
+2214,well balanced,3.5,True
+2215,fatty,3.0,False
+2215,mild fruit,3.0,False
+2215,off note,3.0,False
+2216,gritty,2.25,False
+2216,intense coffee,2.25,False
+2216,metallic,2.25,False
+2217,unrefined,3.0,False
+2217,sweet,3.0,False
+2217,mild coffee,3.0,False
+2218,coconut,3.0,False
+2218,mild vanilla,3.0,False
+2219,coconut,3.0,False
+2219,cocoa,3.0,False
+2219,few grits,3.0,False
+2220,dried fruit,3.0,False
+2220,coconut,3.0,False
+2220,few grits,3.0,False
+2221,brownie,3.0,False
+2221,few grits,3.0,False
+2221,sandy,3.0,False
+2222,red fruit,3.0,False
+2222,coconut,3.0,False
+2223,peanut butter,3.25,False
+2223,vanilla,3.25,False
+2223,artificial,3.25,False
+2224,creamy,2.75,False
+2224,vanilla,2.75,False
+2224,moldy,2.75,False
+2225,floral,3.5,True
+2225,hints of fruit,3.5,True
+2226,oily surface,3.5,True
+2226,floral,3.5,True
+2226,earthy,3.5,True
+2227,fatty,2.5,False
+2227,rubber,2.5,False
+2227,off notes,2.5,False
+2228,vanilla,2.5,False
+2228,sweet,2.5,False
+2229,dry,2.5,False
+2229,sweet,2.5,False
+2229,vanilla(n),2.5,False
+2230,bland,2.75,False
+2230,earthy,2.75,False
+2231,molasses,2.75,False
+2231,sour,2.75,False
+2231,astringent,2.75,False
+2232,intense,3.25,False
+2232,rich,3.25,False
+2232,dark berry,3.25,False
+2233,sandy,2.5,False
+2233,sweet,2.5,False
+2233,vanilla,2.5,False
+2234,powdery,3.0,False
+2234,vanilla,3.0,False
+2234,earthy,3.0,False
+2235,sticy,2.75,False
+2235,nutty,2.75,False
+2235,roasty,2.75,False
+2235,off notes,2.75,False
+2236,sticky,3.0,False
+2236,sweet,3.0,False
+2236,nutty,3.0,False
+2236,roasty,3.0,False
+2237,ham,2.75,False
+2237,sour,2.75,False
+2237,intense,2.75,False
+2238,fruit,2.75,False
+2238,burnt,2.75,False
+2238,harsh,2.75,False
+2239,overly roasty,3.0,False
+2239,spicy,3.0,False
+2240,earthy,3.0,False
+2240,roasty,3.0,False
+2240,hammy,3.0,False
+2241,melon,3.5,True
+2241,mocha,3.5,True
+2242,herbal,3.75,True
+2242,tea,3.75,True
+2242,dried fruit,3.75,True
+2243,pungent,2.5,False
+2243,molasses,2.5,False
+2243,sour,2.5,False
+2244,fatty,2.75,False
+2244,sour,2.75,False
+2244,off notes,2.75,False
+2245,buttery,3.0,False
+2245,cheesy,3.0,False
+2246,cardboard,3.0,False
+2246,cheesy,3.0,False
+2247,acidic,3.25,False
+2247,cocoa,3.25,False
+2247,dried fruit,3.25,False
+2248,dried fig,3.0,False
+2248,earthy,3.0,False
+2248,dirty,3.0,False
+2249,burnt black licorice,3.25,False
+2249,intense,3.25,False
+2250,savory lemon,3.25,False
+2250,ham,3.25,False
+2251,rustic,3.0,False
+2251,sugar dominates,3.0,False
+2252,rustic,3.25,False
+2252,large unground pieces,3.25,False
+2253,rustic,3.25,False
+2253,bright fruit,3.25,False
+2254,sweet,3.75,True
+2254,spicy,3.75,True
+2255,sour milk,3.25,False
+2255,hot cocoa,3.25,False
+2256,light color,3.5,True
+2256,sandy,3.5,True
+2256,fruity,3.5,True
+2257,dark color,3.5,True
+2257,sandy,3.5,True
+2257,fruity,3.5,True
+2258,sandy,3.5,True
+2258,earthy,3.5,True
+2258,spice,3.5,True
+2258,nutty,3.5,True
+2259,sandy,3.75,True
+2259,banana,3.75,True
+2260,sweet,3.25,False
+2260,brownie,3.25,False
+2260,sour,3.25,False
+2261,rustic,3.25,False
+2261,spicy,3.25,False
+2261,earthy,3.25,False
+2262,sour orange,3.25,False
+2262,fatty,3.25,False
+2263,smokey,3.25,False
+2263,mild citrus,3.25,False
+2264,rustic,3.5,True
+2264,earthy,3.5,True
+2264,tea,3.5,True
+2265,coarse,3.75,True
+2265,spicy cinnamon,3.75,True
+2266,vanilla,2.5,False
+2266,fuel,2.5,False
+2266,earthy,2.5,False
+2267,licorice,2.75,False
+2267,dried fruit,2.75,False
+2267,burnt fuel,2.75,False
+2268,oily,2.75,False
+2268,cardboard,2.75,False
+2268,sour,2.75,False
+2269,vanilla,3.0,False
+2269,fatty,3.0,False
+2269,vegetal,3.0,False
+2269,mint,3.0,False
+2270,intense,2.75,False
+2270,grassy,2.75,False
+2270,smokey,2.75,False
+2271,flat,3.0,False
+2271,smoke,3.0,False
+2271,marshmallow,3.0,False
+2272,creamy,3.25,False
+2272,smoke,3.25,False
+2272,ham,3.25,False
+2273,vanilla,3.25,False
+2273,butter,3.25,False
+2273,caramel,3.25,False
+2274,cocoa,2.75,False
+2274,sweet,2.75,False
+2274,fatty,2.75,False
+2274,cardboard,2.75,False
+2275,intense cocoa,3.0,False
+2275,fatty,3.0,False
+2275,sticky,3.0,False
+2276,earthy,3.25,False
+2276,floral,3.25,False
+2276,dry,3.25,False
+2277,vanilla,3.0,False
+2277,fatty,3.0,False
+2278,blackberry,3.25,False
+2278,dirt,3.25,False
+2278,high roast,3.25,False
+2279,fig,4.0,True
+2280,berry,3.0,False
+2280,spices,3.0,False
+2280,smoke,3.0,False
+2281,nutty,3.0,False
+2281,off,3.0,False
+2281,roasty,3.0,False
+2281,fatty,3.0,False
+2282,nutty,3.25,False
+2282,fruit,3.25,False
+2282,sour,3.25,False
+2282,floral,3.25,False
+2283,earthy,2.75,False
+2283,fatty,2.75,False
+2283,gritty,2.75,False
+2284,sandy,3.0,False
+2284,sour banana,3.0,False
+2284,sweet,3.0,False
+2285,rustic,2.75,False
+2285,sweet,2.75,False
+2285,earthy,2.75,False
+2286,grainy,3.25,False
+2286,blueberries,3.25,False
+2286,bitter,3.25,False
+2287,coarse,3.0,False
+2287,watering,3.0,False
+2287,sweet,3.0,False
+2288,gritty,2.5,False
+2288,sweet,2.5,False
+2288,swiss miss,2.5,False
+2288,vanilla,2.5,False
+2289,tangy,2.5,False
+2289,off,2.5,False
+2289,musty,2.5,False
+2289,sour,2.5,False
+2290,dry,2.5,False
+2290,musty,2.5,False
+2290,flat,2.5,False
+2291,dry,2.75,False
+2291,red berry,2.75,False
+2291,off note,2.75,False
+2292,tea,2.75,False
+2292,sweet,2.75,False
+2292,astringent,2.75,False
+2293,nutty,3.0,False
+2293,candy-like,3.0,False
+2294,spicy,3.25,False
+2294,ginger,3.25,False
+2294,bitter,3.25,False
+2295,strong vanilla,2.0,False
+2295,sweet,2.0,False
+2295,fatty,2.0,False
+2296,perfume,2.0,False
+2296,chemical,2.0,False
+2296,soapy,2.0,False
+2297,molasses,2.75,False
+2297,off notes,2.75,False
+2298,candy,2.75,False
+2298,peanut butter,2.75,False
+2298,caramel,2.75,False
+2299,flat,2.75,False
+2299,cardboard,2.75,False
+2299,metallic,2.75,False
+2300,molasses,3.0,False
+2300,caramel,3.0,False
+2300,spice,3.0,False
+2301,molasses,3.0,False
+2301,caramel,3.0,False
+2301,fruity,3.0,False
+2302,sticky,3.0,False
+2302,caramel,3.0,False
+2303,earthy,3.0,False
+2303,savory,3.0,False
+2303,hammy,3.0,False
+2304,gritty,3.25,False
+2304,rum,3.25,False
+2304,molasses,3.25,False
+2305,molasses,3.25,False
+2305,fruit,3.25,False
+2305,floral,3.25,False
+2306,molasses,3.25,False
+2306,caramel,3.25,False
+2307,green apple,3.25,False
+2307,sweet,3.25,False
+2308,molasses,3.5,True
+2308,caramel,3.5,True
+2309,honey,3.5,True
+2309,pepper,3.5,True
+2309,charcoal,3.5,True
+2310,intense,3.25,False
+2310,mild coffee and rum,3.25,False
+2311,sweet,3.75,True
+2311,rich,3.75,True
+2311,tannic,3.75,True
+2311,fruity,3.75,True
+2312,creamy,3.75,True
+2312,almond,3.75,True
+2312,butter,3.75,True
+2313,spicy,2.75,False
+2313,black pepper,2.75,False
+2313,intense,2.75,False
+2314,floral,3.25,False
+2314,earthy,3.25,False
+2314,bourbon,3.25,False
+2315,spicy,3.5,True
+2315,black pepper,3.5,True
+2315,bold,3.5,True
+2316,nutty,3.75,True
+2316,raspberry,3.75,True
+2316,metallic,3.75,True
+2317,bright fruit,3.75,True
+2317,mild sour,3.75,True
+2318,walnuts,3.75,True
+2318,cocoa,3.75,True
+2318,easy melt,3.75,True
+2319,harsh,2.75,False
+2319,tobacco,2.75,False
+2320,berries,3.0,False
+2320,licorice,3.0,False
+2320,cocoa,3.0,False
+2320,bitter,3.0,False
+2321,muted,3.25,False
+2321,roasted banana,3.25,False
+2322,sandy,3.0,False
+2322,sweet,3.0,False
+2322,raisins,3.0,False
+2323,dry,2.0,False
+2323,very bland,2.0,False
+2323,mild bitter,2.0,False
+2324,dry,2.5,False
+2324,gritty,2.5,False
+2324,hint of fruit,2.5,False
+2324,sour,2.5,False
+2325,dry,3.0,False
+2325,slightly tart,3.0,False
+2325,bitter,3.0,False
+2326,sandy,3.0,False
+2326,sweet,3.0,False
+2326,fruity,3.0,False
+2327,sandy,3.5,True
+2327,sweet,3.5,True
+2327,blueberry,3.5,True
+2328,sweet,3.25,False
+2328,vanilla,3.25,False
+2328,cocoa,3.25,False
+2329,peanut butter,3.25,False
+2329,sour milk,3.25,False
+2330,pure,3.5,True
+2330,bold,3.5,True
+2330,floral,3.5,True
+2331,floral,3.0,False
+2331,vegetal,3.0,False
+2332,spicy,3.25,False
+2332,marshmallow,3.25,False
+2333,bright fruit,3.75,True
+2333,cashew,3.75,True
+2334,bland,2.75,False
+2334,mild honey,2.75,False
+2334,sour,2.75,False
+2335,strong floral,3.25,False
+2335,oily,3.25,False
+2335,bold,3.25,False
+2335,grassy,3.25,False
+2336,waxy,3.25,False
+2336,mild fruit,3.25,False
+2336,floral,3.25,False
+2337,smooth,4.0,True
+2337,wild berries,4.0,True
+2338,peanut butter,2.75,False
+2338,soapy,2.75,False
+2339,pronounced fruit,3.0,False
+2339,sour,3.0,False
+2340,sandy,3.0,False
+2340,sweet,3.0,False
+2341,metallic,2.75,False
+2341,astringent,2.75,False
+2342,spicy,3.0,False
+2342,cocoa,3.0,False
+2342,sweet,3.0,False
+2343,honey,3.5,True
+2343,caramel,3.5,True
+2344,dull,2.75,False
+2344,chewy,2.75,False
+2344,sweet,2.75,False
+2345,nutty,3.5,True
+2345,floral,3.5,True
+2346,baked,3.0,False
+2346,roasty,3.0,False
+2346,coffee,3.0,False
+2347,sandy,2.75,False
+2347,strawberry,2.75,False
+2347,coconut,2.75,False
+2348,heavy roast,3.25,False
+2348,black licorice,3.25,False
+2349,high acidity,3.25,False
+2349,toffee,3.25,False
+2349,spicy,3.25,False
+2350,dominating roast,3.25,False
+2350,deep cocoa,3.25,False
+2351,bright fruit,3.75,True
+2351,heavy roast,3.75,True
+2351,smooth,3.75,True
+2352,sticky,3.25,False
+2352,butterscotch,3.25,False
+2352,sl. hammy,3.25,False
+2353,powdery,3.0,False
+2353,complex,3.0,False
+2353,rubber,3.0,False
+2354,sweet,3.5,True
+2354,pungent grape,3.5,True
+2354,acidic,3.5,True
+2355,tart,2.75,False
+2355,sweet,2.75,False
+2355,sour,2.75,False
+2355,savory,2.75,False
+2356,woody,2.75,False
+2356,sweet,2.75,False
+2356,unrefined,2.75,False
+2357,very sandy,3.0,False
+2357,spicey,3.0,False
+2357,sweet,3.0,False
+2358,cocoa,3.5,True
+2358,mild fruit,3.5,True
+2359,roasty,2.75,False
+2359,woody,2.75,False
+2359,rubber off,2.75,False
+2360,roasty,2.5,False
+2360,bitter,2.5,False
+2360,caramel,2.5,False
+2360,dairy,2.5,False
+2361,roasty,3.25,False
+2361,sligt burnt,3.25,False
+2361,red fruit,3.25,False
+2362,intense,3.5,True
+2362,red berry,3.5,True
+2363,spicy,2.75,False
+2363,sour,2.75,False
+2363,off note,2.75,False
+2364,intense,3.5,True
+2364,floral,3.5,True
+2365,dry,3.25,False
+2365,floral,3.25,False
+2365,woody,3.25,False
+2366,coarse,3.0,False
+2366,sweet,3.0,False
+2366,lemon,3.0,False
+2367,spicy and rich,3.75,True
+2368,dry,2.75,False
+2368,coarse,2.75,False
+2368,hay,2.75,False
+2368,off,2.75,False
+2369,dry,3.0,False
+2369,coarse,3.0,False
+2369,sweet,3.0,False
+2369,earthy,3.0,False
+2370,dry,3.25,False
+2370,coarse,3.25,False
+2370,sour,3.25,False
+2371,creamy,2.75,False
+2371,woody,2.75,False
+2371,green,2.75,False
+2371,rubber,2.75,False
+2372,tart,3.0,False
+2372,tangy,3.0,False
+2372,mild cocoa,3.0,False
+2373,sweet,3.0,False
+2373,acidic,3.0,False
+2373,tart,3.0,False
+2374,sandy,3.25,False
+2374,sweet,3.25,False
+2374,peach,3.25,False
+2375,intense,3.25,False
+2375,nutty,3.25,False
+2375,mild rubber,3.25,False
+2376,spice,3.75,True
+2376,melon,3.75,True
+2376,nutty,3.75,True
+2377,roasty cocoa,3.75,True
+2378,roasted strawberry,3.5,True
+2378,bold,3.5,True
+2379,nutty,2.5,False
+2379,vegetal,2.5,False
+2379,sweet,2.5,False
+2380,slight bitter,3.0,False
+2380,woody,3.0,False
+2381,modest,3.0,False
+2381,creamy,3.0,False
+2381,cocoa,3.0,False
+2382,red berry,3.5,True
+2382,rich cocoa,3.5,True
+2383,subtle,3.75,True
+2383,smooth,3.75,True
+2383,earthy,3.75,True
+2383,long,3.75,True
+2384,creamy,1.5,False
+2384,fatty,1.5,False
+2384,very bitter,1.5,False
+2385,berries,2.5,False
+2385,tart,2.5,False
+2385,bitter,2.5,False
+2386,nutty and bitter dominate,2.75,False
+2387,creamy,3.0,False
+2387,rich,3.0,False
+2387,licorice,3.0,False
+2388,creamy,3.25,False
+2388,cherry,3.25,False
+2389,sandy,3.75,True
+2389,vegetal,3.75,True
+2389,cocoa,3.75,True
+2390,creamy,4.0,True
+2390,blueberry,4.0,True
+2390,raspberry,4.0,True
+2391,creamy,3.5,True
+2391,cocoa,3.5,True
+2391,bread,3.5,True
+2392,cocoa dominates,3.75,True
+2392,woodsy,3.75,True
+2393,rich cocoa,3.75,True
+2393,hot spice,3.75,True
+2394,intense sweet,3.25,False
+2394,nut,3.25,False
+2394,orange,3.25,False
+2395,creamy,4.0,True
+2395,honey,4.0,True
+2395,peanut butter,4.0,True
+2396,green,4.0,True
+2396,unripened fruit,4.0,True
+2396,banana,4.0,True
+2397,yogurt,3.5,True
+2397,lemon,3.5,True
+2397,licorice,3.5,True
+2398,complex,3.5,True
+2398,herbs,3.5,True
+2398,fruit,3.5,True
+2398,dairy,3.5,True
+2399,intense,4.0,True
+2399,dark berry,4.0,True
+2399,grapes,4.0,True
+2400,intense,3.25,False
+2400,rich,3.25,False
+2400,sweet,3.25,False
+2401,sour vanila,2.5,False
+2401,heavy roast,2.5,False
+2402,oily,2.75,False
+2402,"caramel ""rolo""",2.75,False
+2402,sweet,2.75,False
+2403,fatty,2.75,False
+2403,bland,2.75,False
+2403,very astringent,2.75,False
+2404,fatty,2.75,False
+2404,sour,2.75,False
+2404,spoiled,2.75,False
+2405,fatty,2.75,False
+2405,bitter,2.75,False
+2405,sour,2.75,False
+2406,oily,3.0,False
+2406,fatty,3.0,False
+2406,citrus,3.0,False
+2407,oily,3.0,False
+2407,nutty,3.0,False
+2407,fatty,3.0,False
+2408,sandy,3.25,False
+2408,mild citrus,3.25,False
+2408,sweet,3.25,False
+2409,peanut butter,3.25,False
+2409,coffee,3.25,False
+2409,mint,3.25,False
+2410,complex,3.25,False
+2410,nibs too soft,3.25,False
+2411,smokey,2.75,False
+2411,earthy,2.75,False
+2411,nutty,2.75,False
+2412,earthy,3.0,False
+2412,sour,3.0,False
+2412,intense,3.0,False
+2413,dark berry,3.25,False
+2413,roasty,3.25,False
+2414,sweet,3.25,False
+2414,fruity,3.25,False
+2414,heavy roast,3.25,False
+2415,mellow fruit,3.75,True
+2415,tart,3.75,True
+2415,mild bitter,3.75,True
+2416,intense,3.25,False
+2416,cocoa,3.25,False
+2416,spicy,3.25,False
+2416,fruit,3.25,False
+2417,spicy,3.5,True
+2417,roasty,3.5,True
+2417,acidic,3.5,True
+2417,dairy,3.5,True
+2418,spicy,3.5,True
+2418,nutmeg,3.5,True
+2418,brownie,3.5,True
+2419,earthy,2.75,False
+2419,harsh,2.75,False
+2419,acidic,2.75,False
+2420,roasty,3.0,False
+2420,berry notes,3.0,False
+2421,nutty,3.5,True
+2421,grassy,3.5,True
+2421,cocoa,3.5,True
+2422,floral & fruit,3.5,True
+2423,spicy,3.5,True
+2423,dairy,3.5,True
+2424,sandy,3.0,False
+2424,sweet,3.0,False
+2424,nutty,3.0,False
+2425,bland,2.0,False
+2425,mild fruit,2.0,False
+2425,strong bitter,2.0,False
+2426,some fruit,2.0,False
+2426,strong bitter,2.0,False
+2427,cocoa,3.0,False
+2427,earthy,3.0,False
+2427,very astringent,3.0,False
+2428,sticky,3.0,False
+2428,cocoa,3.0,False
+2428,earthy,3.0,False
+2429,intense,2.75,False
+2429,tart,2.75,False
+2429,sour,2.75,False
+2429,raisin,2.75,False
+2430,creamy,2.75,False
+2430,cocoa,2.75,False
+2430,pungent,2.75,False
+2431,mild metallic,3.0,False
+2431,brownie,3.0,False
+2431,earth,3.0,False
+2432,intense,3.0,False
+2432,mild bitter,3.0,False
+2432,roasty,3.0,False
+2433,chalky,3.25,False
+2433,peach,3.25,False
+2433,bland,3.25,False
+2434,pungent,2.5,False
+2434,metallic,2.5,False
+2435,nutty,2.5,False
+2435,off notes,2.5,False
+2436,sweet,3.0,False
+2436,simple,3.0,False
+2436,cocoa,3.0,False
+2437,earthy,2.5,False
+2437,vanilla,2.5,False
+2438,vanilla,2.5,False
+2438,late cocoa notes,2.5,False
+2439,dry,3.5,True
+2439,rich,3.5,True
+2439,roasty,3.5,True
+2440,grapes,3.5,True
+2440,pungent,3.5,True
+2441,earthy,3.0,False
+2441,roasty,3.0,False
+2442,nuts,3.0,False
+2442,fruit,3.0,False
+2442,poor aftertaste,3.0,False
+2443,creamy,3.0,False
+2443,fruit,3.0,False
+2443,poor aftertaste,3.0,False
+2444,nutty,3.5,True
+2444,roasted cherry,3.5,True
+2444,coffee,3.5,True
+2445,nutty,3.5,True
+2445,cocoa,3.5,True
+2445,yogurt,3.5,True
+2446,brownie,3.75,True
+2446,nutty,3.75,True
+2446,roasty,3.75,True
+2447,complex,3.75,True
+2447,mild tobacco,3.75,True
+2447,nut,3.75,True
+2447,fruit,3.75,True
+2448,sticky,2.5,False
+2448,dry,2.5,False
+2448,vanilla dominates,2.5,False
+2449,light color,2.5,False
+2449,grit,2.5,False
+2449,metallic,2.5,False
+2450,slow develop,2.75,False
+2450,bitter,2.75,False
+2450,metallic,2.75,False
+2451,mild,2.75,False
+2451,metallic,2.75,False
+2452,sandy,3.25,False
+2452,sweet,3.25,False
+2452,coffee,3.25,False
+2453,sandy,3.0,False
+2453,rich,3.0,False
+2453,earthy,3.0,False
+2454,creamy,3.25,False
+2454,earthy,3.25,False
+2454,nutty,3.25,False
+2455,dry,3.0,False
+2455,mild fruit,3.0,False
+2456,dry,3.5,True
+2456,nutty,3.5,True
+2456,cocoa,3.5,True
+2457,smokey,3.75,True
+2457,fruity,3.75,True
+2457,sour,3.75,True
+2458,fruit,2.25,False
+2458,strong smoke,2.25,False
+2458,bitter,2.25,False
+2459,mild nutty and fruit,3.0,False
+2459,savory,3.0,False
+2460,rich cocoa,4.0,True
+2460,spicy,4.0,True
+2460,cinamon,4.0,True
+2461,nutty,3.0,False
+2461,rubber,3.0,False
+2462,nutty,3.5,True
+2462,fig,3.5,True
+2462,short length,3.5,True
+2463,strong malt,3.75,True
+2463,choco pudding,3.75,True
+2464,flat,3.25,False
+2464,molasses,3.25,False
+2464,creamy,3.25,False
+2465,intense,3.5,True
+2465,creamy,3.5,True
+2465,nutty,3.5,True
+2466,dairy,3.5,True
+2466,caramel,3.5,True
+2466,brownie,3.5,True
+2466,nutty,3.5,True
+2467,brownie,3.5,True
+2467,fruit,3.5,True
+2467,fudge,3.5,True
+2468,nutty,4.0,True
+2468,tart,4.0,True
+2468,coffee,4.0,True
+2469,mild fruit,2.5,False
+2469,chemical off,2.5,False
+2470,roasty,3.0,False
+2470,metallic,3.0,False
+2470,coffee,3.0,False
+2471,melon,3.25,False
+2472,intense,3.25,False
+2472,bourbon,3.25,False
+2473,creamy,3.5,True
+2473,woody,3.5,True
+2473,mild metallic,3.5,True
+2474,sandy,3.0,False
+2474,intense,3.0,False
+2474,mild nutty,3.0,False
+2475,short,3.0,False
+2475,tart,3.0,False
+2475,fruit,3.0,False
+2475,sweet edge,3.0,False
+2476,salt noticeable,3.0,False
+2476,vanilla,3.0,False
+2477,overly sweet,2.75,False
+2477,dirty,2.75,False
+2478,coarse,3.0,False
+2478,sweet,3.0,False
+2478,candy,3.0,False
+2478,licorice,3.0,False
+2479,nutty,3.25,False
+2479,basic cocoa,3.25,False
+2480,sandy,3.25,False
+2480,earthy,3.25,False
+2480,hint of tang,3.25,False
+2481,burnt caramel,3.5,True
+2481,grapes,3.5,True
+2482,sandy,3.5,True
+2482,roasty,3.5,True
+2482,fig,3.5,True
+2482,late spiciness,3.5,True
+2483,spciy,2.5,False
+2483,cardamom,2.5,False
+2483,off flavor,2.5,False
+2484,sour milk,2.75,False
+2484,molasses,2.75,False
+2484,sweet,2.75,False
+2485,nutty,3.25,False
+2485,fruity,3.25,False
+2485,sweet,3.25,False
+2486,tart,3.5,True
+2486,cherry,3.5,True
+2486,cocoa,3.5,True
+2486,mild sour,3.5,True
+2487,sweet,3.5,True
+2487,rich,3.5,True
+2487,cocoa,3.5,True
+2487,fruity,3.5,True
+2488,sweet,3.0,False
+2488,tart,3.0,False
+2488,sour,3.0,False
+2489,heavy smoke,3.0,False
+2489,fruit,3.0,False
+2489,ham,3.0,False
+2490,very sweet,3.0,False
+2490,heavy roast,3.0,False
+2490,nuts,3.0,False
+2491,nutty,3.25,False
+2491,earthy,3.25,False
+2491,hammy,3.25,False
+2492,sandy,3.25,False
+2492,mild sour,3.25,False
+2492,mild fruit,3.25,False
+2493,sandy,3.25,False
+2493,nutty,3.25,False
+2493,mocha,3.25,False
+2494,rich base cocoa,3.5,True
+2494,sweet,3.5,True
+2495,sticky,2.75,False
+2495,off notes of rubber,2.75,False
+2496,sticky,2.75,False
+2496,strong bitter,2.75,False
+2496,spice,2.75,False
+2497,melon,3.0,False
+2497,mild tart,3.0,False
+2497,bitter,3.0,False
+2497,fatty,3.0,False
+2498,sticky,3.5,True
+2498,mellow choco,3.5,True
+2498,dairy,3.5,True
+2499,smoke,3.5,True
+2499,tart,3.5,True
+2499,burnt cocoa,3.5,True
+2500,tobacco,3.5,True
+2500,over roasted,3.5,True
+2501,oily,3.5,True
+2501,honey,3.5,True
+2501,light rum,3.5,True
+2502,toffee,3.5,True
+2502,caramel,3.5,True
+2502,butterscotch,3.5,True
+2503,intense prune and berry,3.75,True
+2504,oily,3.25,False
+2504,sweet,3.25,False
+2504,choco,3.25,False
+2504,nutty,3.25,False
+2505,smokey,3.75,True
+2505,dried fruit,3.75,True
+2505,balanced,3.75,True
+2506,intense earthy,3.0,False
+2507,fatty,3.0,False
+2507,herbal,3.0,False
+2507,earthy,3.0,False
+2508,sandy,3.25,False
+2508,basic cocoa,3.25,False
+2509,large grits,3.75,True
+2509,sweet,3.75,True
+2509,dried fruit,3.75,True
+2510,woody,3.0,False
+2510,butterscotch,3.0,False
+2511,dairy,3.0,False
+2511,salt,3.0,False
+2511,caramel,3.0,False
+2512,oily,3.25,False
+2512,subdued,3.25,False
+2512,caramel,3.25,False
+2512,salt,3.25,False
+2513,creamy,3.5,True
+2513,masculine,3.5,True
+2513,earthy,3.5,True
+2514,creamy,3.75,True
+2514,fatty,3.75,True
+2514,mild nutty,3.75,True
+2515,woody,3.0,False
+2515,toast,3.0,False
+2515,pepper,3.0,False
+2516,creamy,3.0,False
+2516,nutty,3.0,False
+2516,bready,3.0,False
+2517,hint of smoke,3.0,False
+2517,fruit,3.0,False
+2518,smooth,3.25,False
+2518,intense blueberry,3.25,False
+2519,creamy,3.25,False
+2519,caramel,3.25,False
+2519,salt,3.25,False
+2519,sweet,3.25,False
+2520,oily,3.5,True
+2520,earthy,3.5,True
+2520,caramel,3.5,True
+2520,salty,3.5,True
+2521,dairy,3.5,True
+2521,burnt caramel,3.5,True
+2521,coffee,3.5,True
+2522,butterscotch,3.5,True
+2522,pepper,3.5,True
+2523,smooth,3.5,True
+2523,spicy,3.5,True
+2523,floral,3.5,True
+2524,spice,3.75,True
+2524,caramel,3.75,True
+2524,toffee,3.75,True
+2524,salty,3.75,True
+2525,strawberry,3.75,True
+2525,cadbury egg,3.75,True
+2526,waxy,2.75,False
+2526,cloying,2.75,False
+2526,vegetal,2.75,False
+2527,strong nutty,3.75,True
+2527,marshmallow,3.75,True
+2528,fatty,3.0,False
+2528,earthy,3.0,False
+2528,cocoa,3.0,False
+2529,fatty,3.25,False
+2529,mild nuts,3.25,False
+2529,mild fruit,3.25,False
+2530,muted,3.5,True
+2530,roasty,3.5,True
+2530,accessible,3.5,True
