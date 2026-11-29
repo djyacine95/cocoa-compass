@@ -7,3 +7,4 @@ seaborn>=0.13
 plotly>=5.20
 scikit-learn>=1.4
 tabulate>=0.9
+pyshp>=2.3  # only for src/build_world_geojson.py

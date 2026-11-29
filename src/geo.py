@@ -134,3 +134,14 @@ COUNTRY_INFO = {
     "Switzerland": ("CHE", "Europe"),
     "United Kingdom": ("GBR", "Europe"),
 }
+
+# Countries too small to appear in the 1:110m outlines -> (lat, lon) for a dot marker
+SMALL_COUNTRY_POINTS = {
+    "STP": (0.25, 6.60),      # Sao Tome and Principe
+    "GRD": (12.12, -61.68),   # Grenada
+    "MTQ": (14.64, -61.02),   # Martinique
+    "LCA": (13.91, -60.98),   # Saint Lucia
+    "VCT": (13.25, -61.20),   # Saint Vincent and the Grenadines
+    "SGP": (1.35, 103.82),    # Singapore
+    "WSM": (-13.76, -172.10), # Samoa
+}
