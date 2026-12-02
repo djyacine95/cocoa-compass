@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cocoa Compass: Craft Dark Chocolate Explorer</title>
+<style>
+  :root {
+    color-scheme: light;
+    --surface: #ffffff;
+    --page: #f6f5f3;
+    --ink: #191919;
+    --ink-2: #5a5a5a;
+    --line: #e3e3e3;
+    --blue: #257de0;
+    --orange: #f47230;
+    --accent: #6b3e26;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--page); color: var(--ink);
+    font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  header {
+    background: var(--surface); border-bottom: 1px solid var(--line);
+    padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  header h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+  header h1 span { color: var(--accent); }
+  header p { margin: 2px 0 0; color: var(--ink-2); font-size: 13.5px; }
+  button {
+    font: inherit; font-size: 14px; border-radius: 8px; padding: 7px 14px; cursor: pointer;
+    border: 1px solid #c9c9c9; background: var(--surface); color: var(--ink);
+  }
+  button:hover { background: #f0f0f0; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #9dc8f7; outline-offset: 2px; }
+  .layout { display: grid; grid-template-columns: 290px 1fr; gap: 18px; padding: 18px 24px 32px; max-width: 1500px; margin: 0 auto; }
+  aside {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 16px; align-self: start; position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow: auto;
+  }
+  aside h2 { font-size: 15px; margin: 0 0 10px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 16px; }
+  legend, .flabel { font-weight: 600; font-size: 13.5px; margin-bottom: 6px; display: block; }
+  .range-row { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); }
+  .range-row input[type=range] { flex: 1; accent-color: var(--blue); }
+  .range-row output { min-width: 42px; text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); }
+  select { width: 100%; font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid #c9c9c9; border-radius: 8px; background: #fff; }
+  .checks label { display: flex; align-items: center; gap: 7px; font-size: 13.5px; padding: 2px 0; cursor: pointer; }
+  .checks input { accent-color: var(--blue); width: 16px; height: 16px; }
+  .ingr { display: grid; grid-template-columns: 1fr 120px; gap: 6px 8px; align-items: center; font-size: 13.5px; }
+  .ingr select { padding: 4px 6px; font-size: 13px; }
+  .hint { font-size: 12.5px; color: var(--ink-2); margin: 4px 0 0; }
+  main { display: grid; gap: 18px; min-width: 0; }
+  .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+  .kpi .label { font-size: 12.5px; color: var(--ink-2); }
+  .kpi .value { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .kpi .delta { font-size: 12px; color: var(--ink-2); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px 8px; min-width: 0; }
+  .card h3 { font-size: 15px; margin: 0; }
+  .card .sub { font-size: 12.5px; color: var(--ink-2); margin: 2px 0 4px; }
+  .grid2 { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; }
+  .chart { width: 100%; height: 360px; }
+  #map { height: 400px; }
+  .active-filters { font-size: 13px; color: var(--ink-2); }
+  .chip { display: inline-block; background: #eef4fd; color: #134a8a; border-radius: 999px; padding: 2px 10px; margin: 2px 4px 2px 0; font-size: 12.5px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12.5px; color: var(--ink-2); font-weight: 600; cursor: pointer; user-select: none; white-space: nowrap; }
+  th[aria-sort="descending"]::after { content: " ▼"; }
+  th[aria-sort="ascending"]::after { content: " ▲"; }
+  td.num { font-variant-numeric: tabular-nums; text-align: right; }
+  th.num { text-align: right; }
+  .tablewrap { max-height: 420px; overflow: auto; }
+  .empty { padding: 40px; text-align: center; color: var(--ink-2); }
+  dialog { max-width: 640px; border: 1px solid var(--line); border-radius: 12px; padding: 22px 26px; line-height: 1.5; }
+  dialog::backdrop { background: rgba(0,0,0,.35); }
+  dialog h2 { margin-top: 0; }
+  .scale { display: grid; grid-template-columns: 60px 1fr; gap: 2px 10px; font-size: 14px; }
+  footer { text-align: center; font-size: 12.5px; color: var(--ink-2); padding: 0 24px 24px; }
+  @media (max-width: 1100px) { .grid2 { grid-template-columns: 1fr; } .kpis { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 800px) {
+    .layout { grid-template-columns: 1fr; padding: 12px; }
+    aside { position: static; max-height: none; }
+    .kpis { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1><span>Cocoa Compass</span>: Craft Dark Chocolate Explorer</h1>
+    <p>2,530 expert reviews of plain dark chocolate bars, 2006–2021. Filter on the left; everything updates together.</p>
+  </div>
+  <button id="aboutBtn" type="button" aria-haspopup="dialog">About the data</button>
+</header>
+
+<div class="layout">
+  <aside aria-label="Filters">
+    <h2>Filters</h2>
+
+    <fieldset>
+      <legend>Cocoa percentage</legend>
+      <div class="range-row"><label for="cocoaMin">Min</label><input type="range" id="cocoaMin" min="42" max="100" step="1" value="42"><output id="cocoaMinOut">42%</output></div>
+      <div class="range-row"><label for="cocoaMax">Max</label><input type="range" id="cocoaMax" min="42" max="100" step="1" value="100"><output id="cocoaMaxOut">100%</output></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Review year</legend>
+      <div class="range-row"><label for="yearMin">From</label><input type="range" id="yearMin" min="2006" max="2021" step="1" value="2006"><output id="yearMinOut">2006</output></div>
+      <div class="range-row"><label for="yearMax">To</label><input type="range" id="yearMax" min="2006" max="2021" step="1" value="2021"><output id="yearMaxOut">2021</output></div>
+    </fieldset>
+
+    <fieldset>
+      <label class="flabel" for="originSel">Bean origin</label>
+      <select id="originSel"><option value="">All origins</option></select>
+      <p class="hint">Tip: click a country on the map to pick it.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Bean-growing region</legend>
+      <div class="checks" id="beanRegionChecks"></div>
+    </fieldset>
+
+    <fieldset>
+      <label class="flabel" for="makerSel">Maker location</label>
+      <select id="makerSel"><option value="">All maker countries</option></select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Ingredients</legend>
+      <div class="ingr">
+        <label for="ingL">Lecithin</label><select id="ingL"><option value="">Any</option><option value="1">With</option><option value="0">Without</option></select>
+        <label for="ingV">Vanilla</label><select id="ingV"><option value="">Any</option><option value="1">With</option><option value="0">Without</option></select>
+        <label for="ingC">Added cocoa butter</label><select id="ingC"><option value="">Any</option><option value="1">With</option><option value="0">Without</option></select>
+        <label for="ingN">Ingredients</label><select id="ingN"><option value="">Any number</option><option value="2">2 (beans + sugar)</option><option value="3">3</option><option value="4">4+</option></select>
+      </div>
+      <p class="hint">Choosing an ingredient option hides the 87 bars with no ingredient list.</p>
+    </fieldset>
+
+    <button id="resetBtn" type="button" style="width:100%">Reset all filters</button>
+  </aside>
+
+  <main>
+    <div class="active-filters" id="activeFilters" aria-live="polite"></div>
+
+    <section class="kpis" aria-label="Summary for current selection" aria-live="polite">
+      <div class="kpi"><div class="label">Bars</div><div class="value" id="kBars">–</div><div class="delta" id="kBarsD"></div></div>
+      <div class="kpi"><div class="label">Average rating</div><div class="value" id="kAvg">–</div><div class="delta" id="kAvgD"></div></div>
+      <div class="kpi"><div class="label">Highly recommended (≥ 3.5)</div><div class="value" id="kHigh">–</div><div class="delta" id="kHighD"></div></div>
+      <div class="kpi"><div class="label">Average cocoa</div><div class="value" id="kCocoa">–</div><div class="delta" id="kCocoaD"></div></div>
+      <div class="kpi"><div class="label">Makers</div><div class="value" id="kMakers">–</div><div class="delta" id="kMakersD"></div></div>
+    </section>
+
+    <section class="card">
+      <h3>Average rating by bean origin</h3>
+      <p class="sub">Darker = higher average. Origins with fewer than 3 bars in the current selection are gray. Dots mark small islands (and Hawaii for U.S.-grown beans). Click a country to filter.</p>
+      <div id="map" class="chart" role="img" aria-label="World map of average rating by bean origin"></div>
+    </section>
+
+    <div class="grid2">
+      <section class="card">
+        <h3>Cocoa % vs rating</h3>
+        <p class="sub">Each dot is a bar (slightly jittered so overlapping bars show). Orange line = average rating per cocoa range. Hover for details; drag to zoom, double-click to reset.</p>
+        <div id="scatter" class="chart" role="img" aria-label="Scatter plot of cocoa percentage against rating"></div>
+      </section>
+      <section class="card">
+        <h3>Most common tasting notes</h3>
+        <p class="sub">The 12 notes used most often in the current selection. Bar = how often; label = average rating of bars with that note.</p>
+        <div id="notes" class="chart" role="img" aria-label="Bar chart of most common tasting notes"></div>
+      </section>
+    </div>
+
+    <div class="grid2">
+      <section class="card">
+        <h3>Average rating by review year</h3>
+        <p class="sub">Selection (blue) vs all bars (gray). Points are sized by the number of reviews that year.</p>
+        <div id="trend" class="chart" role="img" aria-label="Line chart of average rating by year"></div>
+      </section>
+      <section class="card">
+        <h3>Rating distribution</h3>
+        <p class="sub">How many bars in the selection received each rating. Orange = highly recommended (≥ 3.5).</p>
+        <div id="dist" class="chart" role="img" aria-label="Bar chart of rating distribution"></div>
+      </section>
+    </div>
+
+    <section class="card">
+      <h3>Bars in the selection</h3>
+      <p class="sub">The same data as a table (click a column heading to sort). Showing up to 200 rows.</p>
+      <div class="tablewrap">
+        <table id="tbl">
+          <thead><tr>
+            <th data-k="rating" class="num" aria-sort="descending" tabindex="0">Rating</th>
+            <th data-k="maker" tabindex="0">Maker</th>
+            <th data-k="bar" tabindex="0">Bar / bean origin detail</th>
+            <th data-k="origin" tabindex="0">Origin</th>
+            <th data-k="cocoa" class="num" tabindex="0">Cocoa</th>
+            <th data-k="year" class="num" tabindex="0">Year</th>
+            <th data-k="notes" tabindex="0">Tasting notes</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  Data: Flavors of Cacao (Brady Brelinski, Manhattan Chocolate Society) via TidyTuesday 2022-01-18. Country outlines: Natural Earth (public domain).
+  Built by Yacine Djeddi for Cocoa Compass. Ratings reflect one reviewer's taste; see "About the data".
+</footer>
+
+<dialog id="about" aria-labelledby="aboutTitle">
+  <h2 id="aboutTitle">About the data</h2>
+  <p><strong>What it is.</strong> 2,530 reviews of plain dark chocolate bars from the <em>Flavors of Cacao</em> database, reviewed 2006–2021. Each bar has a maker, maker location, bean origin, cocoa percentage, ingredient list, tasting notes and a rating.</p>
+  <p><strong>Rating scale</strong> (flavor only, not health, ethics or organic status):</p>
+  <div class="scale">
+    <b>4.0–5.0</b><span>Outstanding (no bar in this data scored above 4.0)</span>
+    <b>3.5–3.9</b><span>Highly recommended</span>
+    <b>3.0–3.49</b><span>Recommended</span>
+    <b>2.0–2.9</b><span>Disappointing</span>
+    <b>1.0–1.9</b><span>Unpleasant</span>
+  </div>
+  <p><strong>Read with care.</strong> All ratings come from one reviewing organization, so they reflect one panel's taste. About 45% of bars are from U.S. makers. Small groups (an origin with 5 bars) give unreliable averages. Patterns here are associations, not causes, and say nothing about individual companies' overall quality.</p>
+  <p><strong>Cleaning.</strong> Place names were standardized (e.g., Sumatra → Indonesia, Amsterdam → Netherlands); "Blend" origins are kept but cannot appear on the map; 87 bars have no ingredient list. Full log: <code>docs/cleaning_log.md</code> in the repository.</p>
+  <form method="dialog"><button type="submit">Close</button></form>
+</dialog>
+
+<script>__PLOTLY__</script>
+<script>
+const DATA = __DATA__;
+const GEO = __GEO__;
+const SMALL_POINTS = __POINTS__;
+// The map draws its own country outlines (GEO) and hides Plotly's base map, but
+// Plotly still asks for its world topojson from a CDN. An empty stand-in keeps
+// the dashboard fully offline.
+(function () {
+  const empty = { type: "GeometryCollection", geometries: [] };
+  const stub = { type: "Topology", arcs: [], objects: {} };
+  ["land", "ocean", "lakes", "rivers", "coastlines", "countries", "subunits"].forEach(k => stub.objects[k] = empty);
+  window.PlotlyGeoAssets = window.PlotlyGeoAssets || { topojson: {} };
+  window.PlotlyGeoAssets.topojson = window.PlotlyGeoAssets.topojson || {};
+  ["world_110m", "world_50m", "un/world_110m"].forEach(k => window.PlotlyGeoAssets.topojson[k] = stub);
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  const BLUE = "#257de0", ORANGE = "#f47230", GRAY = "#b8b8b8", INK = "#191919", INK2 = "#5a5a5a", GRID = "#ececec";
+  const SEQ = [[0, "#cce3fd"], [0.25, "#84b9f3"], [0.5, "#338ced"], [0.75, "#1b64be"], [1, "#0e3d7e"]];
+  const CMIN = 2.9, CMAX = 3.5, MIN_MAP_N = 3;
+  const FONT = { family: 'system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif', size: 12.5, color: INK };
+  const CONFIG = { displaylogo: false, responsive: true,
+                   modeBarButtonsToRemove: ["select2d", "lasso2d", "autoScale2d", "toggleSpikelines"] };
+
+  // ---- expand compact column data into row objects --------------------
+  const C = DATA.columns, N = C.rating.length;
+  const rows = [];
+  for (let i = 0; i < N; i++) {
+    rows.push({
+      maker: DATA.makers[C.maker[i]], makerCountry: DATA.makerCountries[C.makerCountry[i]],
+      origin: C.origin[i] < 0 ? "Blend" : DATA.origins[C.origin[i]],
+      iso: C.origin[i] < 0 ? null : DATA.originIso[C.origin[i]],
+      beanRegion: DATA.beanRegions[C.beanRegion[i]],
+      bar: C.bar[i], cocoa: C.cocoa[i], rating: C.rating[i], year: C.year[i],
+      nIng: C.nIng[i], L: C.L[i], V: C.V[i], CB: C.CB[i],
+      notes: C.notes[i], jx: C.jx[i], jy: C.jy[i]
+    });
+  }
+  const noteLists = rows.map(r => r.notes ? r.notes.split(", ") : []);
+  rows.forEach((r, i) => { r.noteList = noteLists[i]; r.i = i; });
+
+  // ---- build filter controls ------------------------------------------
+  const $ = id => document.getElementById(id);
+  const originSel = $("originSel"), makerSel = $("makerSel");
+  const count = (arr, key) => arr.reduce((m, r) => (m[r[key]] = (m[r[key]] || 0) + 1, m), {});
+  const originCounts = count(rows, "origin"), makerCounts = count(rows, "makerCountry");
+  Object.keys(originCounts).sort().forEach(o => originSel.add(new Option(`${o} (${originCounts[o]})`, o)));
+  Object.keys(makerCounts).sort().forEach(o => makerSel.add(new Option(`${o} (${makerCounts[o]})`, o)));
+  const regionOrder = ["South America", "Central America & Mexico", "Caribbean", "Africa", "Asia", "Oceania", "Blend"];
+  const regionCounts = count(rows, "beanRegion");
+  regionOrder.forEach(rg => {
+    const id = "rg_" + rg.replace(/\W+/g, "");
+    $("beanRegionChecks").insertAdjacentHTML("beforeend",
+      `<label for="${id}"><input type="checkbox" id="${id}" value="${rg}" checked> ${rg} <span style="color:${INK2}">(${regionCounts[rg] || 0})</span></label>`);
+  });
+
+  const state = {};
+  function readState() {
+    let cMin = +$("cocoaMin").value, cMax = +$("cocoaMax").value;
+    let yMin = +$("yearMin").value, yMax = +$("yearMax").value;
+    if (cMin > cMax) [cMin, cMax] = [cMax, cMin];
+    if (yMin > yMax) [yMin, yMax] = [yMax, yMin];
+    $("cocoaMinOut").textContent = cMin + "%"; $("cocoaMaxOut").textContent = cMax + "%";
+    $("yearMinOut").textContent = yMin; $("yearMaxOut").textContent = yMax;
+    Object.assign(state, {
+      cMin, cMax, yMin, yMax, origin: originSel.value, maker: makerSel.value,
+      regions: new Set([...document.querySelectorAll("#beanRegionChecks input:checked")].map(x => x.value)),
+      L: $("ingL").value, V: $("ingV").value, CB: $("ingC").value, nIng: $("ingN").value
+    });
+  }
+  function pass(r) {
+    const s = state;
+    if (r.cocoa < s.cMin || r.cocoa > s.cMax || r.year < s.yMin || r.year > s.yMax) return false;
+    if (s.origin && r.origin !== s.origin) return false;
+    if (s.maker && r.makerCountry !== s.maker) return false;
+    if (!s.regions.has(r.beanRegion)) return false;
+    const ingActive = s.L || s.V || s.CB || s.nIng;
+    if (ingActive && r.nIng === null) return false;
+    if (s.L && String(r.L) !== s.L) return false;
+    if (s.V && String(r.V) !== s.V) return false;
+    if (s.CB && String(r.CB) !== s.CB) return false;
+    if (s.nIng && (s.nIng === "4" ? r.nIng < 4 : r.nIng !== +s.nIng)) return false;
+    return true;
+  }
+
+  // ---- helpers -----------------------------------------------------------
+  const mean = a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : NaN;
+  const fmt = (x, d = 2) => Number.isFinite(x) ? x.toFixed(d) : "–";
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const ALL = { n: N, avg: mean(rows.map(r => r.rating)), high: rows.filter(r => r.rating >= 3.5).length / N * 100,
+                cocoa: mean(rows.map(r => r.cocoa)), makers: new Set(rows.map(r => r.maker)).size };
+  const baseLayout = (extra) => Object.assign({
+    font: FONT, paper_bgcolor: "#fff", plot_bgcolor: "#fff", margin: { l: 52, r: 16, t: 10, b: 46 },
+    hoverlabel: { bgcolor: "#fff", bordercolor: "#c9c9c9", font: { color: INK, size: 12.5 } },
+    xaxis: { gridcolor: GRID, zeroline: false, linecolor: "#c9c9c9" },
+    yaxis: { gridcolor: GRID, zeroline: false, linecolor: "#c9c9c9" }
+  }, extra);
+
+  // ---- KPI cards -----------------------------------------------------------
+  function kpis(sel) {
+    const n = sel.length, avg = mean(sel.map(r => r.rating));
+    const high = n ? sel.filter(r => r.rating >= 3.5).length / n * 100 : NaN;
+    const cocoa = mean(sel.map(r => r.cocoa)), makers = new Set(sel.map(r => r.maker)).size;
+    const diff = (v, base, d, unit = "") => {
+      if (!Number.isFinite(v) || n === N) return "All bars";
+      const x = v - base; return `${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(d)}${unit} vs all bars`;
+    };
+    $("kBars").textContent = n.toLocaleString(); $("kBarsD").textContent = n === N ? "All bars" : `${(n / N * 100).toFixed(0)}% of all bars`;
+    $("kAvg").textContent = fmt(avg); $("kAvgD").textContent = diff(avg, ALL.avg, 2);
+    $("kHigh").textContent = Number.isFinite(high) ? high.toFixed(0) + "%" : "–"; $("kHighD").textContent = diff(high, ALL.high, 0, " pts");
+    $("kCocoa").textContent = Number.isFinite(cocoa) ? cocoa.toFixed(1) + "%" : "–"; $("kCocoaD").textContent = diff(cocoa, ALL.cocoa, 1, " pts");
+    $("kMakers").textContent = makers.toLocaleString(); $("kMakersD").textContent = n === N ? "All bars" : `of ${ALL.makers} in total`;
+  }
+
+  // ---- map -------------------------------------------------------------------
+  const allIso = GEO.features.map(f => f.id);
+  let mapReady = false;
+  function drawMap(sel) {
+    const agg = {};
+    sel.forEach(r => { if (!r.iso) return; (agg[r.iso] = agg[r.iso] || { name: r.origin, v: [] }).v.push(r.rating); });
+    const shown = Object.entries(agg).filter(([, a]) => a.v.length >= MIN_MAP_N);
+    const poly = shown.filter(([iso]) => !(iso in SMALL_POINTS) && iso !== "USA");
+    const pts = shown.filter(([iso]) => (iso in SMALL_POINTS) || iso === "USA");
+    const text = ([, a]) => `<b>${esc(a.name)}</b>${a.name === "United States" ? " (Hawaii)" : ""}<br>Average rating: ${mean(a.v).toFixed(2)}<br>Bars: ${a.v.length}<br>Highly recommended: ${(a.v.filter(x => x >= 3.5).length / a.v.length * 100).toFixed(0)}%`;
+    const traces = [
+      { type: "choropleth", geojson: GEO, featureidkey: "id", locations: allIso, z: allIso.map(() => 0),
+        colorscale: [[0, "#ececec"], [1, "#ececec"]], showscale: false, hoverinfo: "skip",
+        marker: { line: { color: "#fff", width: 0.5 } } },
+      { type: "choropleth", geojson: GEO, featureidkey: "id", locations: poly.map(p => p[0]),
+        z: poly.map(([, a]) => mean(a.v)), zmin: CMIN, zmax: CMAX, colorscale: SEQ,
+        text: poly.map(text), hovertemplate: "%{text}<extra></extra>",
+        marker: { line: { color: "#fff", width: 0.6 } },
+        colorbar: { title: { text: "Avg rating", side: "top", font: { size: 12 } }, thickness: 12, len: 0.6, x: 1.0,
+                    tickvals: [2.9, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5], ticktext: ["≤2.9", "3.0", "3.1", "3.2", "3.3", "3.4", "≥3.5"] } },
+      { type: "scattergeo", mode: "markers",
+        lat: pts.map(([iso]) => iso === "USA" ? 20.8 : SMALL_POINTS[iso][0]),
+        lon: pts.map(([iso]) => iso === "USA" ? -156.3 : SMALL_POINTS[iso][1]),
+        text: pts.map(text), hovertemplate: "%{text}<extra></extra>",
+        customdata: pts.map(p => p[1].name),
+        marker: { size: 11, color: pts.map(([, a]) => mean(a.v)), cmin: CMIN, cmax: CMAX, colorscale: SEQ,
+                  line: { color: INK, width: 0.8 }, showscale: false } }
+    ];
+    const layout = baseLayout({
+      margin: { l: 0, r: 0, t: 0, b: 0 }, dragmode: false,
+      geo: { visible: false, projection: { type: "natural earth" }, lataxis: { range: [-38, 36] },
+             lonaxis: { range: [-178, 178] }, bgcolor: "#fff" }
+    });
+    Plotly.react("map", traces, layout, Object.assign({}, CONFIG, { scrollZoom: false }));
+    if (!mapReady) {
+      $("map").on("plotly_click", ev => {
+        const p = ev.points && ev.points[0]; if (!p) return;
+        let name = null;
+        if (p.data.type === "choropleth" && p.curveNumber === 1) name = agg_lookup(p.location);
+        if (p.data.type === "scattergeo") name = p.customdata;
+        if (name && originCounts[name]) { originSel.value = originSel.value === name ? "" : name; update(); }
+      });
+      mapReady = true;
+    }
+  }
+  const isoToName = {}; rows.forEach(r => { if (r.iso) isoToName[r.iso] = r.origin; });
+  const agg_lookup = iso => isoToName[iso];
+
+  // ---- scatter -----------------------------------------------------------------
+  function drawScatter(sel) {
+    const bins = [[40, 60], [60, 65], [65, 68], [68, 70], [70, 71], [71, 72], [72, 73], [73, 75], [75, 78], [78, 80], [80, 85], [85, 90], [90, 101]];
+    const bx = [], by = [];
+    bins.forEach(([lo, hi]) => { const b = sel.filter(r => r.cocoa >= lo && r.cocoa < hi); if (b.length >= 8) { bx.push(mean(b.map(r => r.cocoa))); by.push(mean(b.map(r => r.rating))); } });
+    const traces = [
+      { type: "scattergl", mode: "markers", name: "Bars", x: sel.map(r => r.cocoa + r.jx), y: sel.map(r => r.rating + r.jy),
+        marker: { size: 6, color: BLUE, opacity: sel.length > 800 ? 0.35 : 0.6 },
+        text: sel.map(r => `<b>${esc(r.maker)}</b> — ${esc(r.bar)}<br>Origin: ${esc(r.origin)} · Maker in ${esc(r.makerCountry)}<br>Cocoa ${r.cocoa}% · Rating ${r.rating} · ${r.year}<br><i>${esc(r.notes)}</i>`),
+        hovertemplate: "%{text}<extra></extra>" },
+      { type: "scatter", mode: "lines+markers", name: "Average per cocoa range", x: bx, y: by,
+        line: { color: ORANGE, width: 2.5 }, marker: { size: 7, color: ORANGE, line: { color: "#fff", width: 1.5 } },
+        hovertemplate: "Around %{x:.0f}% cocoa: average %{y:.2f}<extra></extra>" }
+    ];
+    Plotly.react("scatter", traces, baseLayout({
+      showlegend: true, legend: { orientation: "h", x: 0, y: 1.08, font: { size: 12 } },
+      xaxis: { title: { text: "Cocoa (%)" }, gridcolor: GRID, zeroline: false, range: [40, 102] },
+      yaxis: { title: { text: "Rating" }, gridcolor: GRID, zeroline: false, range: [0.8, 4.3] }
+    }), CONFIG);
+  }
+
+  // ---- tasting notes -------------------------------------------------------------
+  function drawNotes(sel) {
+    const agg = {};
+    sel.forEach(r => r.noteList.forEach(n => { (agg[n] = agg[n] || []).push(r.rating); }));
+    const top = Object.entries(agg).sort((a, b) => b[1].length - a[1].length).slice(0, 12).reverse();
+    if (!top.length) { Plotly.purge("notes"); $("notes").innerHTML = '<div class="empty">No bars match these filters.</div>'; return; }
+    if ($("notes").querySelector(".empty")) $("notes").innerHTML = "";
+    Plotly.react("notes", [{
+      type: "bar", orientation: "h", y: top.map(t => t[0]), x: top.map(t => t[1].length),
+      marker: { color: BLUE }, text: top.map(t => "avg " + mean(t[1]).toFixed(2)), textposition: "outside",
+      cliponaxis: false, textfont: { color: INK, size: 12 },
+      customdata: top.map(t => [mean(t[1]).toFixed(2), (t[1].filter(x => x >= 3.5).length / t[1].length * 100).toFixed(0)]),
+      hovertemplate: "<b>%{y}</b><br>Used for %{x} bars<br>Average rating %{customdata[0]}<br>Highly recommended: %{customdata[1]}%<extra></extra>"
+    }], baseLayout({ margin: { l: 110, r: 70, t: 10, b: 40 }, bargap: 0.3,
+      xaxis: { title: { text: "Number of bars" }, gridcolor: GRID, zeroline: false },
+      yaxis: { gridcolor: "rgba(0,0,0,0)", automargin: true } }), CONFIG);
+  }
+
+  // ---- trend ----------------------------------------------------------------------
+  const years = Array.from({ length: 16 }, (_, i) => 2006 + i);
+  const allByYear = years.map(y => mean(rows.filter(r => r.year === y).map(r => r.rating)));
+  function drawTrend(sel) {
+    const ns = years.map(y => sel.filter(r => r.year === y).length);
+    const ms = years.map((y, i) => ns[i] ? mean(sel.filter(r => r.year === y).map(r => r.rating)) : null);
+    Plotly.react("trend", [
+      { type: "scatter", mode: "lines", name: "All bars", x: years, y: allByYear, line: { color: GRAY, width: 2 },
+        hovertemplate: "%{x}: all bars %{y:.2f}<extra></extra>" },
+      { type: "scatter", mode: "lines+markers", name: "Selection", x: years, y: ms, connectgaps: true,
+        line: { color: BLUE, width: 2.5 },
+        marker: { color: BLUE, size: ns.map(n => n ? Math.max(6, Math.min(18, 4 + Math.sqrt(n) * 1.1)) : 0), line: { color: "#fff", width: 1.5 } },
+        customdata: ns, hovertemplate: "%{x}: selection %{y:.2f} (%{customdata} bars)<extra></extra>" }
+    ], baseLayout({ showlegend: true, legend: { orientation: "h", x: 0, y: 1.08 },
+      xaxis: { gridcolor: GRID, zeroline: false, dtick: 2, range: [2005.5, 2021.5] },
+      yaxis: { title: { text: "Average rating" }, gridcolor: GRID, zeroline: false, range: [2.4, 3.8] } }), CONFIG);
+  }
+
+  // ---- distribution -------------------------------------------------------------------
+  const RATINGS = [1, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3, 3.25, 3.5, 3.75, 4];
+  function drawDist(sel) {
+    const c = RATINGS.map(v => sel.filter(r => r.rating === v).length);
+    Plotly.react("dist", [{ type: "bar", x: RATINGS.map(String), y: c, marker: { color: RATINGS.map(v => v >= 3.5 ? ORANGE : BLUE) },
+      hovertemplate: "Rating %{x}: %{y} bars<extra></extra>" }],
+      baseLayout({ bargap: 0.25, xaxis: { type: "category", title: { text: "Rating" }, gridcolor: "rgba(0,0,0,0)" },
+                   yaxis: { title: { text: "Bars" }, gridcolor: GRID, zeroline: false } }), CONFIG);
+  }
+
+  // ---- table ----------------------------------------------------------------------------
+  let sortKey = "rating", sortDir = -1, lastSel = rows;
+  function drawTable(sel) {
+    lastSel = sel;
+    const s = [...sel].sort((a, b) => {
+      const x = a[sortKey], y = b[sortKey];
+      const c = typeof x === "number" ? x - y : String(x).localeCompare(String(y));
+      return c * sortDir || b.year - a.year;
+    }).slice(0, 200);
+    const body = $("tbl").querySelector("tbody");
+    body.innerHTML = s.length ? s.map(r => `<tr><td class="num">${r.rating.toFixed(2)}</td><td>${esc(r.maker)}<br><span style="color:${INK2};font-size:12px">${esc(r.makerCountry)}</span></td><td>${esc(r.bar)}</td><td>${esc(r.origin)}</td><td class="num">${r.cocoa}%</td><td class="num">${r.year}</td><td>${esc(r.notes)}</td></tr>`).join("")
+      : `<tr><td colspan="7" class="empty">No bars match these filters. Try widening a range or pressing “Reset all filters”.</td></tr>`;
+  }
+  document.querySelectorAll("#tbl th").forEach(th => {
+    const go = () => {
+      const k = th.dataset.k;
+      sortDir = (k === sortKey) ? -sortDir : (["rating", "cocoa", "year"].includes(k) ? -1 : 1);
+      sortKey = k;
+      document.querySelectorAll("#tbl th").forEach(t => t.removeAttribute("aria-sort"));
+      th.setAttribute("aria-sort", sortDir < 0 ? "descending" : "ascending");
+      drawTable(lastSel);
+    };
+    th.addEventListener("click", go);
+    th.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+  });
+
+  // ---- active filter chips -------------------------------------------------------------
+  function chips() {
+    const s = state, out = [];
+    if (s.cMin > 42 || s.cMax < 100) out.push(`Cocoa ${s.cMin}–${s.cMax}%`);
+    if (s.yMin > 2006 || s.yMax < 2021) out.push(`Years ${s.yMin}–${s.yMax}`);
+    if (s.origin) out.push(`Origin: ${s.origin}`);
+    if (s.maker) out.push(`Maker in ${s.maker}`);
+    if (s.regions.size < regionOrder.length) out.push(`Regions: ${[...s.regions].join(", ") || "none"}`);
+    const yn = v => v === "1" ? "with" : "without";
+    if (s.L) out.push(`${yn(s.L)} lecithin`);
+    if (s.V) out.push(`${yn(s.V)} vanilla`);
+    if (s.CB) out.push(`${yn(s.CB)} added cocoa butter`);
+    if (s.nIng) out.push(s.nIng === "4" ? "4+ ingredients" : `${s.nIng} ingredients`);
+    $("activeFilters").innerHTML = out.length ? "Showing: " + out.map(t => `<span class="chip">${esc(t)}</span>`).join("") : "Showing all bars. Use the filters to narrow the selection.";
+  }
+
+  // ---- update everything -------------------------------------------------------------------
+  function update() {
+    readState();
+    const sel = rows.filter(pass);
+    chips(); kpis(sel); drawMap(sel); drawScatter(sel); drawNotes(sel); drawTrend(sel); drawDist(sel); drawTable(sel);
+  }
+  document.querySelectorAll("aside input, aside select").forEach(el => el.addEventListener("input", update));
+  $("resetBtn").addEventListener("click", () => {
+    $("cocoaMin").value = 42; $("cocoaMax").value = 100; $("yearMin").value = 2006; $("yearMax").value = 2021;
+    originSel.value = ""; makerSel.value = "";
+    document.querySelectorAll("#beanRegionChecks input").forEach(x => x.checked = true);
+    ["ingL", "ingV", "ingC", "ingN"].forEach(id => $(id).value = "");
+    update();
+  });
+  $("aboutBtn").addEventListener("click", () => $("about").showModal());
+  update();
+})();
+</script>
+</body>
+</html>
