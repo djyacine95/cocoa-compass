@@ -1,0 +1,191 @@
+{
+  "best_model": "Random forest",
+  "results": {
+    "Baseline (always 'not high')": {
+      "accuracy": 0.6145339652448657,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "cv_auc_mean": 0.5,
+      "cv_auc_sd": 0.0,
+      "confusion": [
+        [
+          389,
+          0
+        ],
+        [
+          244,
+          0
+        ]
+      ]
+    },
+    "Logistic regression": {
+      "accuracy": 0.5497630331753555,
+      "balanced_accuracy": 0.5641672636857853,
+      "precision": 0.4409221902017291,
+      "recall": 0.6270491803278688,
+      "f1": 0.5177664974619289,
+      "roc_auc": 0.5932034641156391,
+      "cv_auc_mean": 0.5850088692678836,
+      "cv_auc_sd": 0.016743212116224163,
+      "confusion": [
+        [
+          195,
+          194
+        ],
+        [
+          91,
+          153
+        ]
+      ]
+    },
+    "Random forest": {
+      "accuracy": 0.5703001579778831,
+      "balanced_accuracy": 0.5816406085380759,
+      "precision": 0.4583333333333333,
+      "recall": 0.6311475409836066,
+      "f1": 0.5310344827586206,
+      "roc_auc": 0.6065626448649332,
+      "cv_auc_mean": 0.6046025425928763,
+      "cv_auc_sd": 0.01675938477150533,
+      "confusion": [
+        [
+          207,
+          182
+        ],
+        [
+          90,
+          154
+        ]
+      ]
+    }
+  },
+  "subgroups": [
+    {
+      "Group": "U.S. makers",
+      "n (test)": 299,
+      "% high-rated": 38.79598662207358,
+      "Accuracy": 0.5618729096989966,
+      "Recall": 0.5775862068965517,
+      "Precision": 0.44966442953020136,
+      "ROC AUC": 0.5703316374599585,
+      "Predicted high (%)": 49.83277591973244
+    },
+    {
+      "Group": "Non-U.S. makers",
+      "n (test)": 334,
+      "% high-rated": 38.32335329341318,
+      "Accuracy": 0.5778443113772455,
+      "Recall": 0.6796875,
+      "Precision": 0.46524064171123,
+      "ROC AUC": 0.6382167779126214,
+      "Predicted high (%)": 55.98802395209581
+    },
+    {
+      "Group": "Same-country bars",
+      "n (test)": 80,
+      "% high-rated": 27.500000000000004,
+      "Accuracy": 0.5625,
+      "Recall": 0.5909090909090909,
+      "Precision": 0.3333333333333333,
+      "ROC AUC": 0.6281347962382444,
+      "Predicted high (%)": 48.75
+    },
+    {
+      "Group": "Reviewed 2006\u20132012",
+      "n (test)": 193,
+      "% high-rated": 35.751295336787564,
+      "Accuracy": 0.6373056994818653,
+      "Recall": 0.5652173913043478,
+      "Precision": 0.4936708860759494,
+      "ROC AUC": 0.6646213183730716,
+      "Predicted high (%)": 40.932642487046635
+    },
+    {
+      "Group": "Reviewed 2013\u20132021",
+      "n (test)": 440,
+      "% high-rated": 39.77272727272727,
+      "Accuracy": 0.5409090909090909,
+      "Recall": 0.6571428571428571,
+      "Precision": 0.4474708171206226,
+      "ROC AUC": 0.5778975741239892,
+      "Predicted high (%)": 58.409090909090914
+    }
+  ],
+  "importance": [
+    {
+      "feature": "review_date",
+      "mean": 0.024544509531234597,
+      "sd": 0.006969920171977012
+    },
+    {
+      "feature": "has_vanilla",
+      "mean": 0.018565363057861647,
+      "sd": 0.009359970512003072
+    },
+    {
+      "feature": "cocoa_dist70",
+      "mean": 0.016325312205880255,
+      "sd": 0.014282916566072876
+    },
+    {
+      "feature": "bean_region",
+      "mean": 0.013533896638431138,
+      "sd": 0.007739486554998165
+    },
+    {
+      "feature": "has_other_sweetener",
+      "mean": 0.00893017685813415,
+      "sd": 0.004060167224958682
+    },
+    {
+      "feature": "ingredients_known",
+      "mean": 0.005633402166125804,
+      "sd": 0.0031393561422454145
+    },
+    {
+      "feature": "us_maker",
+      "mean": 0.00547045106550349,
+      "sd": 0.005870605033362059
+    },
+    {
+      "feature": "n_ingredients",
+      "mean": 0.005075716071754618,
+      "sd": 0.004958587204837249
+    },
+    {
+      "feature": "has_cocoa_butter",
+      "mean": 0.002512396926405062,
+      "sd": 0.004695935534811734
+    },
+    {
+      "feature": "cocoa_pct",
+      "mean": 0.0019490918285641498,
+      "sd": 0.011112498471770331
+    },
+    {
+      "feature": "maker_region",
+      "mean": 0.0010542655260089165,
+      "sd": 0.004527969149647675
+    },
+    {
+      "feature": "has_salt",
+      "mean": 0.0007720861955131701,
+      "sd": 0.0006269802660391275
+    },
+    {
+      "feature": "same_country",
+      "mean": -0.000339598522202141,
+      "sd": 0.0009613936775545263
+    },
+    {
+      "feature": "has_lecithin",
+      "mean": -0.0003938570244567637,
+      "sd": 0.0017136481734336627
+    }
+  ],
+  "n_train": 1897,
+  "n_test": 633
+}
