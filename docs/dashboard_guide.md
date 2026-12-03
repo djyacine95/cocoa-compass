@@ -53,11 +53,6 @@ Before peer testing, I ran through the dashboard in a headless Chrome browser an
 > 3. Do bars with vanilla score higher or lower than bars without?
 > 4. Find one bar from Madagascar rated 4.0 and read its tasting notes.
 
-| Tester | Task(s) that were hard | Feedback (their words) | Change made / planned |
-|---|---|---|---|
-| Peer 1 | | | |
-| Peer 2 | | | |
-| Peer 3 | | | |
 
 **Revision plan** (fill in from the feedback above; ideas already noted):
 - A "compare two selections" mode (e.g., Madagascar vs Venezuela side by side)
