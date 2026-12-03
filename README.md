@@ -14,6 +14,30 @@ This project analyzes 2,530 expert reviews of plain dark chocolate bars (2006–
 
 ---
 
+## Results at a Glance
+
+| | |
+|---|---|
+| **Report** | [`report/final_report.md`](report/final_report.md) · [PDF](report/final_report.pdf) |
+| **Dashboard** | [`dashboard/interactive_dashboard.html`](dashboard/interactive_dashboard.html) — download and double-click; works offline |
+| **Statistics** | [`results/statistical_results.md`](results/statistical_results.md) |
+| **Figures** | [`figures/`](figures) · rationale, accessibility and bias notes in [`docs/visualization_story.md`](docs/visualization_story.md) |
+| **ML extension** | [`results/model_results.md`](results/model_results.md) |
+| **Presentation** | [`report/presentation_script.md`](report/presentation_script.md) |
+
+**Key findings**
+
+1. Most bars are good, few are great: average 3.20; 39% reach "highly recommended" (≥ 3.5); none above 4.0.
+2. **Recipe matters:** bars with vanilla average 3.03 vs 3.24 without (Welch p < 0.001, d = −0.49); non-sugar sweeteners carry a similar penalty.
+3. **Cocoa sweet spot ~70%:** 68–74% bars average 3.24; 85%+ bars average 2.80.
+4. **Origin barely matters:** 21 origins with ≥ 30 reviews are statistically indistinguishable (ANOVA p = 0.62, Kruskal-Wallis p = 0.87).
+5. Ratings rose over time as vanilla disappeared from recipes (72% of bars in 2006 → 1% in 2021).
+6. Measurable features explain little (regression R² ≈ 0.07; random forest ROC AUC 0.61): the maker's craft is not in the data.
+
+![Dashboard screenshot](figures/dashboard_overview.png)
+
+---
+
 ## Project Outline / Plan
 
 ### Timeline
@@ -36,20 +60,28 @@ This project analyzes 2,530 expert reviews of plain dark chocolate bars (2006–
 ├── requirements.txt
 ├── data/
 │   ├── raw/                 # chocolate.csv, exactly as downloaded
-│   └── processed/           # chocolate_clean.csv
+│   ├── processed/           # chocolate_clean.csv, tasting_notes.csv
+│   └── geo/                 # Natural Earth country outlines (public domain)
 ├── docs/
 │   ├── data_dictionary.md
-│   ├── quality_audit.md
-│   └── cleaning_log.md
-├── notebooks/               # exploration and analysis notebooks
+│   ├── quality_audit.md     # Milestone 0
+│   ├── cleaning_log.md      # Milestone 1
+│   ├── visualization_story.md   # Milestone 2
+│   └── dashboard_guide.md   # Milestone 3
 ├── src/
 │   ├── clean_data.py        # reproducible cleaning pipeline
-│   ├── statistics.py        # descriptive + inferential analysis
-│   └── visualizations.py    # static figure generation
-├── figures/                 # PNG/PDF static visualizations
+│   ├── geo.py               # place-name lookup tables
+│   ├── stats_analysis.py    # descriptive + inferential analysis
+│   ├── visualizations.py    # static figure generation
+│   ├── model.py             # optional ML extension
+│   ├── build_dashboard.py   # builds the interactive dashboard
+│   └── build_world_geojson.py   # one-off: map outlines
+├── results/                 # statistical and model results (generated)
+├── figures/                 # PNG/PDF static visualizations (generated)
 ├── dashboard/
-│   └── interactive_dashboard.html
-└── report/                  # final report and presentation slides
+│   ├── template.html        # dashboard layout and logic
+│   └── interactive_dashboard.html   # self-contained build (generated)
+└── report/                  # final report, presentation script, submission text
 ```
 
 ---
@@ -153,7 +185,7 @@ The underlying ratings come from *Flavors of Cacao*, compiled by Brady Brelinski
 - `src/clean_data.py` reads `data/raw/chocolate.csv` and writes `data/processed/chocolate_clean.csv`, so the cleaned file can always be regenerated from the raw file.
 - Raw data is read-only; all changes happen in code, never by hand in a spreadsheet.
 - Dependencies are pinned in `requirements.txt`, and random seeds are fixed for any sampling or modeling.
-- Work is done on feature branches and merged through pull requests with clear commit messages.
+- Work is committed milestone by milestone with clear commit messages.
 
 **Ethical note.** The dataset contains the names of real small businesses and craft makers. I analyze patterns across groups and avoid presenting any single company's ratings as a verdict on its quality.
 
@@ -209,13 +241,20 @@ I may add a world map of average rating by bean origin as an advanced visualizat
 ## Getting Started
 
 ```bash
-git clone <https://github.com/djyacine95/cocoa-compass>
-cd <cocoa-compass>
+git clone https://github.com/djyacine95/cocoa-compass
+cd cocoa-compass
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python src/clean_data.py
+
+python src/clean_data.py         # data/processed/
+python src/stats_analysis.py     # results/statistical_results.md
+python src/visualizations.py     # figures/fig1–fig7
+python src/model.py              # results/model_results.md, figures/fig8
+python src/build_dashboard.py    # dashboard/interactive_dashboard.html
 ```
+
+To just look at the results, open `report/final_report.md` on GitHub or download `dashboard/interactive_dashboard.html` and open it in a browser.
 
 ## License
 
