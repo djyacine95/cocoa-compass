@@ -1,6 +1,6 @@
 # Cleaning Log (Milestone 1)
 
-All cleaning happens in [`src/clean_data.py`](../src/clean_data.py); the raw file is never edited by hand. Re-run with `python src/clean_data.py`.
+All cleaning happens in [`src/clean_data.py`](../src/clean_data.py).
 
 | # | Decision | Why | Effect |
 |---|---|---|---|
