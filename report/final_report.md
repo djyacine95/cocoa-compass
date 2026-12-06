@@ -2,9 +2,12 @@
 
 **Final Project Report**
 
-**Author:** Yacine Djeddi (sole author) · 
+**Author:** Yacine Djeddi (sole author) ·
+
 **Instructor:** Prof. Frank Luo · 
+
 **Date:** December 2026
+
 **Repository:** <https://github.com/djyacine95/cocoa-compass>
 
 ---
