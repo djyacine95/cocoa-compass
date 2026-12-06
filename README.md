@@ -19,7 +19,7 @@ This project analyzes 2,530 expert reviews of plain dark chocolate bars (2006–
 | | |
 |---|---|
 | **Report** | [`report/final_report.md`](report/final_report.md) · [PDF](report/final_report.pdf) |
-| **Dashboard** | [`dashboard/interactive_dashboard.html`](dashboard/interactive_dashboard.html) — download and double-click; works offline |
+| **Dashboard** | [`dashboard/interactive_dashboard.html`](dashboard/interactive_dashboard.html)  download and double-click; works offline |
 | **Statistics** | [`results/statistical_results.md`](results/statistical_results.md) |
 | **Figures** | [`figures/`](figures) · rationale, accessibility and bias notes in [`docs/visualization_story.md`](docs/visualization_story.md) |
 | **ML extension** | [`results/model_results.md`](results/model_results.md) |
