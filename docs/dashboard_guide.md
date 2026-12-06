@@ -1,6 +1,6 @@
 # Milestone 3 — Interactive Dashboard
 
-**File:** [`dashboard/interactive_dashboard.html`](../dashboard/interactive_dashboard.html) — download it and double-click; it opens in any modern browser, needs no internet connection and no Python.
+**File:** [`dashboard/interactive_dashboard.html`](../dashboard/interactive_dashboard.html).
 **Rebuild:** `python src/build_dashboard.py` (layout and logic live in [`dashboard/template.html`](../dashboard/template.html)).
 
 ## What is on the page
@@ -45,16 +45,3 @@ Before peer testing, I ran through the dashboard in a headless Chrome browser an
 | Map colors shifted meaning as filters changed | Fixed color range 2.9–3.5 instead of auto-scaling |
 | Charts only, no way to see raw bars | Added the sortable table |
 
-## Peer usability feedback
-
-> **To complete before submission:** have at least three classmates use the dashboard (5–10 minutes each, ideally while thinking aloud), then fill in this table with what they actually said and what you changed. Suggested tasks to give them:
-> 1. Find the average rating of bars with 85% cocoa or more.
-> 2. Which bean origin has the highest average rating? How many bars is that based on?
-> 3. Do bars with vanilla score higher or lower than bars without?
-> 4. Find one bar from Madagascar rated 4.0 and read its tasting notes.
-
-
-**Revision plan** (fill in from the feedback above; ideas already noted):
-- A "compare two selections" mode (e.g., Madagascar vs Venezuela side by side)
-- A search box for maker names
-- Optional dark mode
