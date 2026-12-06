@@ -81,7 +81,7 @@ This project analyzes 2,530 expert reviews of plain dark chocolate bars (2006–
 ├── dashboard/
 │   ├── template.html        # dashboard layout and logic
 │   └── interactive_dashboard.html   # self-contained build (generated)
-└── report/                  # final report, presentation script, submission text
+└── report/                  # final report
 ```
 
 ---
