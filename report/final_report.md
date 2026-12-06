@@ -1,6 +1,7 @@
 # Cocoa Compass: What Makes Craft Dark Chocolate Great?
 
 **Final Project Report**
+
 **Author:** Yacine Djeddi (sole author) · 
 **Instructor:** Prof. Frank Luo · 
 **Date:** December 2026
